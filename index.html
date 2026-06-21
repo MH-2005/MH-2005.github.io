@@ -3,24 +3,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    
-    <!-- SEO & Meta Tags -->
-    <title data-lang-fa="محمدرضا حسن‌زاده | مهندس نرم‌افزار" data-lang-en="Mohammadreza Hassanzadeh | Software Engineer">محمدرضا حسن‌زاده | مهندس نرم‌افزار</title>
-    <meta name="description" content="وب‌سایت شخصی محمدرضا حسن‌زاده، مهندس کامپیوتر و توسعه‌دهنده هوش مصنوعی.">
+
+    <!-- SEO -->
+    <title data-lang-fa="محمدرضا حسن‌زاده | توسعه‌دهنده نرم‌افزار و هوش مصنوعی"
+           data-lang-en="Mohammadreza Hassanzadeh | Software & AI Developer">
+        محمدرضا حسن‌زاده | توسعه‌دهنده نرم‌افزار و هوش مصنوعی
+    </title>
+    <meta name="description" content="محمدرضا حسن‌زاده — دانشجوی مهندسی کامپیوتر دانشگاه امیرکبیر. توسعه‌دهنده بک‌اند با Java و Spring Boot، هوش مصنوعی، رباتیک و FPGA. Mohammadreza Hassanzadeh — CS student at AUT, Backend Developer, AI & Embedded Systems.">
     <meta name="author" content="Mohammadreza Hassanzadeh">
     <link rel="canonical" href="https://mr-hk.ir/">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="محمدرضا حسن‌زاده, Mohammadreza Hassanzadeh, MH-2005, MRHK, مهندسی کامپیوتر, Spring Boot, Java, Python, هوش مصنوعی, امیرکبیر, AUT, Backend Developer, RAG, ROS2, FPGA, Verilog, توسعه‌دهنده, تهران, aiogram, Docker, PostgreSQL, Redis">
 
     <!-- Open Graph -->
     <meta property="og:type" content="profile">
-    <meta property="og:title" content="محمدرضا حسن‌زاده | مهندس نرم‌افزار">
-    <meta property="og:image" content="assets/profile.webp">
+    <meta property="og:title" content="محمدرضا حسن‌زاده | توسعه‌دهنده نرم‌افزار و هوش مصنوعی">
+    <meta property="og:description" content="دانشجوی مهندسی کامپیوتر امیرکبیر | توسعه بک‌اند، هوش مصنوعی و سیستم‌های تعبیه‌شده">
+    <meta property="og:image" content="https://mr-hk.ir/assets/profile.webp">
     <meta property="og:url" content="https://mr-hk.ir/">
+    <meta property="og:site_name" content="MRHK Portfolio">
+    <meta property="og:locale" content="fa_IR">
+    <meta property="og:locale:alternate" content="en_US">
 
-    <!-- Favicon -->
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mohammadreza Hassanzadeh | Software & AI Developer">
+    <meta name="twitter:description" content="CS Student at AUT | Backend (Java/Spring Boot), AI/ML, Embedded Systems, Robotics">
+    <meta name="twitter:image" content="https://mr-hk.ir/assets/profile.webp">
+
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Mohammadreza Hassanzadeh",
+      "alternateName": ["محمدرضا حسن‌زاده", "MH-2005", "MRHK"],
+      "url": "https://mr-hk.ir",
+      "email": "m.r.hasanzadeh.k@gmail.com",
+      "telephone": "+989909156166",
+      "address": {"@type": "PostalAddress", "addressLocality": "Tehran", "addressCountry": "IR"},
+      "sameAs": [
+        "https://github.com/MH-2005",
+        "https://www.linkedin.com/in/cemrh",
+        "https://t.me/MRHK_E"
+      ],
+      "jobTitle": "Backend Developer",
+      "description": "Computer Engineering student at Amirkabir University of Technology specializing in Backend Development, AI/ML, Embedded Systems and Robotics.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Amirkabir University of Technology",
+        "alternateName": "دانشگاه صنعتی امیرکبیر"
+      },
+      "knowsAbout": ["Java", "Spring Boot", "Python", "Machine Learning", "RAG", "ROS2", "Docker", "FPGA", "Verilog", "Android Development", "Computer Architecture", "aiogram"]
+    }
+    </script>
+
     <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="preload" as="image" href="assets/profile.webp">
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts – JetBrains Mono for monospace accents -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Tailwind (local) -->
+    <script src="assets/js/tailwind.js"></script>
     <script>
         tailwind.config = {
             darkMode: 'class',
@@ -28,540 +75,1155 @@
                 extend: {
                     colors: {
                         primary: 'var(--color-primary)',
-                        secondary: 'var(--color-secondary)',
-                        accent: 'var(--color-accent)',
+                        accent:  'var(--color-accent)',
                         surface: 'var(--color-surface)',
-                        bg: 'var(--color-bg)',
-                        text: 'var(--color-text)',
-                        textMuted: 'var(--color-text-muted)'
+                        bg:      'var(--color-bg)',
                     },
                     fontFamily: {
                         sans: ['Vazirmatn', 'Inter', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
                     },
-                    screens: {
-                        'xs': '475px',
-                    }
+                    screens: { xs: '475px' }
                 }
             }
         }
     </script>
-    
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Vazirmatn:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
-    
-    <!-- AOS Animation -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- AOS (local) -->
+    <link href="assets/css/aos.css" rel="stylesheet">
 
     <style>
-        :root {
-            --font-fa: 'Vazirmatn', sans-serif;
-            --font-en: 'Inter', sans-serif;
-        }
+        /* ─── FONTS ─── */
+        @font-face { font-family:'Vazirmatn'; src:url('assets/fonts/Vazirmatn-Regular.woff2') format('woff2'); font-weight:400; font-display:swap; }
+        @font-face { font-family:'Vazirmatn'; src:url('assets/fonts/Vazirmatn-Bold.woff2')    format('woff2'); font-weight:700; font-display:swap; }
+        @font-face { font-family:'Inter';     src:url('assets/fonts/Inter-Regular.woff2')      format('woff2'); font-weight:400; font-display:swap; }
+        @font-face { font-family:'Inter';     src:url('assets/fonts/Inter-Bold.woff2')         format('woff2'); font-weight:700; font-display:swap; }
 
-        /* --- THEMES --- */
-        /* 1. Dark (Default) */
+        :root { --font-fa:'Vazirmatn',sans-serif; --font-en:'Inter',sans-serif; --font-mono:'JetBrains Mono',monospace; }
+
+        /* ─── THEMES ─── */
         .theme-dark {
-            --color-bg: #0f172a;
-            --color-surface: #1e293b;
-            --color-primary: #3b82f6;
-            --color-secondary: #64748b;
-            --color-accent: #8b5cf6;
-            --color-text: #f8fafc;
-            --color-text-muted: #94a3b8;
-            --border-color: #334155;
+            --color-bg:           #070b14;
+            --color-surface:      #0d1526;
+            --color-surface2:     #131f3c;
+            --color-primary:      #818cf8;
+            --color-primary-glow: rgba(129,140,248,.18);
+            --color-accent:       #34d399;
+            --color-text:         #e2e8f0;
+            --color-muted:        #94a3b8;
+            --border:             rgba(129,140,248,.14);
+            --border-hard:        #1e2a4a;
         }
-        /* 2. Light */
         .theme-light {
-            --color-bg: #f8fafc;
-            --color-surface: #ffffff;
-            --color-primary: #2563eb;
-            --color-secondary: #94a3b8;
-            --color-accent: #7c3aed;
-            --color-text: #0f172a;
-            --color-text-muted: #475569;
-            --border-color: #e2e8f0;
+            --color-bg:           #f1f5f9;
+            --color-surface:      #ffffff;
+            --color-surface2:     #f8fafc;
+            --color-primary:      #4f46e5;
+            --color-primary-glow: rgba(79,70,229,.15);
+            --color-accent:       #059669;
+            --color-text:         #0f172a;
+            --color-muted:        #475569;
+            --border:             rgba(79,70,229,.15);
+            --border-hard:        #e2e8f0;
         }
-        /* 3. Code (Midnight Green/Black) */
         .theme-code {
-            --color-bg: #0d1117;
-            --color-surface: #161b22;
-            --color-primary: #238636;
-            --color-secondary: #8b949e;
-            --color-accent: #58a6ff;
-            --color-text: #c9d1d9;
-            --color-text-muted: #8b949e;
-            --border-color: #30363d;
+            --color-bg:           #0d1117;
+            --color-surface:      #161b22;
+            --color-surface2:     #1c2128;
+            --color-primary:      #58a6ff;
+            --color-primary-glow: rgba(88,166,255,.15);
+            --color-accent:       #3fb950;
+            --color-text:         #c9d1d9;
+            --color-muted:        #8b949e;
+            --border:             rgba(88,166,255,.15);
+            --border-hard:        #30363d;
         }
 
+        /* ─── BASE ─── */
+        *, *::before, *::after { box-sizing: border-box; }
         body {
             background-color: var(--color-bg);
             color: var(--color-text);
             font-family: var(--font-fa);
-            transition: background-color 0.3s ease, color 0.3s ease;
-            overflow-x: hidden; /* Prevent horizontal scroll */
+            transition: background-color .3s, color .3s;
+            overflow-x: hidden;
         }
-        
         html[lang="en"] body { font-family: var(--font-en); }
 
-        /* Utility Classes */
-        .bg-surface { background-color: var(--color-surface); }
+        /* ─── UTILITIES ─── */
+        .text-muted   { color: var(--color-muted); }
         .text-primary { color: var(--color-primary); }
-        .text-accent { color: var(--color-accent); }
-        .text-muted { color: var(--color-text-muted); }
-        .border-theme { border-color: var(--border-color); }
-        
+        .text-accent  { color: var(--color-accent); }
+        .bg-surface   { background-color: var(--color-surface); }
+        .border-theme { border-color: var(--border); }
+
+        /* ─── NAV ─── */
         .glass-nav {
-            background-color: var(--color-surface);
-            backdrop-filter: blur(12px);
-            opacity: 0.98;
-            border-bottom: 1px solid var(--border-color);
+            background-color: rgba(7,11,20,.88);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--border);
+        }
+        .theme-light .glass-nav { background-color: rgba(241,245,249,.92); }
+        .theme-code  .glass-nav { background-color: rgba(13,17,23,.92); }
+
+        .nav-link {
+            position: relative;
+            color: var(--color-muted);
+            transition: color .2s;
+        }
+        .nav-link::after {
+            content:'';
+            position: absolute;
+            bottom: -4px; right: 0;
+            width: 0; height: 2px;
+            background: var(--color-primary);
+            border-radius: 1px;
+            transition: width .25s;
+        }
+        html[lang="en"] .nav-link::after { right:auto; left:0; }
+        .nav-link:hover               { color: var(--color-primary); }
+        .nav-link:hover::after        { width: 100%; }
+
+        /* ─── HERO ─── */
+        .hero-glow {
+            position: absolute; inset: 0; pointer-events: none;
+            background:
+                radial-gradient(ellipse 70% 55% at 50% -10%, rgba(129,140,248,.09) 0%, transparent 70%),
+                radial-gradient(ellipse 40% 50% at 80%  50%, rgba(52,211,153,.04) 0%, transparent 60%);
+        }
+        .hero-grid {
+            position: absolute; inset: 0; pointer-events: none;
+            background-image:
+                linear-gradient(rgba(129,140,248,.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(129,140,248,.04) 1px, transparent 1px);
+            background-size: 52px 52px;
+            mask-image: radial-gradient(ellipse 75% 80% at 50% 50%, black 20%, transparent 100%);
         }
 
-        /* Skill Bars */
-        .progress-container {
-            background-color: var(--color-surface);
-            border: 1px solid var(--border-color);
-            border-radius: 9999px;
-            overflow: hidden;
-            height: 0.75rem;
+        .available-badge {
+            display: inline-flex; align-items: center; gap: 7px;
+            padding: 5px 14px;
+            background: rgba(52,211,153,.07);
+            border: 1px solid rgba(52,211,153,.25);
+            border-radius: 100px;
+            font-size: 12px; color: var(--color-accent);
         }
-        .progress-bar {
-            background-color: var(--color-primary);
-            height: 100%;
-            width: 0;
-            border-radius: 9999px;
-            transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+        .status-dot {
+            width: 7px; height: 7px; border-radius: 50%;
+            background: var(--color-accent);
+            animation: pulse-dot 2.2s ease infinite;
+        }
+        @keyframes pulse-dot {
+            0%,100% { opacity:1; transform:scale(1); }
+            50%      { opacity:.5; transform:scale(.8); }
         }
 
-        /* Mobile Adjustments */
-        @media (max-width: 640px) {
-            .container { padding-left: 1rem; padding-right: 1rem; }
-            h1 { font-size: 2.5rem; }
+        .profile-wrap {
+            position: relative; display: inline-block;
+        }
+        .profile-wrap::before {
+            content:'';
+            position: absolute; inset: -3px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            z-index: 0;
+        }
+        .profile-wrap img { position: relative; z-index: 1; }
+
+        /* ─── TYPING ─── */
+        .typing-cursor::after {
+            content:'|'; color: var(--color-primary);
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink { 50% { opacity:0; } }
+
+        /* scroll hint */
+        .scroll-hint {
+            position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
+            display: flex; flex-direction: column; align-items: center; gap: 6px;
+            opacity: .35; pointer-events: none;
+        }
+
+        /* ─── SECTION LABEL ─── */
+        .eyebrow {
+            font-family: var(--font-mono);
+            font-size: 11px; letter-spacing: .12em;
+            text-transform: uppercase;
+            color: var(--color-primary);
+            margin-bottom: .6rem;
+        }
+
+        /* ─── DIVIDER ─── */
+        .divider {
+            height: 1px; margin: 0 2rem;
+            background: linear-gradient(90deg, transparent, var(--border), transparent);
+        }
+
+        /* ─── WHAT-I-DO CARDS ─── */
+        .wid-card {
+            background: var(--color-surface);
+            border: 1px solid var(--border);
+            border-radius: 16px; padding: 1.5rem;
+            transition: transform .25s, border-color .25s, box-shadow .25s;
+        }
+        .wid-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--color-primary);
+            box-shadow: 0 0 28px var(--color-primary-glow);
+        }
+        .wid-icon {
+            width: 46px; height: 46px; border-radius: 12px;
+            background: var(--color-primary-glow);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 20px; margin-bottom: 1rem;
+        }
+
+        /* ─── SKILL TAGS ─── */
+        .skill-tag {
+            display: inline-flex; align-items: center; gap: 6px;
+            padding: 5px 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: var(--color-surface);
+            font-size: 12.5px; color: var(--color-muted);
+            transition: all .18s; cursor: default;
+        }
+        .skill-tag:hover { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-surface2); }
+        .skill-tag .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--color-primary); opacity: .55; }
+
+        .comment { font-family: var(--font-mono); font-size: 11px; color: var(--color-muted); margin-bottom: .6rem; }
+
+        /* ─── TIMELINE ─── */
+        .timeline-wrap { position: relative; }
+        .timeline-wrap::before {
+            content:'';
+            position: absolute; top: 8px; bottom: 0; right: 19px;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--color-primary), transparent);
+            border-radius: 1px;
+        }
+        html[lang="en"] .timeline-wrap::before { right:auto; left:19px; }
+
+        .tl-item { position: relative; padding-right: 52px; padding-bottom: 2rem; }
+        html[lang="en"] .tl-item { padding-right:0; padding-left:52px; }
+
+        .tl-dot {
+            position: absolute; right: 11px; top: 6px;
+            width: 18px; height: 18px; border-radius: 50%;
+            border: 2px solid var(--color-primary);
+            background: var(--color-bg); z-index: 1;
+        }
+        .tl-dot.active { background: var(--color-primary); box-shadow: 0 0 14px var(--color-primary-glow); }
+        html[lang="en"] .tl-dot { right:auto; left:11px; }
+
+        .tl-card {
+            background: var(--color-surface);
+            border: 1px solid var(--border);
+            border-radius: 12px; padding: 1.25rem 1.4rem;
+            transition: border-color .2s;
+        }
+        .tl-card:hover { border-color: var(--color-primary); }
+
+        /* ─── PROJECT CARDS ─── */
+        .proj-card {
+            background: var(--color-surface);
+            border: 1px solid var(--border);
+            border-radius: 16px; overflow: hidden;
+            display: flex; flex-direction: column;
+            transition: transform .25s, border-color .25s, box-shadow .25s;
+        }
+        .proj-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--color-primary);
+            box-shadow: 0 8px 32px var(--color-primary-glow);
+        }
+        .proj-stripe { height: 5px; width: 100%; }
+        .proj-body   { padding: 1.2rem 1.25rem; flex: 1; display: flex; flex-direction: column; }
+
+        .mono-tag {
+            display: inline-block;
+            padding: 2px 8px; border-radius: 4px;
+            border: 1px solid var(--border);
+            background: var(--color-surface2);
+            font-family: var(--font-mono); font-size: 10px;
+            color: var(--color-primary);
+        }
+        .plain-badge {
+            display: inline-block; padding: 3px 10px;
+            border-radius: 4px;
+            background: var(--color-surface2);
+            border: 1px solid var(--border-hard);
+            font-size: 11px; color: var(--color-muted);
+        }
+        .proj-link {
+            display: block; text-align: center; padding: 8px;
+            border: 1px solid var(--border); border-radius: 8px;
+            font-size: 13px; color: var(--color-muted);
+            transition: all .2s;
+        }
+        .proj-link:hover { background: var(--color-primary); border-color: var(--color-primary); color: white; }
+
+        /* ─── BUTTONS ─── */
+        .btn {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 11px 22px; border-radius: 11px;
+            font-weight: 700; font-size: 14px;
+            transition: all .2s; text-decoration: none;
+        }
+        .btn-primary {
+            background: var(--color-primary); color: white; border: none;
+        }
+        .btn-primary:hover { opacity: .9; transform: translateY(-2px); box-shadow: 0 8px 20px var(--color-primary-glow); }
+        .btn-ghost {
+            background: transparent; color: var(--color-text);
+            border: 1px solid var(--border);
+        }
+        .btn-ghost:hover { border-color: var(--color-primary); color: var(--color-primary); }
+
+        /* ─── CONTACT CARD ─── */
+        .contact-card {
+            background: var(--color-surface);
+            border: 1px solid var(--border);
+            border-radius: 20px; padding: 3rem 2rem;
+            position: relative; overflow: hidden; text-align: center;
+        }
+        .contact-card::before {
+            content:'';
+            position: absolute; top: -60%; left: 50%; transform: translateX(-50%);
+            width: 160%; height: 200%;
+            background: radial-gradient(circle, var(--color-primary-glow) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        /* ─── BACK TO TOP ─── */
+        #back-to-top {
+            position: fixed; bottom: 1.75rem; left: 1.75rem;
+            width: 2.4rem; height: 2.4rem;
+            background: var(--color-primary); color: white;
+            border-radius: 9px;
+            display: flex; align-items: center; justify-content: center;
+            cursor: pointer; opacity: 0; pointer-events: none;
+            transition: opacity .3s, transform .3s; z-index: 40;
+            box-shadow: 0 4px 14px var(--color-primary-glow);
+            border: none;
+        }
+        #back-to-top.visible { opacity:1; pointer-events:auto; }
+        #back-to-top:hover   { transform: translateY(-3px); }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width:640px) {
+            .container { padding-left:1rem !important; padding-right:1rem !important; }
+        }
+        @media (prefers-reduced-motion:reduce) {
+            *, *::before, *::after { animation-duration:.01ms !important; transition-duration:.01ms !important; }
         }
     </style>
 </head>
 <body class="antialiased theme-dark">
 
-    <!-- Navigation -->
-    <nav class="fixed w-full z-50 top-0 glass-nav" id="navbar">
-        <div class="container mx-auto px-4 md:px-6 h-16 flex justify-between items-center">
-            <a href="#" class="text-2xl font-black tracking-tighter text-primary z-50 relative">
-                MR<span style="color: var(--color-text)">HK</span>
+<!-- ── BACK TO TOP ── -->
+<button id="back-to-top" aria-label="بازگشت به بالا">
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/>
+    </svg>
+</button>
+
+<!-- ════════════════════════════════════════
+     NAV
+════════════════════════════════════════ -->
+<nav class="fixed w-full z-50 top-0 glass-nav">
+    <div class="container mx-auto px-4 md:px-6 h-16 flex justify-between items-center">
+
+        <a href="#" class="text-xl font-black tracking-tighter z-50 relative" style="color:var(--color-text)">
+            MR<span style="color:var(--color-primary)">HK</span><span style="color:var(--color-accent);font-family:var(--font-mono);font-size:14px">_</span>
+        </a>
+
+        <div class="hidden md:flex items-center gap-7 text-sm font-medium">
+            <a href="#about"    class="nav-link" data-lang-fa="درباره"      data-lang-en="About">درباره</a>
+            <a href="#skills"   class="nav-link" data-lang-fa="مهارت‌ها"   data-lang-en="Skills">مهارت‌ها</a>
+            <a href="#resume"   class="nav-link" data-lang-fa="سوابق"       data-lang-en="Resume">سوابق</a>
+            <a href="#projects" class="nav-link" data-lang-fa="پروژه‌ها"   data-lang-en="Projects">پروژه‌ها</a>
+            <a href="#contact"  class="btn btn-primary text-sm"
+               data-lang-fa="تماس" data-lang-en="Contact">تماس</a>
+        </div>
+
+        <div class="flex items-center gap-2 z-50 relative">
+            <button id="theme-toggle" class="p-2 rounded-lg border border-theme hover:bg-surface transition-colors text-sm" aria-label="Toggle Theme">
+                <span id="theme-icon">🌙</span>
+            </button>
+            <button id="lang-toggle" class="w-9 h-9 flex items-center justify-center rounded-lg text-xs font-bold border border-theme hover:border-primary transition-colors" style="color:var(--color-text)">
+                EN
+            </button>
+            <button id="mobile-btn" class="md:hidden p-2" style="color:var(--color-text)" aria-label="منو">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 bg-surface z-40 transform translate-x-full transition-transform duration-300 md:hidden flex flex-col justify-center items-center space-y-8 text-xl font-bold" style="color:var(--color-text)">
+        <a href="#about"    class="mobile-link" data-lang-fa="درباره"      data-lang-en="About">درباره</a>
+        <a href="#skills"   class="mobile-link" data-lang-fa="مهارت‌ها"   data-lang-en="Skills">مهارت‌ها</a>
+        <a href="#resume"   class="mobile-link" data-lang-fa="سوابق"       data-lang-en="Resume">سوابق</a>
+        <a href="#projects" class="mobile-link" data-lang-fa="پروژه‌ها"   data-lang-en="Projects">پروژه‌ها</a>
+        <a href="#contact"  class="mobile-link text-primary" data-lang-fa="تماس" data-lang-en="Contact">تماس</a>
+    </div>
+</nav>
+
+<!-- ════════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section id="home" class="min-h-screen flex items-center pt-16 relative overflow-hidden">
+    <div class="hero-glow"></div>
+    <div class="hero-grid"></div>
+
+    <div class="container mx-auto px-4 md:px-6 relative z-10 py-16">
+        <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-12">
+
+            <!-- Text -->
+            <div class="w-full md:w-3/5 text-center md:text-right" data-aos="fade-right">
+
+                <div class="available-badge mb-6">
+                    <span class="status-dot"></span>
+                    <span data-lang-fa="آماده همکاری" data-lang-en="Open to Collaboration">آماده همکاری</span>
+                </div>
+
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-tight mb-4">
+                    <span data-lang-fa="محمدرضا" data-lang-en="Mohammadreza">محمدرضا</span><br>
+                    <span style="color:var(--color-primary)" data-lang-fa="حسن‌زاده" data-lang-en="Hassanzadeh">حسن‌زاده</span>
+                </h1>
+
+                <p class="text-base md:text-lg font-medium mb-3" style="color:var(--color-muted)">
+                    <span id="typing-text" class="typing-cursor"></span>
+                </p>
+
+                <p class="text-sm md:text-base leading-loose mb-8 max-w-lg mx-auto md:mx-0" style="color:var(--color-muted)"
+                   data-lang-fa="دانشجوی مهندسی کامپیوتر در دانشگاه امیرکبیر. به ساخت سیستم‌هایی علاقه دارم که واقعاً کار می‌کنن — از سرویس‌های backend سازمانی تا هوش مصنوعی و FPGA."
+                   data-lang-en="CS student at Amirkabir University of Technology. I enjoy building things that actually work — from enterprise backend systems to AI and FPGA.">
+                    دانشجوی مهندسی کامپیوتر در دانشگاه امیرکبیر. به ساخت سیستم‌هایی علاقه دارم که واقعاً کار می‌کنن — از سرویس‌های backend سازمانی تا هوش مصنوعی و FPGA.
+                </p>
+
+                <div class="flex flex-wrap justify-center md:justify-start gap-3 mb-8">
+                    <a href="#projects" class="btn btn-primary" data-lang-fa="پروژه‌ها" data-lang-en="View Projects">پروژه‌ها</a>
+                    <a href="CV.pdf" download class="btn btn-ghost" data-lang-fa="دانلود رزومه" data-lang-en="Download CV">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                        <span data-lang-fa="دانلود رزومه" data-lang-en="Download CV">دانلود رزومه</span>
+                    </a>
+                </div>
+
+                <!-- Social links -->
+                <div class="flex justify-center md:justify-start gap-5">
+                    <a href="https://github.com/MH-2005" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="text-muted hover:text-primary transition-all hover:-translate-y-1">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/cemrh" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-muted hover:text-primary transition-all hover:-translate-y-1">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="mailto:m.r.hasanzadeh.k@gmail.com" aria-label="Email" class="text-muted hover:text-primary transition-all hover:-translate-y-1">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    </a>
+                    <a href="https://t.me/MRHK_E" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="text-muted hover:text-primary transition-all hover:-translate-y-1">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.371 0 0 5.371 0 12c0 6.629 5.371 12 12 12s12-5.371 12-12c0-6.629-5.371-12-12-12zm5.93 7.297l-1.6 7.553c-.121.543-.438.678-.888.422l-2.453-1.809-1.183 1.139c-.131.131-.241.241-.494.241l.176-2.497 4.545-4.104c.197-.176-.043-.274-.305-.098l-5.617 3.537-2.419-.756c-.527-.164-.537-.527.109-.779l9.447-3.646c.438-.164.822.098.676.779z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Photo -->
+            <div class="w-full md:w-2/5 flex justify-center" data-aos="zoom-in">
+                <div class="profile-wrap w-44 h-44 sm:w-56 sm:h-56 md:w-68 md:h-68 rounded-full" style="width:clamp(176px,22vw,272px);height:clamp(176px,22vw,272px)">
+                    <img src="assets/profile.webp" alt="محمدرضا حسن‌زاده"
+                         loading="eager" class="w-full h-full object-cover rounded-full"
+                         style="border:3px solid var(--color-bg)">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-hint">
+        <span style="font-family:var(--font-mono);font-size:10px;color:var(--color-muted)" data-lang-fa="اسکرول" data-lang-en="scroll">اسکرول</span>
+        <svg class="w-4 h-4 animate-bounce text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+        </svg>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     WHAT I DO
+════════════════════════════════════════ -->
+<section id="whatido" class="py-16 md:py-20">
+    <div class="container mx-auto px-4 md:px-6">
+        <div class="text-center mb-12" data-aos="fade-up">
+            <p class="eyebrow" data-lang-fa="حوزه‌های کاری" data-lang-en="Focus Areas">حوزه‌های کاری</p>
+            <h2 class="text-2xl md:text-3xl font-black" data-lang-fa="چه کاری انجام می‌دهم" data-lang-en="What I Work On">چه کاری انجام می‌دهم</h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+            <div class="wid-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="wid-icon">⚙️</div>
+                <h3 class="font-bold text-base mb-2" data-lang-fa="توسعه بک‌اند" data-lang-en="Backend Development">توسعه بک‌اند</h3>
+                <p class="text-sm leading-relaxed text-muted"
+                   data-lang-fa="سرویس‌های سازمانی با Java و Spring Boot، طراحی RESTful API، پایگاه‌داده PostgreSQL، و استقرار با Docker Compose."
+                   data-lang-en="Enterprise services with Java & Spring Boot, RESTful API design, PostgreSQL, and full Docker Compose deployments.">
+                    سرویس‌های سازمانی با Java و Spring Boot، طراحی RESTful API، پایگاه‌داده PostgreSQL، و استقرار با Docker Compose.
+                </p>
+            </div>
+
+            <div class="wid-card" data-aos="fade-up" data-aos-delay="60">
+                <div class="wid-icon">🧠</div>
+                <h3 class="font-bold text-base mb-2" data-lang-fa="هوش مصنوعی و ML" data-lang-en="AI & Machine Learning">هوش مصنوعی و ML</h3>
+                <p class="text-sm leading-relaxed text-muted"
+                   data-lang-fa="سیستم‌های RAG با LLM، بینایی ماشین با OpenCV، یادگیری عمیق، و ادغام با APIهای مدل‌های زبانی بزرگ."
+                   data-lang-en="RAG systems with LLMs, Computer Vision with OpenCV, Deep Learning, and integration with Large Language Model APIs.">
+                    سیستم‌های RAG با LLM، بینایی ماشین با OpenCV، یادگیری عمیق، و ادغام با APIهای مدل‌های زبانی بزرگ.
+                </p>
+            </div>
+
+            <div class="wid-card" data-aos="fade-up" data-aos-delay="120">
+                <div class="wid-icon">🚀</div>
+                <h3 class="font-bold text-base mb-2" data-lang-fa="توسعه بات" data-lang-en="Bot Development">توسعه بات</h3>
+                <p class="text-sm leading-relaxed text-muted"
+                   data-lang-fa="ربات‌های تجاری dual-platform برای تلگرام و بله با aiogram، FSM-based onboarding، Redis caching و Docker."
+                   data-lang-en="Commercial dual-platform bots for Telegram & Bale using aiogram, FSM-based onboarding, Redis caching, and Docker.">
+                    ربات‌های تجاری dual-platform برای تلگرام و بله با aiogram، FSM-based onboarding، Redis caching و Docker.
+                </p>
+            </div>
+
+            <div class="wid-card" data-aos="fade-up" data-aos-delay="180">
+                <div class="wid-icon">🔌</div>
+                <h3 class="font-bold text-base mb-2" data-lang-fa="سیستم‌های تعبیه‌شده" data-lang-en="Embedded & Hardware">سیستم‌های تعبیه‌شده</h3>
+                <p class="text-sm leading-relaxed text-muted"
+                   data-lang-fa="طراحی دیجیتال با VHDL و Verilog روی FPGA، برنامه‌نویسی سطح پایین با C، و معماری کامپیوتر."
+                   data-lang-en="Digital design with VHDL/Verilog on FPGA, low-level programming in C, and computer architecture.">
+                    طراحی دیجیتال با VHDL و Verilog روی FPGA، برنامه‌نویسی سطح پایین با C، و معماری کامپیوتر.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════ -->
+<section id="about" class="py-16 md:py-20">
+    <div class="container mx-auto px-4 md:px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-start">
+
+            <!-- About text -->
+            <div data-aos="fade-right">
+                <p class="eyebrow" data-lang-fa="درباره من" data-lang-en="About Me">درباره من</p>
+                <h2 class="text-2xl md:text-3xl font-black mb-6" data-lang-fa="کمی درباره‌ام" data-lang-en="A bit about me">کمی درباره‌ام</h2>
+
+                <div class="space-y-4 text-sm md:text-base leading-loose text-justify text-muted">
+                    <p data-lang-fa="دانشجوی مهندسی کامپیوتر در دانشگاه صنعتی امیرکبیر هستم، با ماینور در مهندسی صنایع. از اون موقعی که دیدم فناوری می‌تونه مسائل واقعی رو حل کنه، به این مسیر جذب شدم."
+                       data-lang-en="I'm a Computer Engineering student at Amirkabir University of Technology, with a minor in Industrial Engineering. I was drawn to this field when I realized technology can solve real-world problems.">
+                        دانشجوی مهندسی کامپیوتر در دانشگاه صنعتی امیرکبیر هستم، با ماینور در مهندسی صنایع. از اون موقعی که دیدم فناوری می‌تونه مسائل واقعی رو حل کنه، به این مسیر جذب شدم.
+                    </p>
+                    <p data-lang-fa="چیزی که بیشتر ازش لذت می‌برم ساختن چیزهاییه که واقعاً کار می‌کنن — نه فقط کد نوشتن. از ربات تجاری‌ای که صدها کاربر داره تا سیستم‌های embedded روی FPGA و backend سازمانی، هر پروژه یه چالش متفاوت بوده."
+                       data-lang-en="What I enjoy most is building things that actually work — not just writing code. From a commercial bot serving hundreds of users to embedded systems on FPGA and enterprise backends, every project has been a different challenge.">
+                        چیزی که بیشتر ازش لذت می‌برم ساختن چیزهاییه که واقعاً کار می‌کنن — نه فقط کد نوشتن. از ربات تجاری‌ای که صدها کاربر داره تا سیستم‌های embedded روی FPGA و backend سازمانی، هر پروژه یه چالش متفاوت بوده.
+                    </p>
+                    <p data-lang-fa="الان به‌عنوان دستیار آموزشی درس برنامه‌نویسی پیشرفته در امیرکبیر تدریس می‌کنم و همزمان در گروه نرم‌افزاری آینو روی پروژه‌های سازمانی کار می‌کنم. کمک به یادگیری بقیه رو همون‌قدر جذاب می‌بینم که ساخت پروژه."
+                       data-lang-en="Currently I'm a Teaching Assistant for Advanced Programming at AUT while working on enterprise software at Ayno Group. Helping others learn feels just as rewarding as building projects.">
+                        الان به‌عنوان دستیار آموزشی درس برنامه‌نویسی پیشرفته در امیرکبیر تدریس می‌کنم و همزمان در گروه نرم‌افزاری آینو روی پروژه‌های سازمانی کار می‌کنم. کمک به یادگیری بقیه رو همون‌قدر جذاب می‌بینم که ساخت پروژه.
+                    </p>
+                    <p data-lang-fa="بیرون از دنیای کد، به فلسفه علم و تاریخ علاقه دارم. فکر می‌کنم یه مهندس خوب باید دید وسیع‌تری از ابزارهاش داشته باشه."
+                       data-lang-en="Outside of code, I'm interested in philosophy of science and history. I think a good engineer needs perspective beyond their tools.">
+                        بیرون از دنیای کد، به فلسفه علم و تاریخ علاقه دارم. فکر می‌کنم یه مهندس خوب باید دید وسیع‌تری از ابزارهاش داشته باشه.
+                    </p>
+                </div>
+
+                <div class="mt-7 flex flex-wrap gap-3">
+                    <a href="https://github.com/MH-2005" target="_blank" rel="noopener noreferrer" class="btn btn-ghost text-sm">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        <span data-lang-fa="گیت‌هاب" data-lang-en="GitHub">گیت‌هاب</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/cemrh" target="_blank" rel="noopener noreferrer" class="btn btn-ghost text-sm">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        <span data-lang-fa="لینکدین" data-lang-en="LinkedIn">لینکدین</span>
+                    </a>
+                    <a href="CV.pdf" download class="btn btn-ghost text-sm">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                        <span data-lang-fa="دانلود CV" data-lang-en="Download CV">دانلود CV</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Skills -->
+            <div id="skills" data-aos="fade-left">
+                <p class="eyebrow" data-lang-fa="مهارت‌ها" data-lang-en="Skills">مهارت‌ها</p>
+                <h2 class="text-2xl md:text-3xl font-black mb-6" data-lang-fa="ابزارها و فناوری‌ها" data-lang-en="Tools & Technologies">ابزارها و فناوری‌ها</h2>
+
+                <div class="space-y-6">
+                    <div>
+                        <p class="comment" data-lang-fa="// زبان‌های برنامه‌نویسی" data-lang-en="// Languages">// زبان‌های برنامه‌نویسی</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-tag"><span class="dot"></span>Java</span>
+                            <span class="skill-tag"><span class="dot"></span>Python</span>
+                            <span class="skill-tag"><span class="dot"></span>C</span>
+                            <span class="skill-tag"><span class="dot"></span>Verilog / VHDL</span>
+                            <span class="skill-tag"><span class="dot"></span>Kotlin</span>
+                            <span class="skill-tag"><span class="dot"></span>HTML / CSS</span>
+                            <span class="skill-tag"><span class="dot"></span>SQL</span>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="comment" data-lang-fa="// فریم‌ورک‌ها و ابزارها" data-lang-en="// Frameworks & Tools">// فریم‌ورک‌ها و ابزارها</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-tag"><span class="dot"></span>Spring Boot</span>
+                            <span class="skill-tag"><span class="dot"></span>aiogram 3.x</span>
+                            <span class="skill-tag"><span class="dot"></span>Docker</span>
+                            <span class="skill-tag"><span class="dot"></span>PostgreSQL</span>
+                            <span class="skill-tag"><span class="dot"></span>Redis</span>
+                            <span class="skill-tag"><span class="dot"></span>Git / GitHub</span>
+                            <span class="skill-tag"><span class="dot"></span>Linux</span>
+                            <span class="skill-tag"><span class="dot"></span>Android SDK</span>
+                            <span class="skill-tag"><span class="dot"></span>JavaFX</span>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="comment" data-lang-fa="// هوش مصنوعی و رباتیک" data-lang-en="// AI & Robotics">// هوش مصنوعی و رباتیک</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-tag"><span class="dot"></span>RAG / LLMs</span>
+                            <span class="skill-tag"><span class="dot"></span>ChromaDB</span>
+                            <span class="skill-tag"><span class="dot"></span>OpenCV</span>
+                            <span class="skill-tag"><span class="dot"></span>scikit-learn</span>
+                            <span class="skill-tag"><span class="dot"></span>ROS2</span>
+                            <span class="skill-tag"><span class="dot"></span>Gazebo Harmonic</span>
+                            <span class="skill-tag"><span class="dot"></span>PX4 / MAVSDK</span>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="comment" data-lang-fa="// مفاهیم مهندسی" data-lang-en="// Engineering Concepts">// مفاهیم مهندسی</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-tag"><span class="dot"></span>OOP & Design Patterns</span>
+                            <span class="skill-tag"><span class="dot"></span>RESTful API</span>
+                            <span class="skill-tag"><span class="dot"></span>Embedded Systems</span>
+                            <span class="skill-tag"><span class="dot"></span>Computer Architecture</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ════════════════════════════════════════
+     RESUME / TIMELINE
+════════════════════════════════════════ -->
+<section id="resume" class="py-16 md:py-20">
+    <div class="container mx-auto px-4 md:px-6">
+        <div class="text-center mb-12" data-aos="fade-up">
+            <p class="eyebrow" data-lang-fa="سوابق" data-lang-en="Experience">سوابق</p>
+            <h2 class="text-2xl md:text-3xl font-black" data-lang-fa="مسیر تا اینجا" data-lang-en="Journey So Far">مسیر تا اینجا</h2>
+        </div>
+
+        <div class="max-w-2xl mx-auto timeline-wrap">
+
+            <!-- Ayno -->
+            <div class="tl-item" data-aos="fade-up">
+                <div class="tl-dot active"></div>
+                <div class="tl-card">
+                    <div class="flex flex-wrap justify-between items-start gap-2 mb-3">
+                        <div>
+                            <h3 class="font-bold text-base text-primary mb-0.5"
+                                data-lang-fa="توسعه‌دهنده بک‌اند" data-lang-en="Backend Developer">توسعه‌دهنده بک‌اند</h3>
+                            <p class="text-sm font-medium text-muted"
+                               data-lang-fa="گروه نرم‌افزاری آینو" data-lang-en="Ayno Software Group">گروه نرم‌افزاری آینو</p>
+                        </div>
+                        <span class="plain-badge" data-lang-fa="۱۴۰۳ — اکنون" data-lang-en="2024 — Present">۱۴۰۳ — اکنون</span>
+                    </div>
+                    <p class="text-sm leading-relaxed text-muted"
+                       data-lang-fa="توسعه نرم‌افزارهای سازمانی در قالب تیم فنی. پروژه اصلی: سامانه مدیریت جامع معدن با Java، Spring Boot، Docker و رمزنگاری AES. پیاده‌سازی OpenAPI 3.0 و معماری لایه‌ای."
+                       data-lang-en="Developing enterprise software as part of a technical team. Main project: Mine Management System using Java, Spring Boot, Docker, and AES encryption. Implemented OpenAPI 3.0 and layered architecture.">
+                        توسعه نرم‌افزارهای سازمانی در قالب تیم فنی. پروژه اصلی: سامانه مدیریت جامع معدن با Java، Spring Boot، Docker و رمزنگاری AES. پیاده‌سازی OpenAPI 3.0 و معماری لایه‌ای.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mt-3">
+                        <span class="mono-tag">Java</span>
+                        <span class="mono-tag">Spring Boot</span>
+                        <span class="mono-tag">Docker</span>
+                        <span class="mono-tag">PostgreSQL</span>
+                        <span class="mono-tag">OpenAPI</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TA AP -->
+            <div class="tl-item" data-aos="fade-up">
+                <div class="tl-dot active"></div>
+                <div class="tl-card">
+                    <div class="flex flex-wrap justify-between items-start gap-2 mb-3">
+                        <div>
+                            <h3 class="font-bold text-base text-primary mb-0.5"
+                                data-lang-fa="دستیار آموزشی (TA)" data-lang-en="Teaching Assistant (TA)">دستیار آموزشی (TA)</h3>
+                            <p class="text-sm font-medium text-muted"
+                               data-lang-fa="دانشگاه صنعتی امیرکبیر" data-lang-en="Amirkabir University of Technology">دانشگاه صنعتی امیرکبیر</p>
+                        </div>
+                        <span class="plain-badge" data-lang-fa="۱۴۰۴ — ۱۴۰۵" data-lang-en="2025 — 2026">۱۴۰۴ — ۱۴۰۵</span>
+                    </div>
+                    <p class="text-sm leading-relaxed text-muted"
+                       data-lang-fa="دستیار آموزشی درس برنامه‌نویسی پیشرفته (بهار ۱۴۰۵) و مبانی برنامه‌نویسی (پاییز ۱۴۰۴). طراحی تمرین‌ها، تصحیح پروژه‌های دانشجویی و پشتیبانی آموزشی."
+                       data-lang-en="TA for Advanced Programming (Spring 2026) and Fundamentals of Programming (Fall 2025). Designed exercises, graded projects, and provided academic support.">
+                        دستیار آموزشی درس برنامه‌نویسی پیشرفته (بهار ۱۴۰۵) و مبانی برنامه‌نویسی (پاییز ۱۴۰۴). طراحی تمرین‌ها، تصحیح پروژه‌های دانشجویی و پشتیبانی آموزشی.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mt-3">
+                        <span class="mono-tag">Java</span>
+                        <span class="mono-tag">OOP</span>
+                        <span class="mono-tag">Teaching</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <div class="tl-item" data-aos="fade-up">
+                <div class="tl-dot"></div>
+                <div class="tl-card">
+                    <div class="flex flex-wrap justify-between items-start gap-2 mb-3">
+                        <div>
+                            <h3 class="font-bold text-base text-primary mb-0.5"
+                                data-lang-fa="کارشناسی مهندسی کامپیوتر" data-lang-en="B.Sc. Computer Engineering">کارشناسی مهندسی کامپیوتر</h3>
+                            <p class="text-sm font-medium text-muted"
+                               data-lang-fa="دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)" data-lang-en="Amirkabir University of Technology (Tehran Polytechnic)">دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)</p>
+                        </div>
+                        <span class="plain-badge" data-lang-fa="۱۴۰۲ — اکنون" data-lang-en="2023 — Present">۱۴۰۲ — اکنون</span>
+                    </div>
+                    <p class="text-sm leading-relaxed text-muted"
+                       data-lang-fa="ماینور مهندسی صنایع. درس‌های کلیدی: معماری کامپیوتر، سیستم‌عامل، الگوریتم‌ها، هوش مصنوعی، ریزپردازنده، سیگنال‌ها و سیستم‌ها."
+                       data-lang-en="Minor in Industrial Engineering. Key courses: Computer Architecture, OS, Algorithms, AI, Microprocessors, Signals & Systems.">
+                        ماینور مهندسی صنایع. درس‌های کلیدی: معماری کامپیوتر، سیستم‌عامل، الگوریتم‌ها، هوش مصنوعی، ریزپردازنده، سیگنال‌ها و سیستم‌ها.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mt-3">
+                        <span class="mono-tag">CS</span>
+                        <span class="mono-tag">Industrial Eng. Minor</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ════════════════════════════════════════
+     PROJECTS
+════════════════════════════════════════ -->
+<section id="projects" class="py-16 md:py-20">
+    <div class="container mx-auto px-4 md:px-6">
+        <div class="text-center mb-12" data-aos="fade-up">
+            <p class="eyebrow" data-lang-fa="پروژه‌ها" data-lang-en="Projects">پروژه‌ها</p>
+            <h2 class="text-2xl md:text-3xl font-black mb-2" data-lang-fa="کارهایی که ساخته‌ام" data-lang-en="Things I've Built">کارهایی که ساخته‌ام</h2>
+            <p class="text-sm text-muted"
+               data-lang-fa="ترکیبی از پروژه‌های شخصی، تجاری و دانشگاهی"
+               data-lang-en="A mix of personal, commercial, and academic projects.">ترکیبی از پروژه‌های شخصی، تجاری و دانشگاهی</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+            <!-- RAG Assistant -->
+            <div class="proj-card" data-aos="fade-up">
+                <div class="proj-stripe" style="background:linear-gradient(90deg,#7c3aed,#a78bfa)"></div>
+                <div class="proj-body">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="text-2xl">🤖</span>
+                        <span class="plain-badge" data-lang-fa="خصوصی" data-lang-en="Private">خصوصی</span>
+                    </div>
+                    <h3 class="font-bold text-base mb-2" data-lang-fa="دستیار هوشمند قوانین دانشگاه" data-lang-en="University RAG Assistant">دستیار هوشمند قوانین دانشگاه</h3>
+                    <p class="text-sm leading-relaxed mb-4 flex-1 text-muted"
+                       data-lang-fa="سیستم پرسش‌وپاسخ بر پایه RAG با ChromaDB و Gemini API. پاسخ‌ها دقیق، مستند و مبتنی بر قوانین رسمی دانشگاه هستند."
+                       data-lang-en="RAG-based Q&A system for university regulations using ChromaDB and Gemini API. Accurate, cited answers based on official university rules.">
+                        سیستم پرسش‌وپاسخ بر پایه RAG با ChromaDB و Gemini API. پاسخ‌ها دقیق، مستند و مبتنی بر قوانین رسمی دانشگاه هستند.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="mono-tag">Python</span><span class="mono-tag">RAG</span>
+                        <span class="mono-tag">ChromaDB</span><span class="mono-tag">Gemini API</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Xtrusion -->
+            <div class="proj-card" data-aos="fade-up" data-aos-delay="50">
+                <div class="proj-stripe" style="background:linear-gradient(90deg,#0891b2,#06b6d4)"></div>
+                <div class="proj-body">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="text-2xl">🖨️</span>
+                        <span class="plain-badge" data-lang-fa="تجاری" data-lang-en="Commercial">تجاری</span>
+                    </div>
+                    <h3 class="font-bold text-base mb-2" data-lang-fa="ربات ایکستروژن" data-lang-en="Xtrusion Bot">ربات ایکستروژن</h3>
+                    <p class="text-sm leading-relaxed mb-4 flex-1 text-muted"
+                       data-lang-fa="ربات تجاری برند فیلامنت ۳D ایکستروژن روی تلگرام. سیستم کد تخفیف یکتا، پنل نمایندگان، مانیتورینگ اشتراک، CSV export و معماری کامل Docker Compose."
+                       data-lang-en="Commercial Telegram bot for 3D printing filament brand Xtrusion. Unique discount codes, representative panel, membership monitoring, CSV export, full Docker Compose with PostgreSQL & Redis.">
+                        ربات تجاری برند فیلامنت ۳D ایکستروژن روی تلگرام. سیستم کد تخفیف یکتا، پنل نمایندگان، مانیتورینگ اشتراک، CSV export و معماری کامل Docker Compose.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="mono-tag">Python</span><span class="mono-tag">aiogram</span>
+                        <span class="mono-tag">PostgreSQL</span><span class="mono-tag">Redis</span><span class="mono-tag">Docker</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mine -->
+            <div class="proj-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="proj-stripe" style="background:linear-gradient(90deg,#d97706,#f59e0b)"></div>
+                <div class="proj-body">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="text-2xl">⛏️</span>
+                        <span class="plain-badge" data-lang-fa="تجاری" data-lang-en="Commercial">تجاری</span>
+                    </div>
+                    <h3 class="font-bold text-base mb-2" data-lang-fa="سامانه مدیریت معدن" data-lang-en="Mine Management System">سامانه مدیریت معدن</h3>
+                    <p class="text-sm leading-relaxed mb-4 flex-1 text-muted"
+                       data-lang-fa="سامانه سازمانی برای کنترل کیفیت و ردیابی زنجیره تولید معدن. معماری لایه‌ای با DAO pattern، رمزنگاری AES، مستندسازی OpenAPI 3.0 و Docker."
+                       data-lang-en="Enterprise system for mine quality control and production chain traceability. Layered architecture with DAO pattern, AES encryption, OpenAPI 3.0 docs, and Docker.">
+                        سامانه سازمانی برای کنترل کیفیت و ردیابی زنجیره تولید معدن. معماری لایه‌ای با DAO pattern، رمزنگاری AES، مستندسازی OpenAPI 3.0 و Docker.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="mono-tag">Java</span><span class="mono-tag">Spring Boot</span>
+                        <span class="mono-tag">Docker</span><span class="mono-tag">OpenAPI</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Swarm Drones -->
+            <div class="proj-card" data-aos="fade-up" data-aos-delay="150">
+                <div class="proj-stripe" style="background:linear-gradient(90deg,#0d9488,#14b8a6)"></div>
+                <div class="proj-body">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="text-2xl">🛸</span>
+                        <a href="https://github.com/MH-2005/drone_swarm" target="_blank" rel="noopener noreferrer"
+                           class="plain-badge hover:border-primary transition-colors" style="text-decoration:none">↗ GitHub</a>
+                    </div>
+                    <h3 class="font-bold text-base mb-2" data-lang-fa="شبیه‌سازی پهپادهای دسته" data-lang-en="Swarm Drone Simulation">شبیه‌سازی پهپادهای دسته</h3>
+                    <p class="text-sm leading-relaxed mb-4 flex-1 text-muted"
+                       data-lang-fa="الگوریتم‌های هماهنگی برای پرواز گروهی خودکار پهپادها با Collision Avoidance در Gazebo Harmonic با ROS2 و PX4."
+                       data-lang-en="Coordination algorithms for autonomous drone swarm flight with Collision Avoidance in Gazebo Harmonic using ROS2 and PX4.">
+                        الگوریتم‌های هماهنگی برای پرواز گروهی خودکار پهپادها با Collision Avoidance در Gazebo Harmonic با ROS2 و PX4.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="mono-tag">Python</span><span class="mono-tag">ROS2</span>
+                        <span class="mono-tag">Gazebo</span><span class="mono-tag">PX4</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FPGA Fitness Timer -->
+            <div class="proj-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="proj-stripe" style="background:linear-gradient(90deg,#dc2626,#f87171)"></div>
+                <div class="proj-body">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="text-2xl">⏱️</span>
+                        <a href="https://github.com/MH-2005/FPGA-Fitness-Timer" target="_blank" rel="noopener noreferrer"
+                           class="plain-badge hover:border-primary transition-colors" style="text-decoration:none">↗ GitHub</a>
+                    </div>
+                    <h3 class="font-bold text-base mb-2" data-lang-fa="تایمر تناسب اندام روی FPGA" data-lang-en="FPGA Fitness Timer">تایمر تناسب اندام روی FPGA</h3>
+                    <p class="text-sm leading-relaxed mb-4 flex-1 text-muted"
+                       data-lang-fa="پروژه نهایی آزمایشگاه مدارهای منطقی دانشگاه امیرکبیر. سیستم تایمر دیجیتال برای تمرین ورزشی روی FPGA با Verilog."
+                       data-lang-en="Final project for Logic Circuits Lab at AUT. Digital fitness timing system for FPGA, designed and implemented in Verilog.">
+                        پروژه نهایی آزمایشگاه مدارهای منطقی دانشگاه امیرکبیر. سیستم تایمر دیجیتال برای تمرین ورزشی روی FPGA با Verilog.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="mono-tag">Verilog</span><span class="mono-tag">FPGA</span>
+                        <span class="mono-tag">Digital Design</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job Fair Bot -->
+            <div class="proj-card" data-aos="fade-up" data-aos-delay="250">
+                <div class="proj-stripe" style="background:linear-gradient(90deg,#059669,#10b981)"></div>
+                <div class="proj-body">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="text-2xl">💼</span>
+                        <span class="plain-badge" data-lang-fa="خصوصی" data-lang-en="Private">خصوصی</span>
+                    </div>
+                    <h3 class="font-bold text-base mb-2" data-lang-fa="ربات نمایشگاه کاریابی" data-lang-en="Job Fair Bot">ربات نمایشگاه کاریابی</h3>
+                    <p class="text-sm leading-relaxed mb-4 flex-1 text-muted"
+                       data-lang-fa="ربات dual-platform (تلگرام + بله) برای مدیریت نمایشگاه کاریابی با FSM-based onboarding، سرویس پروکسی فایل، Nginx، Docker و UFW hardening."
+                       data-lang-en="Dual-platform (Telegram + Bale) bot for job fair management with FSM-based onboarding, file proxy service, Nginx, Docker, and UFW hardening.">
+                        ربات dual-platform (تلگرام + بله) برای مدیریت نمایشگاه کاریابی با FSM-based onboarding، سرویس پروکسی فایل، Nginx، Docker و UFW hardening.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="mono-tag">Python</span><span class="mono-tag">Telegram</span>
+                        <span class="mono-tag">Bale</span><span class="mono-tag">Nginx</span><span class="mono-tag">Docker</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CA Lab -->
+            <div class="proj-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="proj-stripe" style="background:linear-gradient(90deg,#4f46e5,#818cf8)"></div>
+                <div class="proj-body">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="text-2xl">💻</span>
+                        <a href="https://github.com/MH-2005/computer-architecture-lab_2025_Fall" target="_blank" rel="noopener noreferrer"
+                           class="plain-badge hover:border-primary transition-colors" style="text-decoration:none">↗ GitHub</a>
+                    </div>
+                    <h3 class="font-bold text-base mb-2" data-lang-fa="آزمایشگاه معماری کامپیوتر" data-lang-en="Computer Architecture Lab">آزمایشگاه معماری کامپیوتر</h3>
+                    <p class="text-sm leading-relaxed mb-4 flex-1 text-muted"
+                       data-lang-fa="مجموعه جامع آزمایشگاه معماری کامپیوتر. پیاده‌سازی‌های دیجیتال با VHDL و Verilog، از مدارهای ترکیبی تا پردازنده‌های ساده."
+                       data-lang-en="Comprehensive Computer Architecture Lab. Digital designs in VHDL and Verilog, from combinational circuits to simple processors.">
+                        مجموعه جامع آزمایشگاه معماری کامپیوتر. پیاده‌سازی‌های دیجیتال با VHDL و Verilog، از مدارهای ترکیبی تا پردازنده‌های ساده.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="mono-tag">VHDL</span><span class="mono-tag">Verilog</span><span class="mono-tag">C</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FaceLock -->
+            <div class="proj-card" data-aos="fade-up" data-aos-delay="350">
+                <div class="proj-stripe" style="background:linear-gradient(90deg,#0369a1,#38bdf8)"></div>
+                <div class="proj-body">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="text-2xl">👁️</span>
+                        <a href="https://github.com/MH-2005/FaceLock_Project" target="_blank" rel="noopener noreferrer"
+                           class="plain-badge hover:border-primary transition-colors" style="text-decoration:none">↗ GitHub</a>
+                    </div>
+                    <h3 class="font-bold text-base mb-2">FaceLock — احراز هویت چهره</h3>
+                    <p class="text-sm leading-relaxed mb-4 flex-1 text-muted"
+                       data-lang-fa="سیستم احراز هویت بیومتریک با پردازش تصویر بلادرنگ. تشخیص چهره و کنترل دسترسی با OpenCV، رابط کاربری وب."
+                       data-lang-en="Biometric authentication system with real-time image processing. Face detection and access control using OpenCV with a web interface.">
+                        سیستم احراز هویت بیومتریک با پردازش تصویر بلادرنگ. تشخیص چهره و کنترل دسترسی با OpenCV، رابط کاربری وب.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="mono-tag">Python</span><span class="mono-tag">OpenCV</span><span class="mono-tag">HTML</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bale Bots -->
+            <div class="proj-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="proj-stripe" style="background:linear-gradient(90deg,#16a34a,#4ade80)"></div>
+                <div class="proj-body">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="text-2xl">💬</span>
+                        <span class="plain-badge" data-lang-fa="مجموعه" data-lang-en="Collection">مجموعه</span>
+                    </div>
+                    <h3 class="font-bold text-base mb-2" data-lang-fa="ربات‌های بله" data-lang-en="Bale Bots">ربات‌های بله</h3>
+                    <p class="text-sm leading-relaxed mb-4 flex-1 text-muted"
+                       data-lang-fa="مجموعه ربات‌های پلتفرم بله: بازی Snake به‌صورت inline، ربات خلاصه‌ساز متن، GameBot برای چند بازی، و ربات بازی «اسم فامیل» با FastAPI و Redis."
+                       data-lang-en="Collection of Bale platform bots: inline Snake game, text summarizer, GameBot for multiple games, and a party Name-Family game bot with FastAPI & Redis.">
+                        مجموعه ربات‌های پلتفرم بله: بازی Snake به‌صورت inline، ربات خلاصه‌ساز متن، GameBot برای چند بازی، و ربات بازی «اسم فامیل» با FastAPI و Redis.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mb-4">
+                        <span class="mono-tag">Python</span><span class="mono-tag">FastAPI</span>
+                        <span class="mono-tag">Redis</span><span class="mono-tag">Bale API</span>
+                    </div>
+                    <a href="https://github.com/MH-2005/bale-snake-bot" target="_blank" rel="noopener noreferrer" class="proj-link"
+                       data-lang-fa="مشاهده Snake Bot" data-lang-en="View Snake Bot">مشاهده Snake Bot ↗</a>
+                </div>
+            </div>
+
+            <!-- AP Project -->
+            <div class="proj-card" data-aos="fade-up" data-aos-delay="450">
+                <div class="proj-stripe" style="background:linear-gradient(90deg,#c2410c,#fb923c)"></div>
+                <div class="proj-body">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="text-2xl">🖥️</span>
+                        <a href="https://github.com/MH-2005/AP-Project" target="_blank" rel="noopener noreferrer"
+                           class="plain-badge hover:border-primary transition-colors" style="text-decoration:none">↗ GitHub</a>
+                    </div>
+                    <h3 class="font-bold text-base mb-2" data-lang-fa="پروژه برنامه‌نویسی پیشرفته" data-lang-en="Advanced Programming Project">پروژه برنامه‌نویسی پیشرفته</h3>
+                    <p class="text-sm leading-relaxed mb-4 flex-1 text-muted"
+                       data-lang-fa="اپلیکیشن دسکتاپ Java با GUI کامل (JavaFX)، الگوهای طراحی MVC و Singleton، و پیاده‌سازی کامل اصول OOP."
+                       data-lang-en="Desktop Java application with full GUI (JavaFX), MVC and Singleton design patterns, and complete OOP principles.">
+                        اپلیکیشن دسکتاپ Java با GUI کامل (JavaFX)، الگوهای طراحی MVC و Singleton، و پیاده‌سازی کامل اصول OOP.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="mono-tag">Java</span><span class="mono-tag">JavaFX</span>
+                        <span class="mono-tag">MVC</span><span class="mono-tag">OOP</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pac-Man + Guardian -->
+            <div class="proj-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="proj-stripe" style="background:linear-gradient(90deg,#a16207,#facc15)"></div>
+                <div class="proj-body">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="text-2xl">👾</span>
+                        <a href="https://github.com/MH-2005/projectPacmanBP" target="_blank" rel="noopener noreferrer"
+                           class="plain-badge hover:border-primary transition-colors" style="text-decoration:none">↗ GitHub</a>
+                    </div>
+                    <h3 class="font-bold text-base mb-2" data-lang-fa="پروژه‌های بازی" data-lang-en="Game Projects">پروژه‌های بازی</h3>
+                    <p class="text-sm leading-relaxed mb-4 flex-1 text-muted"
+                       data-lang-fa="بازسازی Pac-Man در C برای تسلط عمیق بر مدیریت حافظه سطح پایین. ساخت بازی Guardian of the Banner در Unity با AI رفتاری و اسکریپت‌نویسی."
+                       data-lang-en="Pac-Man remake in C for deep low-level memory management mastery. Also built Guardian of the Banner in Unity with behavioral AI and scripting.">
+                        بازسازی Pac-Man در C برای تسلط عمیق بر مدیریت حافظه سطح پایین. ساخت بازی Guardian of the Banner در Unity با AI رفتاری و اسکریپت‌نویسی.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="mono-tag">C</span><span class="mono-tag">Unity</span><span class="mono-tag">C#</span>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- /grid -->
+
+        <div class="text-center mt-10" data-aos="fade-up">
+            <a href="https://github.com/MH-2005" target="_blank" rel="noopener noreferrer" class="btn btn-ghost inline-flex">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                <span data-lang-fa="همه پروژه‌ها در گیت‌هاب" data-lang-en="All Projects on GitHub">همه پروژه‌ها در گیت‌هاب</span>
             </a>
-
-            <!-- Desktop Menu -->
-            <div class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium" style="color: var(--color-text)">
-                <a href="#home" class="hover:text-primary transition-colors" data-lang-fa="خانه" data-lang-en="Home">خانه</a>
-                <a href="#about" class="hover:text-primary transition-colors" data-lang-fa="درباره من" data-lang-en="About">درباره من</a>
-                <a href="#skills" class="hover:text-primary transition-colors" data-lang-fa="مهارت‌ها" data-lang-en="Skills">مهارت‌ها</a>
-                <a href="#resume" class="hover:text-primary transition-colors" data-lang-fa="سوابق" data-lang-en="Resume">سوابق</a>
-                <a href="#projects" class="hover:text-primary transition-colors" data-lang-fa="پروژه‌ها" data-lang-en="Projects">پروژه‌ها</a>
-                <a href="#contact" class="px-4 py-2 bg-primary text-white rounded-full hover:opacity-90 transition-opacity shadow-lg" data-lang-fa="تماس" data-lang-en="Contact">تماس</a>
-            </div>
-
-            <!-- Controls -->
-            <div class="flex items-center gap-2 md:gap-3 z-50 relative">
-                <!-- Theme Toggle -->
-                <button id="theme-toggle" class="p-2 rounded-full hover:bg-surface transition-colors border border-theme" aria-label="Toggle Theme">
-                    <span id="theme-icon">🌙</span>
-                </button>
-                
-                <!-- Language Toggle -->
-                <button id="lang-toggle" class="w-9 h-9 flex items-center justify-center rounded-md text-xs font-bold border border-theme hover:border-primary transition-colors" style="color: var(--color-text)">
-                    EN
-                </button>
-
-                <!-- Mobile Menu Button -->
-                <button id="mobile-btn" class="md:hidden p-2" style="color: var(--color-text)">
-                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
-                </button>
-            </div>
         </div>
+    </div>
+</section>
 
-        <!-- Mobile Menu Overlay -->
-        <div id="mobile-menu" class="fixed inset-0 bg-surface z-40 transform translate-x-full transition-transform duration-300 md:hidden flex flex-col justify-center items-center space-y-8 text-xl font-bold" style="color: var(--color-text)">
-            <a href="#home" class="mobile-link" data-lang-fa="خانه" data-lang-en="Home">خانه</a>
-            <a href="#about" class="mobile-link" data-lang-fa="درباره من" data-lang-en="About">درباره من</a>
-            <a href="#skills" class="mobile-link" data-lang-fa="مهارت‌ها" data-lang-en="Skills">مهارت‌ها</a>
-            <a href="#resume" class="mobile-link" data-lang-fa="سوابق" data-lang-en="Resume">سوابق</a>
-            <a href="#projects" class="mobile-link" data-lang-fa="پروژه‌ها" data-lang-en="Projects">پروژه‌ها</a>
-            <a href="#contact" class="mobile-link text-primary" data-lang-fa="تماس" data-lang-en="Contact">تماس</a>
-        </div>
-    </nav>
+<div class="divider"></div>
 
-    <!-- Hero Section -->
-    <section id="home" class="min-h-screen flex items-center pt-16 relative overflow-hidden">
-        <!-- Background Elements -->
-        <div class="absolute top-1/4 -right-20 w-64 h-64 md:w-96 md:h-96 rounded-full blur-3xl opacity-20" style="background-color: var(--color-primary)"></div>
-        <div class="absolute bottom-0 -left-20 w-64 h-64 md:w-96 md:h-96 rounded-full blur-3xl opacity-20" style="background-color: var(--color-accent)"></div>
-
-        <div class="container mx-auto px-4 relative z-10">
-            <div class="flex flex-col-reverse md:flex-row items-center gap-8 md:gap-12">
-                
-                <!-- Text Content -->
-                <div class="w-full md:w-1/2 text-center md:text-start mt-8 md:mt-0" data-aos="fade-up">
-                    <div class="inline-block px-3 py-1 mb-4 rounded-full bg-surface text-primary text-xs md:text-sm font-bold border border-theme shadow-sm">
-                        <span data-lang-fa="👋 سلام، من اینجام" data-lang-en="👋 Hi, I'm Here">👋 سلام، من اینجام</span>
-                    </div>
-                    <h1 class="text-4xl sm:text-5xl md:text-6xl font-black mb-4 leading-tight">
-                        <span data-lang-fa="محمدرضا" data-lang-en="Mohammadreza">محمدرضا</span> <br>
-                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent" data-lang-fa="حسن‌زاده" data-lang-en="Hassanzadeh">حسن‌زاده</span>
-                    </h1>
-                    <p class="text-base sm:text-lg md:text-xl text-muted mb-8 leading-relaxed max-w-lg mx-auto md:mx-0" data-lang-fa="مهندس نرم‌افزار و توسعه‌دهنده سیستم‌های هوشمند. با اشتیاق به حل مسائل پیچیده از طریق هوش مصنوعی و رباتیک." data-lang-en="Software Engineer & Intelligent Systems Developer. Passionate about solving complex problems through AI and Robotics.">
-                        مهندس نرم‌افزار و توسعه‌دهنده سیستم‌های هوشمند. با اشتیاق به حل مسائل پیچیده از طریق هوش مصنوعی و رباتیک.
-                    </p>
-                    
-                    <div class="flex flex-wrap justify-center md:justify-start gap-4">
-                        <a href="#projects" class="px-6 sm:px-8 py-3 bg-primary hover:opacity-90 text-white font-bold rounded-xl transition-all shadow-lg shadow-primary/30 text-sm sm:text-base" data-lang-fa="دیدن کارها" data-lang-en="View Work">دیدن کارها</a>
-                        <a href="#contact" class="px-6 sm:px-8 py-3 border border-theme hover:border-primary hover:text-primary font-bold rounded-xl transition-all bg-surface text-sm sm:text-base" data-lang-fa="تماس" data-lang-en="Contact">تماس</a>
-                    </div>
-
-                    <!-- Social Icons (Hero) -->
-                    <div class="mt-8 flex justify-center md:justify-start gap-6 text-muted">
-                        <a href="https://github.com/MH-2005" target="_blank" class="hover:text-primary transition-transform hover:scale-110"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
-                        <a href="https://www.linkedin.com/in/cemrh" target="_blank" class="hover:text-primary transition-transform hover:scale-110"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
-                        <a href="https://t.me/MRHK_E" target="_blank" class="hover:text-primary transition-transform hover:scale-110"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.371 0 0 5.371 0 12c0 6.629 5.371 12 12 12s12-5.371 12-12c0-6.629-5.371-12-12-12zm5.93 7.297l-1.6 7.553c-.121.543-.438.678-.888.422l-2.453-1.809-1.183 1.139c-.131.131-.241.241-.494.241l.176-2.497 4.545-4.104c.197-.176-.043-.274-.305-.098l-5.617 3.537-2.419-.756c-.527-.164-.537-.527.109-.779l9.447-3.646c.438-.164.822.098.676.779z"/></svg></a>
-                        <a href="mailto:m.r.hasanzadeh.k@gmail.com" class="hover:text-primary transition-transform hover:scale-110"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg></a>
-                    </div>
-                </div>
-
-                <!-- Hero Image -->
-                <div class="w-full md:w-1/2 flex justify-center relative px-4" data-aos="zoom-in">
-                    <div class="relative w-56 h-56 sm:w-72 sm:h-72 md:w-80 md:h-80">
-                        <div class="absolute inset-0 rounded-full blur-2xl opacity-30 animate-pulse" style="background-color: var(--color-primary)"></div>
-                        <img src="assets/profile.webp" alt="Mohammadreza" class="relative w-full h-full object-cover rounded-full border-4 shadow-2xl" style="border-color: var(--color-surface)">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About & Skills Section -->
-    <section id="about" class="py-16 md:py-20 bg-surface">
-        <div class="container mx-auto px-4 md:px-6">
-            <div class="text-center mb-12" data-aos="fade-up">
-                <h2 class="text-2xl md:text-4xl font-black mb-3" data-lang-fa="درباره و مهارت‌ها" data-lang-en="About & Skills">درباره و مهارت‌ها</h2>
-                <div class="w-16 h-1 mx-auto rounded-full" style="background-color: var(--color-primary)"></div>
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-12 items-start">
-                <!-- Bio Text -->
-                <div class="space-y-6 text-base md:text-lg leading-loose text-justify text-muted" data-aos="fade-left">
-                    <p data-lang-fa="من دانشجوی مهندسی کامپیوتر در دانشگاه صنعتی امیرکبیر هستم. مسیر من از علاقه به فناوری شروع شد و اکنون به دنیای هوش مصنوعی و توسعه نرم‌افزار رسیده است. همیشه در تلاش هستم تا با یادگیری مفاهیم عمیق، راه‌حل‌های خلاقانه برای چالش‌های واقعی پیدا کنم." data-lang-en="I am a Computer Engineering student at Amirkabir University of Technology. My journey started with a passion for tech and has led me to AI and software development. I constantly strive to find creative solutions to real-world challenges.">
-                        من دانشجوی مهندسی کامپیوتر در دانشگاه صنعتی امیرکبیر هستم. مسیر من از علاقه به فناوری شروع شد و اکنون به دنیای هوش مصنوعی و توسعه نرم‌افزار رسیده است. همیشه در تلاش هستم تا با یادگیری مفاهیم عمیق، راه‌حل‌های خلاقانه برای چالش‌های واقعی پیدا کنم.
-                    </p>
-                    <p data-lang-fa="در حال حاضر تمرکز اصلی من بر روی یادگیری ماشین (Machine Learning)، بینایی ماشین و سیستم‌های توزیع‌شده است. من معتقدم که ترکیب دانش مهندسی با نوآوری می‌تواند آینده را تغییر دهد." data-lang-en="My current focus is on Machine Learning, Computer Vision, and Distributed Systems. I believe combining engineering knowledge with innovation can shape the future.">
-                        در حال حاضر تمرکز اصلی من بر روی یادگیری ماشین (Machine Learning)، بینایی ماشین و سیستم‌های توزیع‌شده است. من معتقدم که ترکیب دانش مهندسی با نوآوری می‌تواند آینده را تغییر دهد.
-                    </p>
-                </div>
-
-                <!-- Animated Skill Bars -->
-                <div id="skills" class="space-y-6 w-full" data-aos="fade-right">
-                    
-                    <div class="skill-item">
-                        <div class="flex justify-between mb-2 text-sm font-medium">
-                            <span class="flex items-center gap-2">☕ Java & Spring Boot</span>
-                            <span class="text-primary">90%</span>
-                        </div>
-                        <div class="progress-container">
-                            <div class="progress-bar" data-width="90%"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div class="flex justify-between mb-2 text-sm font-medium">
-                            <span class="flex items-center gap-2">🐍 Python (AI/ML)</span>
-                            <span class="text-primary">85%</span>
-                        </div>
-                        <div class="progress-container">
-                            <div class="progress-bar" data-width="85%"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div class="flex justify-between mb-2 text-sm font-medium">
-                            <span class="flex items-center gap-2">⚙️ C / C++</span>
-                            <span class="text-primary">75%</span>
-                        </div>
-                        <div class="progress-container">
-                            <div class="progress-bar" data-width="75%"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div class="flex justify-between mb-2 text-sm font-medium">
-                            <span class="flex items-center gap-2">🗄️ SQL & Databases</span>
-                            <span class="text-primary">80%</span>
-                        </div>
-                        <div class="progress-container">
-                            <div class="progress-bar" data-width="80%"></div>
-                        </div>
-                    </div>
-
-                    <div class="pt-2 flex flex-wrap gap-2 justify-start">
-                        <span class="px-3 py-1 text-xs rounded-full border border-theme bg-surface text-muted">Git</span>
-                        <span class="px-3 py-1 text-xs rounded-full border border-theme bg-surface text-muted">Unity</span>
-                        <span class="px-3 py-1 text-xs rounded-full border border-theme bg-surface text-muted">Linux</span>
-                        <span class="px-3 py-1 text-xs rounded-full border border-theme bg-surface text-muted">OpenCV</span>
-                        <span class="px-3 py-1 text-xs rounded-full border border-theme bg-surface text-muted">Scrum</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Resume Section -->
-    <section id="resume" class="py-16 md:py-20">
-        <div class="container mx-auto px-4 md:px-6">
-            <div class="text-center mb-12" data-aos="fade-up">
-                <h2 class="text-2xl md:text-4xl font-black mb-3" data-lang-fa="مسیر تحصیلی و شغلی" data-lang-en="Experience & Education">مسیر تحصیلی و شغلی</h2>
-                <p class="text-muted text-sm md:text-base" data-lang-fa="تجربیات من تا به امروز" data-lang-en="My journey so far">تجربیات من تا به امروز</p>
-            </div>
-
-            <!-- Timeline items removed margins for better mobile fit -->
-            <div class="max-w-3xl mx-auto space-y-8">
-                
-                <!-- Item 1 -->
-                <div class="bg-surface p-6 rounded-xl border border-theme hover:border-primary transition-all shadow-sm" data-aos="fade-up">
-                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4">
-                        <h3 class="text-lg md:text-xl font-bold text-primary mb-1 sm:mb-0" data-lang-fa="کارشناسی مهندسی کامپیوتر" data-lang-en="B.Sc. Computer Engineering">کارشناسی مهندسی کامپیوتر</h3>
-                        <span class="text-xs font-bold px-3 py-1 rounded-full border border-theme text-muted" data-lang-fa="۱۴۰۲ - اکنون" data-lang-en="2023 - Present">۱۴۰۲ - اکنون</span>
-                    </div>
-                    <p class="text-muted font-medium mb-2 text-sm" data-lang-fa="دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)" data-lang-en="Amirkabir University of Technology">دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)</p>
-                    <p class="text-muted text-sm leading-relaxed opacity-80" data-lang-fa="دانشجوی فعال در زمینه‌های پژوهشی و عملی. تمرکز بر گرایش هوش مصنوعی و سیستم‌های نرم‌افزاری." data-lang-en="Active student in research and practical fields. Focusing on AI and Software Systems.">
-                        دانشجوی فعال در زمینه‌های پژوهشی و عملی. تمرکز بر گرایش هوش مصنوعی و سیستم‌های نرم‌افزاری.
-                    </p>
-                </div>
-
-                <!-- Item 2 -->
-                <div class="bg-surface p-6 rounded-xl border border-theme hover:border-primary transition-all shadow-sm" data-aos="fade-up">
-                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4">
-                        <h3 class="text-lg md:text-xl font-bold text-accent mb-1 sm:mb-0" data-lang-fa="دستیار آموزشی (TA)" data-lang-en="Teaching Assistant (TA)">دستیار آموزشی (TA)</h3>
-                        <span class="text-xs font-bold px-3 py-1 rounded-full border border-theme text-muted" data-lang-fa="سال ۱۴۰۴" data-lang-en="2025">سال ۱۴۰۴</span>
-                    </div>
-                    <p class="text-muted font-medium mb-2 text-sm" data-lang-fa="دانشگاه صنعتی امیرکبیر" data-lang-en="Amirkabir University of Technology">دانشگاه صنعتی امیرکبیر</p>
-                    <p class="text-muted text-sm leading-relaxed opacity-80" data-lang-fa="دستیار آموزشی درس مبانی برنامه‌نویسی. برگزاری کلاس‌های حل تمرین، منتورینگ دانشجویان و طراحی پروژه‌های درسی." data-lang-en="TA for Basic Programming course. Holding sessions, mentoring students, and designing projects.">
-                        دستیار آموزشی درس مبانی برنامه‌نویسی. برگزاری کلاس‌های حل تمرین، منتورینگ دانشجویان و طراحی پروژه‌های درسی.
-                    </p>
-                </div>
-
-                <!-- Item 3 -->
-                <div class="bg-surface p-6 rounded-xl border border-theme hover:border-primary transition-all shadow-sm" data-aos="fade-up">
-                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4">
-                        <h3 class="text-lg md:text-xl font-bold text-green-500 mb-1 sm:mb-0" data-lang-fa="کارآموز فنی" data-lang-en="Technical Intern">کارآموز فنی</h3>
-                        <span class="text-xs font-bold px-3 py-1 rounded-full border border-theme text-muted" data-lang-fa="تابستان ۱۴۰۲" data-lang-en="Summer 2023">تابستان ۱۴۰۲</span>
-                    </div>
-                    <p class="text-muted font-medium mb-2 text-sm" data-lang-fa="شرکت القا الکترونیک" data-lang-en="Elgha Electronic Co.">شرکت القا الکترونیک</p>
-                    <p class="text-muted text-sm leading-relaxed opacity-80" data-lang-fa="همکاری با تیم مهندسی در پروژه‌های طراحی صنعتی و آشنایی با فرآیندهای تولید تکنولوژیک." data-lang-en="Collaborated with engineering team on industrial design projects and learned manufacturing processes.">
-                        همکاری با تیم مهندسی در پروژه‌های طراحی صنعتی و آشنایی با فرآیندهای تولید تکنولوژیک.
-                    </p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="py-16 md:py-20 bg-surface">
-        <div class="container mx-auto px-4 md:px-6">
-            <div class="text-center mb-12" data-aos="fade-up">
-                <h2 class="text-2xl md:text-4xl font-black mb-3" data-lang-fa="پروژه‌های منتخب" data-lang-en="Selected Projects">پروژه‌های منتخب</h2>
-                <div class="w-16 h-1 mx-auto rounded-full" style="background-color: var(--color-primary)"></div>
-            </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-                
-                <!-- Project 1 -->
-                <div class="project-card rounded-xl overflow-hidden bg-bg group" data-aos="fade-up">
-                    <div class="h-40 bg-gradient-to-r from-blue-600 to-indigo-700 flex items-center justify-center text-5xl">🔐</div>
-                    <div class="p-5">
-                        <h3 class="text-lg font-bold mb-2">FaceLock Security</h3>
-                        <p class="text-muted text-xs md:text-sm mb-4 h-16 overflow-hidden leading-relaxed" data-lang-fa="سیستم امنیتی تشخیص چهره با استفاده از پایتون و OpenCV برای کنترل دسترسی هوشمند." data-lang-en="Face recognition security system using Python and OpenCV for smart access control.">
-                            سیستم امنیتی تشخیص چهره با استفاده از پایتون و OpenCV برای کنترل دسترسی هوشمند.
-                        </p>
-                        <div class="flex gap-2 mb-4">
-                            <span class="px-2 py-1 text-[10px] border border-theme rounded text-primary">Python</span>
-                            <span class="px-2 py-1 text-[10px] border border-theme rounded text-primary">OpenCV</span>
-                        </div>
-                        <a href="https://github.com/MH-2005/FaceLock_Project" target="_blank" class="block text-center w-full py-2 border border-theme text-muted text-sm rounded hover:bg-primary hover:text-white transition-colors" data-lang-fa="مشاهده کد" data-lang-en="View Code">مشاهده کد</a>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="project-card rounded-xl overflow-hidden bg-bg group" data-aos="fade-up" data-aos-delay="100">
-                    <div class="h-40 bg-gradient-to-r from-slate-700 to-gray-800 flex items-center justify-center text-5xl">🏭</div>
-                    <div class="p-5">
-                        <h3 class="text-lg font-bold mb-2" data-lang-fa="سیستم مدیریت معدن" data-lang-en="Mining System">سیستم مدیریت معدن</h3>
-                        <p class="text-muted text-xs md:text-sm mb-4 h-16 overflow-hidden leading-relaxed" data-lang-fa="نرم‌افزار دسکتاپ جامع برای مدیریت تولید و گزارش‌گیری در معادن با دیتابیس اختصاصی." data-lang-en="Desktop software for managing production and reporting in mines with dedicated database.">
-                            نرم‌افزار دسکتاپ جامع برای مدیریت تولید و گزارش‌گیری در معادن با دیتابیس اختصاصی.
-                        </p>
-                        <div class="flex gap-2 mb-4">
-                            <span class="px-2 py-1 text-[10px] border border-theme rounded text-primary">Java</span>
-                            <span class="px-2 py-1 text-[10px] border border-theme rounded text-primary">SQL</span>
-                        </div>
-                        <span class="block text-center w-full py-2 bg-surface text-muted text-sm rounded cursor-default" data-lang-fa="خصوصی" data-lang-en="Private">خصوصی</span>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="project-card rounded-xl overflow-hidden bg-bg group" data-aos="fade-up" data-aos-delay="200">
-                    <div class="h-40 bg-gradient-to-r from-teal-500 to-cyan-600 flex items-center justify-center text-5xl">🛸</div>
-                    <div class="p-5">
-                        <h3 class="text-lg font-bold mb-2">Swarm Drones</h3>
-                        <p class="text-muted text-xs md:text-sm mb-4 h-16 overflow-hidden leading-relaxed" data-lang-fa="شبیه‌سازی پرواز گروهی پهپادها با الگوریتم‌های هوش ازدحامی برای مسیریابی بهینه." data-lang-en="Drone swarm simulation using Swarm Intelligence algorithms for optimal pathfinding.">
-                            شبیه‌سازی پرواز گروهی پهپادها با الگوریتم‌های هوش ازدحامی برای مسیریابی بهینه.
-                        </p>
-                        <div class="flex gap-2 mb-4">
-                            <span class="px-2 py-1 text-xs border border-theme rounded text-primary">AI</span>
-                            <span class="px-2 py-1 text-xs border border-theme rounded text-primary">Algorithm</span>
-                        </div>
-                        <span class="block text-center w-full py-2 bg-surface text-muted text-sm rounded cursor-default" data-lang-fa="تحقیقاتی" data-lang-en="Research">تحقیقاتی</span>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="project-card rounded-xl overflow-hidden bg-bg group" data-aos="fade-up">
-                    <div class="h-40 bg-gradient-to-r from-yellow-500 to-orange-500 flex items-center justify-center text-5xl">👾</div>
-                    <div class="p-5">
-                        <h3 class="text-lg font-bold mb-2">Pac-Man Clone</h3>
-                        <p class="text-muted text-xs md:text-sm mb-4 h-16 overflow-hidden leading-relaxed" data-lang-fa="بازسازی بازی پک‌من با زبان C. پیاده‌سازی هوش مصنوعی ارواح و مدیریت حافظه." data-lang-en="Pac-Man remake in C. Implementing ghost AI and memory management.">
-                            بازسازی بازی پک‌من با زبان C. پیاده‌سازی هوش مصنوعی ارواح و مدیریت حافظه.
-                        </p>
-                        <div class="flex gap-2 mb-4">
-                            <span class="px-2 py-1 text-xs border border-theme rounded text-primary">C</span>
-                            <span class="px-2 py-1 text-xs border border-theme rounded text-primary">Game Dev</span>
-                        </div>
-                        <span class="block text-center w-full py-2 bg-surface text-muted text-sm rounded cursor-default" data-lang-fa="دانشگاهی" data-lang-en="Academic">دانشگاهی</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-16 md:py-20">
-        <div class="container mx-auto px-4 md:px-6">
-            <div class="rounded-3xl p-8 md:p-12 text-center text-white relative overflow-hidden shadow-2xl" style="background: linear-gradient(135deg, var(--color-primary), var(--color-accent));">
+<!-- ════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════ -->
+<section id="contact" class="py-16 md:py-20">
+    <div class="container mx-auto px-4 md:px-6">
+        <div class="max-w-2xl mx-auto">
+            <div class="contact-card" data-aos="fade-up">
                 <div class="relative z-10">
-                    <h2 class="text-2xl md:text-4xl font-black mb-4" data-lang-fa="همکاری با من" data-lang-en="Let's Connect">همکاری با من</h2>
-                    <p class="text-white/90 text-sm md:text-base mb-8 max-w-xl mx-auto" data-lang-fa="من همیشه آماده صحبت درباره ایده‌های نو و فرصت‌های همکاری هستم." data-lang-en="I'm always open to discussing new ideas and collaboration opportunities.">
-                        من همیشه آماده صحبت درباره ایده‌های نو و فرصت‌های همکاری هستم.
+                    <p class="eyebrow" data-lang-fa="تماس" data-lang-en="Contact">تماس</p>
+                    <h2 class="text-2xl md:text-3xl font-black mb-4"
+                        data-lang-fa="بریم یه چیزی بسازیم" data-lang-en="Let's build something">بریم یه چیزی بسازیم</h2>
+                    <p class="text-sm md:text-base mb-8 max-w-md mx-auto leading-relaxed text-muted"
+                       data-lang-fa="همیشه خوشحال می‌شم درباره پروژه‌های جدید، ایده‌های جالب، یا فرصت‌های همکاری صحبت کنم. ایمیل بهترین راه تماس باهامه."
+                       data-lang-en="Always happy to talk about new projects, interesting ideas, or collaboration opportunities. Email is the best way to reach me.">
+                        همیشه خوشحال می‌شم درباره پروژه‌های جدید، ایده‌های جالب، یا فرصت‌های همکاری صحبت کنم. ایمیل بهترین راه تماس باهامه.
                     </p>
-                    
-                    <div class="flex flex-wrap justify-center gap-4">
-                        <a href="mailto:m.r.hasanzadeh.k@gmail.com" class="flex items-center gap-2 px-6 py-3 bg-white text-blue-900 rounded-xl font-bold hover:bg-gray-100 transition-transform hover:-translate-y-1 shadow-lg text-sm">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                            <span data-lang-fa="ایمیل" data-lang-en="Email">ایمیل</span>
+
+                    <div class="flex flex-wrap justify-center gap-3 mb-8">
+                        <a href="mailto:m.r.hasanzadeh.k@gmail.com" class="btn btn-primary">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <span data-lang-fa="ارسال ایمیل" data-lang-en="Send Email">ارسال ایمیل</span>
                         </a>
-                        <a href="https://t.me/MRHK_E" target="_blank" class="flex items-center gap-2 px-6 py-3 bg-blue-500 border border-blue-400 text-white rounded-xl font-bold hover:bg-blue-400 transition-transform hover:-translate-y-1 shadow-lg text-sm">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.371 0 0 5.371 0 12c0 6.629 5.371 12 12 12s12-5.371 12-12c0-6.629-5.371-12-12-12zm5.93 7.297l-1.6 7.553c-.121.543-.438.678-.888.422l-2.453-1.809-1.183 1.139c-.131.131-.241.241-.494.241l.176-2.497 4.545-4.104c.197-.176-.043-.274-.305-.098l-5.617 3.537-2.419-.756c-.527-.164-.537-.527.109-.779l9.447-3.646c.438-.164.822.098.676.779z"/></svg>
+                        <a href="https://t.me/MRHK_E" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.371 0 0 5.371 0 12c0 6.629 5.371 12 12 12s12-5.371 12-12c0-6.629-5.371-12-12-12zm5.93 7.297l-1.6 7.553c-.121.543-.438.678-.888.422l-2.453-1.809-1.183 1.139c-.131.131-.241.241-.494.241l.176-2.497 4.545-4.104c.197-.176-.043-.274-.305-.098l-5.617 3.537-2.419-.756c-.527-.164-.537-.527.109-.779l9.447-3.646c.438-.164.822.098.676.779z"/></svg>
                             <span data-lang-fa="تلگرام" data-lang-en="Telegram">تلگرام</span>
                         </a>
+                        <a href="https://www.linkedin.com/in/cemrh" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                            <span data-lang-fa="لینکدین" data-lang-en="LinkedIn">لینکدین</span>
+                        </a>
                     </div>
 
-                    <!-- Social Icons Row -->
-                    <div class="mt-8 flex justify-center gap-6 pt-6 border-t border-white/20">
-                        <a href="https://www.linkedin.com/in/cemrh" target="_blank" class="text-white hover:text-blue-200 transition-transform hover:scale-110">
-                            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                        </a>
-                        <a href="https://github.com/MH-2005" target="_blank" class="text-white hover:text-gray-300 transition-transform hover:scale-110">
-                            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                        </a>
-                    </div>
+                    <p class="text-xs text-muted" style="font-family:var(--font-mono)">
+                        m.r.hasanzadeh.k@gmail.com
+                    </p>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Footer -->
-    <footer class="bg-surface border-t border-theme py-6 text-center transition-colors duration-300">
-        <div class="container mx-auto px-6">
-            <p class="text-muted text-xs md:text-sm" data-lang-fa="© ۱۴۰۳ محمدرضا حسن‌زاده. تمامی حقوق محفوظ است." data-lang-en="© 2025 Mohammadreza Hassanzadeh. All rights reserved.">© ۱۴۰۳ محمدرضا حسن‌زاده. تمامی حقوق محفوظ است.</p>
+<!-- ════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer class="py-6 text-center" style="border-top:1px solid var(--border)">
+    <div class="container mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+        <span class="text-xs text-muted" style="font-family:var(--font-mono)">MH-2005 · mr-hk.ir</span>
+        <p class="text-xs text-muted"
+           data-lang-fa="© ۱۴۰۴ محمدرضا حسن‌زاده" data-lang-en="© 2025 Mohammadreza Hassanzadeh">
+            © ۱۴۰۴ محمدرضا حسن‌زاده
+        </p>
+        <div class="flex gap-4">
+            <a href="https://github.com/MH-2005" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="text-muted hover:text-primary transition-colors">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/cemrh" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-muted hover:text-primary transition-colors">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
         </div>
-    </footer>
+    </div>
+</footer>
 
-    <!-- Scripts -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        // Init AOS
-        AOS.init({ duration: 800, once: true });
+<!-- ════════════════════════════════════════
+     SCRIPTS
+════════════════════════════════════════ -->
+<script src="assets/js/aos.js"></script>
+<script>
+    AOS.init({ duration: 650, once: true, offset: 55 });
 
-        // Elements
-        const body = document.body;
-        const themeToggle = document.getElementById('theme-toggle');
-        const themeIcon = document.getElementById('theme-icon');
-        const langToggle = document.getElementById('lang-toggle');
-        const langElements = document.querySelectorAll('[data-lang-fa]');
-        const mobileBtn = document.getElementById('mobile-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
+    const body        = document.body;
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon   = document.getElementById('theme-icon');
+    const langToggle  = document.getElementById('lang-toggle');
+    const langEls     = document.querySelectorAll('[data-lang-fa]');
+    const mobileBtn   = document.getElementById('mobile-btn');
+    const mobileMenu  = document.getElementById('mobile-menu');
+    const backToTop   = document.getElementById('back-to-top');
 
-        // --- Themes ---
-        const themes = ['theme-dark', 'theme-light', 'theme-code'];
-        const themeIcons = { 'theme-dark': '🌙', 'theme-light': '☀️', 'theme-code': '💻' };
-        
-        let currentThemeIndex = 0;
-        const savedTheme = localStorage.getItem('theme') || 'theme-dark';
-        currentThemeIndex = themes.indexOf(savedTheme);
-        if (currentThemeIndex === -1) currentThemeIndex = 0;
-        
-        function applyTheme(index) {
-            body.classList.remove(...themes);
-            body.classList.add(themes[index]);
-            themeIcon.textContent = themeIcons[themes[index]];
-            localStorage.setItem('theme', themes[index]);
+    /* ── THEMES ── */
+    const themes     = ['theme-dark', 'theme-light', 'theme-code'];
+    const themeIcons = { 'theme-dark':'🌙', 'theme-light':'☀️', 'theme-code':'💻' };
+
+    let themeIdx = Math.max(0, themes.indexOf(localStorage.getItem('theme') || 'theme-dark'));
+
+    function applyTheme(i) {
+        body.classList.remove(...themes);
+        body.classList.add(themes[i]);
+        themeIcon.textContent = themeIcons[themes[i]];
+        localStorage.setItem('theme', themes[i]);
+    }
+    applyTheme(themeIdx);
+    themeToggle.addEventListener('click', () => { themeIdx = (themeIdx + 1) % themes.length; applyTheme(themeIdx); });
+
+    /* ── LANGUAGE ── */
+    let lang = localStorage.getItem('lang') || 'fa';
+
+    function applyLang(l) {
+        document.documentElement.lang = l;
+        document.documentElement.dir  = l === 'fa' ? 'rtl' : 'ltr';
+        langToggle.innerText = l === 'fa' ? 'EN' : 'FA';
+        langEls.forEach(el => {
+            const v = el.getAttribute('data-lang-' + l);
+            if (v) el.innerText = v;
+        });
+        const titleEl = document.querySelector('title');
+        if (titleEl) {
+            const tv = titleEl.getAttribute('data-lang-' + l);
+            if (tv) titleEl.innerText = tv;
         }
-        applyTheme(currentThemeIndex);
+        localStorage.setItem('lang', l);
+    }
+    applyLang(lang);
+    langToggle.addEventListener('click', () => { lang = lang === 'fa' ? 'en' : 'fa'; applyLang(lang); });
 
-        themeToggle.addEventListener('click', () => {
-            currentThemeIndex = (currentThemeIndex + 1) % themes.length;
-            applyTheme(currentThemeIndex);
-        });
+    /* ── MOBILE MENU ── */
+    mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('translate-x-full'));
+    document.querySelectorAll('.mobile-link').forEach(a => {
+        a.addEventListener('click', () => mobileMenu.classList.add('translate-x-full'));
+    });
 
-        // --- Language ---
-        let currentLang = localStorage.getItem('lang') || 'fa';
-        function applyLanguage(lang) {
-            document.documentElement.lang = lang;
-            document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr';
-            langToggle.innerText = lang === 'fa' ? 'EN' : 'FA';
-            langElements.forEach(el => el.innerText = el.getAttribute(`data-lang-${lang}`));
-            localStorage.setItem('lang', lang);
-        }
-        applyLanguage(currentLang);
+    /* ── BACK TO TOP ── */
+    window.addEventListener('scroll', () => {
+        backToTop.classList.toggle('visible', window.scrollY > 400);
+    }, { passive: true });
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
-        langToggle.addEventListener('click', () => {
-            currentLang = currentLang === 'fa' ? 'en' : 'fa';
-            applyLanguage(currentLang);
-        });
+    /* ── TYPING ANIMATION ── */
+    const typingEl = document.getElementById('typing-text');
+    const rolesFa  = ['توسعه‌دهنده بک‌اند', 'علاقه‌مند به هوش مصنوعی', 'طراح سیستم‌های FPGA', 'دستیار آموزشی', 'توسعه‌دهنده ربات'];
+    const rolesEn  = ['Backend Developer', 'AI/ML Enthusiast', 'FPGA & Embedded Dev', 'Teaching Assistant', 'Bot Developer'];
+    let rIdx = 0, cIdx = 0, deleting = false;
 
-        // --- Mobile Menu ---
-        mobileBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('translate-x-full');
-        });
-        document.querySelectorAll('.mobile-link').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('translate-x-full');
-            });
-        });
+    function typeNext() {
+        const roles   = lang === 'fa' ? rolesFa : rolesEn;
+        const current = roles[rIdx];
+        cIdx += deleting ? -1 : 1;
+        typingEl.textContent = current.substring(0, cIdx);
 
-        // --- Skill Bars Animation ---
-        const skillSection = document.getElementById('skills');
-        const progressBars = document.querySelectorAll('.progress-bar');
-        let animated = false;
-
-        function animateSkills() {
-            if (animated || !skillSection) return;
-            const sectionPos = skillSection.getBoundingClientRect().top;
-            const screenPos = window.innerHeight / 1.3;
-
-            if (sectionPos < screenPos) {
-                progressBars.forEach(bar => {
-                    bar.style.width = bar.getAttribute('data-width');
-                });
-                animated = true;
-            }
-        }
-        window.addEventListener('scroll', animateSkills);
-    </script>
+        let delay = deleting ? 45 : 85;
+        if (!deleting && cIdx === current.length) { delay = 2200; deleting = true; }
+        else if (deleting && cIdx === 0)           { deleting = false; rIdx = (rIdx + 1) % roles.length; delay = 350; }
+        setTimeout(typeNext, delay);
+    }
+    typeNext();
+</script>
 </body>
 </html>
