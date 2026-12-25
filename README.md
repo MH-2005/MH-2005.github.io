@@ -1,17 +1,21 @@
-# Personal Portfolio Website
+# Mohammadreza Hassanzadeh — Personal Portfolio (`mr-hk.ir`)
 
-A lightweight, single-page (SPA) portfolio website designed to showcase skills and projects.
+A fast, zero-dependency, bilingual (Persian RTL & English LTR) personal portfolio built with semantic HTML5, modern CSS, and vanilla JavaScript.
 
 [Live Demo](https://mr-hk.ir/)
 
-## Features
+## Key Highlights
 
-* 🌓 **3 Color Themes**: Dark, Light, and Code mode
-* 🌍 **Bilingual**: Full English (LTR) & Persian (RTL) support
-* ⚡ **Fast & Lightweight**: Built with Vanilla JavaScript and Tailwind CSS
-* 📱 **Fully Responsive**: Optimized for mobile and desktop
+- **Ultra-Fast Performance**: Zero external JS frameworks or unused CSS bundles (~450 KB removed, `profile.webp` compressed by ~90%).
+- **3 Cohesive Themes**: Dark Obsidian, Light Architectural, and Terminal Code mode.
+- **Full Bilingual Support**: Instant Persian (RTL) & English (LTR) switching with persistent preferences.
+- **Interactive UX**:
+  - Command Palette (`Ctrl+K` / `⌘K`) for instant navigation, project search, and quick actions
+  - Interactive RAG Pipeline & Enterprise Backend Architecture explorers
+  - Cross-filterable Skills Matrix linked directly to the Projects Explorer
+  - Live project search, category filters, and detailed project modals
+  - One-click email copy with toast feedback and smart contact form
 
-## Usage
+## Deployment (GitHub Pages)
 
-1. Download the repository
-2. Open `index.html` in your browser
+Push the contents of this folder directly to the root of your `MH-2005.github.io` repository.

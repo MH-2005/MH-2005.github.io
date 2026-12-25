@@ -4,895 +4,1309 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>محمدرضا حسن‌زاده | مهندس هوش مصنوعی و توسعه‌دهنده بک‌اند</title>
-<meta name="description" content="محمدرضا حسن‌زاده — مهندس هوش مصنوعی (LLM و RAG) و توسعه‌دهنده بک‌اند. سازنده دستیارهای هوشمند و سرویس‌های سازمانی با Java/Spring Boot و Python. دانشجوی مهندسی کامپیوتر دانشگاه صنعتی امیرکبیر.">
-<meta name="keywords" content="AI Engineer, Backend Developer, LLM, RAG, Retrieval Augmented Generation, Chatbot, Machine Learning, ChromaDB, Gemini, Python, Java, Spring Boot, Django, Docker, Networks, Microservices, FPGA, محمدرضا حسن‌زاده, هوش مصنوعی, توسعه بک‌اند">
+<meta name="description" content="محمدرضا حسن‌زاده — مهندس هوش مصنوعی (LLM و RAG) و توسعه‌دهنده بک‌اند. دانشجوی مهندسی کامپیوتر دانشگاه صنعتی امیرکبیر.">
+<meta name="keywords" content="AI Engineer, Backend Developer, LLM, RAG, Python, Java, Spring Boot, Docker, Networks, Microservices, FPGA, محمدرضا حسن‌زاده">
 <meta name="author" content="Mohammadreza Hassanzadeh">
-<meta name="theme-color" content="#080B12">
+<meta name="theme-color" content="#090B10">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://mr-hk.ir/">
 
-<!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mr-hk.ir/">
 <meta property="og:title" content="محمدرضا حسن‌زاده | مهندس هوش مصنوعی و توسعه‌دهنده بک‌اند">
-<meta property="og:description" content="مهندس هوش مصنوعی (LLM و RAG) و توسعه‌دهنده بک‌اند — سازنده دستیارهای هوشمند و سرویس‌های سازمانی.">
+<meta property="og:description" content="مهندس هوش مصنوعی (LLM و RAG) و توسعه‌دهنده بک‌اند — دانشجوی مهندسی کامپیوتر دانشگاه صنعتی امیرکبیر.">
 <meta property="og:image" content="https://mr-hk.ir/assets/profile.webp">
 <meta property="og:locale" content="fa_IR">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="محمدرضا حسن‌زاده | مهندس هوش مصنوعی و توسعه‌دهنده بک‌اند">
-<meta name="twitter:description" content="مهندس هوش مصنوعی (LLM و RAG) و توسعه‌دهنده بک‌اند — سازنده دستیارهای هوشمند و سرویس‌های سازمانی.">
+<meta name="twitter:description" content="مهندس هوش مصنوعی (LLM و RAG) و توسعه‌دهنده بک‌اند.">
 <meta name="twitter:image" content="https://mr-hk.ir/assets/profile.webp">
 
-<link rel="icon" href="assets/favicon.ico">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preload" href="assets/profile.webp" as="image" type="image/webp">
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Mohammadreza Hassanzadeh","alternateName":["محمدرضا حسن‌زاده","MH-2005","MRHK"],"url":"https://mr-hk.ir","image":"https://mr-hk.ir/assets/profile.webp","email":"m.r.hasanzadeh.k@gmail.com","telephone":"+989909156166","address":{"@type":"PostalAddress","addressLocality":"Tehran","addressCountry":"IR"},"sameAs":["https://github.com/MH-2005","https://www.linkedin.com/in/cemrh","https://t.me/MRHK_E"],"jobTitle":"AI Engineer & Backend Developer","worksFor":{"@type":"Organization","name":"Aino Software Group"},"knowsAbout":["Artificial Intelligence","Large Language Models","Retrieval Augmented Generation","Machine Learning","Backend Development","Spring Boot","Microservices","Computer Networks","Python","Java","Docker","FPGA"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Amirkabir University of Technology"}}
 </script>
 
+<!-- FONT_HOOK -->
 <style>
-/* ═══════════════ FONTS ═══════════════ */
 @font-face{font-family:'Vazirmatn';src:url('assets/fonts/Vazirmatn-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'Vazirmatn';src:url('assets/fonts/Vazirmatn-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:'Inter';src:url('assets/fonts/Inter-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'Inter';src:url('assets/fonts/Inter-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+</style>
 
-/* ═══════════════ TOKENS ═══════════════ */
+<style>
 :root{
-  --font-fa:'Vazirmatn',system-ui,sans-serif;
-  --font-en:'Inter',system-ui,sans-serif;
-  --font-mono:'JetBrains Mono','Courier New',monospace;
+  --font-fa:'Vazirmatn',system-ui,-apple-system,sans-serif;
+  --font-en:'Inter',system-ui,-apple-system,sans-serif;
+  --font-mono:'JetBrains Mono','Vazirmatn',ui-monospace,SFMono-Regular,Menlo,monospace;
 
-  --bg:#080B12; --bg2:#0B0F18; --surf:#10151F; --surf2:#151B28;
-  --line:#1E2633; --line-h:#2C384A;
-  --txt:#EAEEF5; --mu:#828DA0; --faint:#4E5A6E;
+  /* Upgraded Palette: Deep Obsidian Graphite + Crisp Emerald-Mint + Warm Champagne */
+  --bg:#090B10;
+  --surface:#11151E;
+  --surface-2:#161C28;
+  --pill-bg:rgba(19,24,35,.82);
+  --border:rgba(255,255,255,.085);
+  --border-h:rgba(52,211,153,.35);
+  --inset:rgba(255,255,255,.05);
 
-  --ai:#8B7CFF;            /* neural violet */
-  --ai2:#4CC9F0;           /* signal cyan */
-  --signal:#5EEAD4;        /* teal accent */
-  --signal-dim:#123A38;
-  --amber:#F5A623;
-  --amber-dim:#3A2E14;
-  --glow:rgba(139,124,255,.20);
-  --grad:linear-gradient(120deg,#8B7CFF,#4CC9F0 60%,#5EEAD4);
-  --nav-bg:rgba(8,11,18,.72);
+  --text:#F1F5F9;
+  --text-2:#94A3B8;
+  --text-3:#64748B;
+
+  --accent:#34D399;
+  --accent-2:#2DD4BF;
+  --accent-soft:rgba(52,211,153,.11);
+  --accent-border:rgba(52,211,153,.28);
+  --warm:#FBBF24;
+
+  --cta-bg:#F8FAFC;
+  --cta-text:#090B10;
+
+  --glow-1:rgba(45,212,191,.13);
+  --glow-2:rgba(56,189,248,.09);
+  --blob-a:#D8E4DF;
+  --blob-b:#B8D0C8;
 }
+
 [data-theme="light"]{
-  --bg:#F5F6FB; --bg2:#EEF0F7; --surf:#FFFFFF; --surf2:#F4F6FB;
-  --line:#E3E6F0; --line-h:#C8CEDE;
-  --txt:#111528; --mu:#525C72; --faint:#8B94A8;
-  --ai:#6D5DE6; --ai2:#0E9FD6; --signal:#0E9488; --signal-dim:#D3F0EC;
-  --amber:#B5790F; --amber-dim:#F6E9CC;
-  --glow:rgba(109,93,230,.14);
-  --grad:linear-gradient(120deg,#6D5DE6,#0E9FD6 60%,#0E9488);
-  --nav-bg:rgba(245,246,251,.85);
+  --bg:#F6F8FA;
+  --surface:#FFFFFF;
+  --surface-2:#F1F5F9;
+  --pill-bg:rgba(255,255,255,.88);
+  --border:rgba(15,23,42,.09);
+  --border-h:rgba(13,148,136,.35);
+  --inset:rgba(255,255,255,.95);
+
+  --text:#0F172A;
+  --text-2:#475569;
+  --text-3:#64748B;
+
+  --accent:#0D9488;
+  --accent-2:#0F766E;
+  --accent-soft:rgba(13,148,136,.09);
+  --accent-border:rgba(13,148,136,.26);
+  --warm:#D97706;
+
+  --cta-bg:#0F172A;
+  --cta-text:#F8FAFC;
+
+  --glow-1:rgba(13,148,136,.08);
+  --glow-2:rgba(56,189,248,.07);
+  --blob-a:#DCEAE5;
+  --blob-b:#C3DDD5;
 }
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:80px}
-body{background:var(--bg);color:var(--txt);font-family:var(--font-fa);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased;position:relative}
+html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:96px}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--font-fa);
+  font-size:15.5px;
+  line-height:1.8;
+  overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+  transition:background .25s ease,color .25s ease;
+}
 html[lang="en"] body{font-family:var(--font-en)}
 a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-::selection{background:var(--ai);color:#fff}
+button,input{font-family:inherit;color:inherit}
+img{max-width:100%;height:auto;display:block}
+::selection{background:var(--accent);color:#090B10}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
 
-body::before{
-  content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.4;
-  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-  background-size:60px 60px;
-  -webkit-mask-image:radial-gradient(ellipse 90% 55% at 50% 0%,#000 0%,transparent 72%);
-  mask-image:radial-gradient(ellipse 90% 55% at 50% 0%,#000 0%,transparent 72%);
+/* Persian RTL typography guard: keep connected Arabic/Persian glyphs crisp */
+html[lang="fa"] .nav-link,
+html[lang="fa"] .eyebrow,
+html[lang="fa"] .sec-title,
+html[lang="fa"] .proj-cat,
+html[lang="fa"] .proj-meta,
+html[lang="fa"] .exp-date,
+html[lang="fa"] .code-tag,
+html[lang="fa"] .fbtn,
+html[lang="fa"] .tag{letter-spacing:0!important}
+
+.wrap{max-width:1040px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem);position:relative;z-index:2}
+
+/* ══════════ FLOATING CAPSULE NAVBAR (Signature Element) ══════════ */
+.nav-outer{
+  position:sticky;top:1.15rem;z-index:60;
+  max-width:1040px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem);
 }
-body::after{
-  content:'';position:fixed;top:-20%;right:-10%;width:60vw;height:60vw;z-index:0;pointer-events:none;
-  background:radial-gradient(circle at 50% 50%,var(--glow),transparent 60%);filter:blur(40px);opacity:.7;
+.nav-pill{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  background:var(--pill-bg);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border:1px solid var(--border);
+  border-radius:999px;
+  padding:.6rem 1.25rem;
+  box-shadow:0 12px 32px rgba(0,0,0,.22),inset 0 1px 0 var(--inset);
+  transition:border-color .2s ease;
+}
+[data-theme="light"] .nav-pill{box-shadow:0 10px 28px rgba(15,23,42,.06),inset 0 1px 0 var(--inset)}
+.brand{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-weight:700;font-size:.98rem;color:var(--text);white-space:nowrap;
+}
+.brand-dot{
+  width:9px;height:9px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  box-shadow:0 0 12px var(--accent);
+}
+.nav-links{display:flex;align-items:center;gap:1.65rem}
+.nav-link{
+  font-size:.88rem;font-weight:500;color:var(--accent);
+  opacity:.88;transition:opacity .18s ease,transform .18s ease;white-space:nowrap;
+}
+.nav-link:hover,.nav-link.active{opacity:1;text-shadow:0 0 18px rgba(52,211,153,.35)}
+.nav-right{display:flex;align-items:center;gap:.45rem}
+.sicon{
+  width:32px;height:32px;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  color:var(--accent);background:transparent;border:1px solid transparent;
+  transition:all .18s ease;cursor:pointer;
+}
+.sicon:hover{background:var(--accent-soft);border-color:var(--accent-border);transform:translateY(-1px)}
+.sicon svg{width:16px;height:16px}
+.nav-sep{width:1px;height:18px;background:var(--border);margin:0 .15rem}
+.tbtn{
+  height:30px;padding:0 .65rem;border-radius:999px;
+  background:var(--surface-2);border:1px solid var(--border);
+  color:var(--text-2);font-size:.74rem;font-weight:600;
+  display:inline-flex;align-items:center;justify-content:center;gap:.3rem;
+  cursor:pointer;transition:all .18s ease;
+}
+.tbtn:hover{color:var(--text);border-color:var(--border-h)}
+.tbtn svg{width:14px;height:14px}
+
+/* ══════════ HERO SECTION (2-Column + Organic Blob Portrait) ══════════ */
+.hero{
+  padding:clamp(3.75rem,8vw,6.25rem) 0 clamp(3rem,6vw,5rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,4.5rem);
+  align-items:center;position:relative;
+}
+.hero-copy{display:flex;flex-direction:column;gap:1.25rem}
+.hero-title{
+  font-size:clamp(2.1rem,4.4vw,3.35rem);
+  font-weight:700;line-height:1.22;color:var(--text);
+  letter-spacing:-.02em;
+}
+html[lang="fa"] .hero-title{letter-spacing:0;line-height:1.3}
+.hero-title .hl{color:var(--accent)}
+.hero-desc{
+  font-size:clamp(.96rem,1.25vw,1.06rem);
+  color:var(--text-2);line-height:1.9;max-width:52ch;
+}
+.hero-ctas{display:flex;align-items:center;flex-wrap:wrap;gap:1.35rem;margin-top:.4rem}
+.btn-pill{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  background:var(--cta-bg);color:var(--cta-text);
+  font-weight:700;font-size:.9rem;
+  padding:.78rem 1.65rem;border-radius:999px;border:none;cursor:pointer;
+  box-shadow:0 10px 26px rgba(0,0,0,.22);
+  transition:transform .2s cubic-bezier(.16,1,.3,1),box-shadow .2s ease,opacity .2s ease;
+}
+.btn-pill:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(52,211,153,.18)}
+.btn-pill svg{width:16px;height:16px}
+.link-ghost{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-weight:600;font-size:.94rem;color:var(--accent);
+  transition:gap .2s ease,opacity .2s ease;
+}
+.link-ghost:hover{gap:.75rem;opacity:.92}
+.link-ghost svg{width:16px;height:16px}
+
+/* Portrait on Organic Blob (Dribbble Signature) */
+.hero-visual{
+  position:relative;display:flex;align-items:center;justify-content:center;
+  padding:1rem;
+}
+.blob-stage{
+  position:relative;width:min(340px,100%);aspect-ratio:1/1.05;
+  display:flex;align-items:flex-end;justify-content:center;
+}
+.blob-bg{
+  position:absolute;inset:6% 4% 2% 4%;
+  background:linear-gradient(145deg,var(--blob-a),var(--blob-b));
+  border-radius:58% 42% 48% 52% / 44% 56% 44% 56%;
+  box-shadow:0 28px 70px rgba(0,0,0,.35),0 0 90px var(--glow-1);
+  transition:border-radius .6s ease;
+}
+.blob-stage:hover .blob-bg{border-radius:46% 54% 55% 45% / 54% 44% 56% 46%}
+.blob-ring{
+  position:absolute;inset:2% 0 -2% 0;
+  border:1px solid var(--accent-border);
+  border-radius:52% 48% 44% 56% / 50% 42% 58% 50%;
+  pointer-events:none;opacity:.55;
+}
+.portrait-frame{
+  position:relative;z-index:2;
+  width:86%;height:94%;
+  border-radius:56% 44% 48% 52% / 42% 54% 46% 58%;
+  overflow:hidden;
+  box-shadow:0 20px 44px rgba(0,0,0,.32);
+}
+.portrait-frame img{
+  width:100%;height:100%;object-fit:cover;object-position:center 16%;
+  filter:grayscale(88%) contrast(1.06);
+  transition:filter .45s ease,transform .5s cubic-bezier(.16,1,.3,1);
+}
+.blob-stage:hover .portrait-frame img{filter:grayscale(0%) contrast(1.02);transform:scale(1.03)}
+
+/* ══════════ ROLE SPOTLIGHT + HARMONIZED MATTE CAROUSEL (Section 2) ══════════ */
+.spotlight-sec{
+  position:relative;padding:clamp(3.5rem,7vw,5.5rem) 0;
+}
+.ambient-glow{
+  position:absolute;inset:-40px 0 auto 0;height:420px;
+  background:radial-gradient(ellipse 60% 55% at 50% 45%,var(--glow-1),var(--glow-2) 48%,transparent 75%);
+  pointer-events:none;z-index:0;
+}
+.spotlight-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:.88fr 1.12fr;gap:clamp(2rem,4vw,3.5rem);
+  align-items:center;
+}
+.eyebrow{
+  font-size:.86rem;font-weight:600;color:var(--accent);
+  margin-bottom:.45rem;display:inline-block;
+}
+.spot-title{
+  font-size:clamp(1.65rem,3vw,2.25rem);font-weight:700;
+  line-height:1.3;color:var(--text);margin-bottom:.85rem;
+}
+.spot-desc{font-size:.94rem;color:var(--text-2);line-height:1.9;max-width:42ch}
+
+/* Carousel */
+.carousel-wrap{position:relative;overflow:hidden;padding:.25rem 0}
+.carousel-track{
+  display:flex;gap:1.1rem;
+  overflow-x:auto;scroll-snap-type:x mandatory;
+  scrollbar-width:none;-ms-overflow-style:none;
+  padding:.35rem .15rem .85rem;
+}
+.carousel-track::-webkit-scrollbar{display:none}
+.stack-card{
+  flex:0 0 210px;min-height:228px;
+  scroll-snap-align:start;
+  border-radius:26px;padding:1.45rem 1.35rem;
+  display:flex;flex-direction:column;justify-content:space-between;
+  position:relative;cursor:pointer;border:1px solid rgba(255,255,255,.18);
+  transition:transform .28s cubic-bezier(.16,1,.3,1),box-shadow .28s ease;
+  user-select:none;
+}
+.stack-card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(0,0,0,.32)}
+.stack-card.c-mint{background:linear-gradient(150deg,#D8F3DC 0%,#B4E4C6 100%);color:#0A261B}
+.stack-card.c-sand{background:linear-gradient(150deg,#FDE6C4 0%,#F5CB92 100%);color:#291807}
+.stack-card.c-ice{background:linear-gradient(150deg,#D9ECFA 0%,#B8D8F2 100%);color:#0C1E33}
+.stack-card.c-mist{background:linear-gradient(150deg,#E4E7F5 0%,#CCD2EC 100%);color:#161930}
+.stack-card.c-clay{background:linear-gradient(150deg,#F4DDD4 0%,#E6C0B2 100%);color:#2B140E}
+
+.sc-top{display:flex;align-items:center;justify-content:space-between}
+.sc-icon{
+  width:46px;height:46px;border-radius:14px;
+  background:rgba(255,255,255,.55);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 12px rgba(0,0,0,.06);
+}
+.sc-icon svg{width:24px;height:24px}
+.sc-num{font-family:var(--font-mono);font-size:.76rem;font-weight:700;opacity:.55}
+.sc-body h3{font-size:1.06rem;font-weight:700;line-height:1.35;margin-bottom:.25rem}
+.sc-body p{font-size:.8rem;opacity:.78;line-height:1.55}
+
+/* Pagination Pill Dots (Dribbble Signature) */
+.carousel-ctrl{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  margin-top:.75rem;
+}
+.dots{display:flex;align-items:center;gap:.45rem}
+.dot{
+  width:8px;height:8px;border-radius:999px;border:none;padding:0;
+  background:var(--text-3);opacity:.45;cursor:pointer;
+  transition:width .28s cubic-bezier(.16,1,.3,1),background .2s ease,opacity .2s ease;
+}
+.dot.active{width:28px;background:var(--text);opacity:1}
+.c-arrows{display:flex;align-items:center;gap:.4rem}
+.c-arrow{
+  width:32px;height:32px;border-radius:50%;
+  background:var(--surface);border:1px solid var(--border);
+  color:var(--text-2);display:inline-flex;align-items:center;justify-content:center;
+  cursor:pointer;transition:all .18s ease;
+}
+.c-arrow:hover{color:var(--accent);border-color:var(--border-h)}
+.c-arrow svg{width:15px;height:15px}
+
+/* ══════════ SECTION HEADINGS (Dribbble Light-Weight Editorial) ══════════ */
+.sec{padding:clamp(3.25rem,6.5vw,5rem) 0;position:relative}
+.sec-title{
+  font-size:clamp(1.65rem,3.1vw,2.35rem);
+  font-weight:400;line-height:1.35;color:var(--text);
+  margin-bottom:2rem;
+}
+.sec-title span{display:block;color:var(--text-2);font-weight:400}
+
+/* ══════════ TECHNICAL SKILLS GRID (5 Dark Thin-Border Cards) ══════════ */
+.skills-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem;
+  align-items:start;
+}
+.skill-card{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:20px;padding:1.45rem 1.5rem;
+  box-shadow:inset 0 1px 0 var(--inset);
+  transition:border-color .22s ease,transform .22s ease;
+}
+.skill-card:hover{border-color:var(--border-h);transform:translateY(-2px)}
+.skill-card h3{
+  font-size:1rem;font-weight:700;color:var(--text);
+  margin-bottom:1rem;display:flex;align-items:center;justify-content:space-between;
+}
+.skill-card h3 small{font-family:var(--font-mono);font-size:.72rem;font-weight:500;color:var(--accent);opacity:.85}
+.skill-list{list-style:none;display:flex;flex-direction:column;gap:.62rem}
+.skill-item{
+  display:flex;align-items:center;gap:.65rem;
+  font-size:.89rem;color:var(--text-2);
+  padding:.32rem .55rem;margin:0 -.55rem;border-radius:10px;
+  cursor:pointer;transition:background .16s ease,color .16s ease;
+}
+.skill-item:hover,.skill-item.active{background:var(--accent-soft);color:var(--text)}
+.skill-item .sdot{
+  width:7px;height:7px;border-radius:50%;flex-shrink:0;
+  background:var(--accent);opacity:.7;
+}
+.skill-item.active .sdot{opacity:1;box-shadow:0 0 8px var(--accent)}
+
+/* ══════════ EXPERIENCE & EDUCATION (Full-Width Capsule Cards) ══════════ */
+.edu-stack{display:flex;flex-direction:column;gap:.95rem}
+.edu-card{
+  background:transparent;
+  border:1px solid var(--border);
+  border-radius:24px;
+  padding:1.35rem 1.75rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1.25rem;
+  transition:background .22s ease,border-color .22s ease,transform .22s ease;
+}
+.edu-card:hover{background:var(--surface);border-color:var(--border-h);transform:translateY(-1px)}
+.edu-main{display:flex;flex-direction:column;gap:.25rem}
+.edu-title{font-size:1.05rem;font-weight:700;color:var(--text)}
+.edu-org{font-size:.9rem;font-weight:500;color:var(--accent)}
+.edu-sub{font-size:.84rem;color:var(--text-2);margin-top:.2rem;max-width:66ch}
+.edu-date{
+  font-family:var(--font-mono);font-size:.82rem;color:var(--text-3);
+  white-space:nowrap;flex-shrink:0;
+  background:var(--surface);border:1px solid var(--border);
+  padding:.35rem .8rem;border-radius:999px;
 }
 
-.wrap{max-width:1120px;margin:0 auto;padding:0 1.5rem;position:relative;z-index:1}
-.skip{position:absolute;right:-9999px;top:0;z-index:200;background:var(--ai);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 8px;font-weight:700}
-.skip:focus{right:1rem}
-:focus-visible{outline:2px solid var(--ai);outline-offset:3px;border-radius:4px}
-#prog{position:fixed;top:0;right:0;height:2px;z-index:120;width:0;background:var(--grad);box-shadow:0 0 10px var(--ai)}
+/* ══════════ PROJECTS SECTION (Dribbble < ... /> Header + 2-Col Full-Width Cards) ══════════ */
+.proj-header{
+  text-align:center;max-width:680px;margin:0 auto 2.5rem;
+  display:flex;flex-direction:column;align-items:center;gap:1.15rem;
+  position:relative;z-index:2;
+}
+.proj-header .sec-title{margin-bottom:0}
+.code-tag{
+  font-family:var(--font-mono);font-size:.9rem;color:var(--text-2);
+  line-height:1.85;
+}
+.code-tag .brk{color:var(--accent);font-weight:700}
+.filter-row{
+  display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.5rem;
+  margin-bottom:1.75rem;position:relative;z-index:2;
+}
+.fbtn{
+  padding:.42rem 1rem;border-radius:999px;
+  background:var(--surface);border:1px solid var(--border);
+  color:var(--text-2);font-size:.82rem;font-weight:500;
+  cursor:pointer;transition:all .18s ease;
+}
+.fbtn:hover{color:var(--text);border-color:var(--border-h)}
+.fbtn.active{background:var(--accent-soft);color:var(--accent);border-color:var(--accent-border);font-weight:600}
+.active-skill-bar{
+  display:none;align-items:center;justify-content:center;gap:.65rem;
+  margin-bottom:1.25rem;font-size:.84rem;color:var(--text-2);
+}
+.active-skill-bar.show{display:flex}
+.clear-skill{
+  background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent-border);
+  border-radius:999px;padding:.2rem .7rem;font-size:.78rem;cursor:pointer;
+}
 
-/* NAV */
-.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--nav-bg);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-.nav-in{max-width:1120px;margin:0 auto;padding:.85rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.brand{font-family:var(--font-mono);font-weight:700;font-size:.95rem;letter-spacing:.04em;color:var(--txt);display:flex;align-items:center;gap:.4rem}
-.brand b{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.nav-links{display:flex;gap:1.4rem;align-items:center}
-.nlink{font-family:var(--font-mono);font-size:.8rem;color:var(--mu);transition:color .2s;position:relative}
-.nlink::before{content:'';position:absolute;bottom:-6px;right:0;left:0;height:1px;background:var(--grad);transform:scaleX(0);transform-origin:right;transition:transform .25s}
-html[lang="en"] .nlink::before{transform-origin:left}
-.nlink:hover,.nlink.active{color:var(--txt)}
-.nlink:hover::before,.nlink.active::before{transform:scaleX(1)}
-.nav-tools{display:flex;gap:.5rem;align-items:center}
-.tbtn{font-family:var(--font-mono);font-size:.75rem;background:transparent;color:var(--mu);border:1px solid var(--line);border-radius:7px;padding:.4rem .7rem;cursor:pointer;transition:all .2s;line-height:1}
-.tbtn:hover{color:var(--txt);border-color:var(--line-h)}
-.burger{display:none;background:none;border:1px solid var(--line);border-radius:7px;width:38px;height:38px;cursor:pointer;color:var(--txt);font-size:1.1rem}
+.proj-list{display:flex;flex-direction:column;gap:1.1rem;position:relative;z-index:2}
+.proj-card{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:22px;
+  padding:1.65rem 1.85rem;
+  display:grid;grid-template-columns:34% 1fr;gap:1.75rem;
+  align-items:start;cursor:pointer;
+  box-shadow:inset 0 1px 0 var(--inset);
+  transition:background .22s ease,border-color .22s ease,transform .22s ease;
+}
+.proj-card:hover{background:var(--surface-2);border-color:var(--border-h);transform:translateY(-2px)}
+.proj-left{display:flex;flex-direction:column;gap:.45rem}
+.proj-name{font-size:1.15rem;font-weight:700;color:var(--text);line-height:1.35}
+.proj-meta{font-size:.8rem;color:var(--text-3);display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+.proj-icons{display:flex;align-items:center;gap:.55rem;margin-top:.55rem}
+.p-link{
+  width:34px;height:34px;border-radius:10px;
+  background:var(--bg);border:1px solid var(--border);
+  color:var(--text-2);display:inline-flex;align-items:center;justify-content:center;
+  transition:all .18s ease;
+}
+.p-link:hover{color:var(--accent);border-color:var(--accent-border)}
+.p-link svg{width:16px;height:16px}
+.star-pill{
+  font-family:var(--font-mono);font-size:.74rem;color:var(--warm);
+  background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.24);
+  padding:.18rem .55rem;border-radius:999px;
+}
 
-#mob{position:fixed;inset:0;z-index:110;background:var(--bg2);transform:translateX(100%);transition:transform .35s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.4rem}
-#mob.open{transform:translateX(0)}
-#mob a{font-family:var(--font-mono);font-size:1.25rem;color:var(--txt)}
-#mob .mclose{position:absolute;top:1.2rem;left:1.5rem;background:none;border:none;color:var(--txt);font-size:1.6rem;cursor:pointer}
+.proj-right{display:flex;flex-direction:column;gap:.65rem}
+.proj-cat{font-size:.85rem;font-weight:600;color:var(--accent)}
+.proj-desc{font-size:.9rem;color:var(--text-2);line-height:1.85}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem}
+.tag{
+  font-family:var(--font-mono);font-size:.73rem;color:var(--text-2);
+  background:var(--bg);border:1px solid var(--border);
+  padding:.22rem .62rem;border-radius:999px;
+}
 
-/* HERO */
-.hero{min-height:100svh;display:flex;align-items:center;padding:7rem 0 4rem;position:relative}
-.hero-grid{display:grid;grid-template-columns:1.4fr .9fr;gap:3.5rem;align-items:center;width:100%}
-.eyebrow{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--signal);display:inline-flex;align-items:center;gap:.5rem;margin-bottom:1.4rem}
-.eyebrow::before{content:'';width:22px;height:1px;background:var(--signal)}
-h1.name{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:700;line-height:1.05;letter-spacing:-.01em;margin-bottom:1rem}
-.name .light{color:var(--mu);font-weight:400;display:block;font-size:.42em;letter-spacing:.02em;margin-top:.6rem}
-.role-line{font-family:var(--font-mono);font-size:clamp(.95rem,2.2vw,1.25rem);color:var(--signal);min-height:1.6em;margin-bottom:1.4rem}
-.role-line .pre{color:var(--faint)}
-.cursor::after{content:'▋';color:var(--signal);animation:blink 1.1s step-end infinite;margin-right:1px}
-@keyframes blink{50%{opacity:0}}
-.lede{font-size:1.02rem;color:var(--mu);max-width:50ch;margin-bottom:1.6rem;line-height:1.9}
-.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem}
-.hbadge{font-family:var(--font-mono);font-size:.72rem;padding:.35rem .75rem;border-radius:999px;border:1px solid var(--line);color:var(--mu);display:inline-flex;align-items:center;gap:.4rem}
-.hbadge.on{background:linear-gradient(var(--surf),var(--surf)) padding-box,var(--grad) border-box;border:1px solid transparent;color:var(--txt)}
-.hbadge .dot{width:6px;height:6px;border-radius:50%;background:var(--grad)}
-.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
-.hero-social{display:flex;gap:.4rem;margin-top:2rem}
-.sicon{width:40px;height:40px;border:1px solid var(--line);border-radius:9px;display:flex;align-items:center;justify-content:center;color:var(--mu);transition:all .2s}
-.sicon:hover{color:var(--ai);border-color:var(--ai);transform:translateY(-3px)}
-.sicon svg{width:18px;height:18px}
+.more-wrap{display:flex;justify-content:center;margin-top:1.75rem}
+.btn-more{
+  background:transparent;border:1px solid var(--border);color:var(--text);
+  padding:.65rem 1.5rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  cursor:pointer;transition:all .2s ease;
+}
+.btn-more:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
 
-.avatar-col{display:flex;flex-direction:column;gap:1rem}
-.avatar{position:relative;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surf)}
-.avatar::before{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(160deg,transparent 60%,var(--glow))}
-.avatar img{width:100%;aspect-ratio:1;object-fit:cover;filter:grayscale(.12) contrast(1.03)}
-.avatar .corner{position:absolute;width:14px;height:14px;border:1px solid var(--signal);opacity:.8;z-index:2}
-.avatar .c1{top:8px;right:8px;border-left:0;border-bottom:0}
-.avatar .c2{bottom:8px;left:8px;border-right:0;border-top:0}
-.statpanel{font-family:var(--font-mono);font-size:.72rem;border:1px solid var(--line);border-radius:12px;background:var(--surf);overflow:hidden}
-.statpanel .srow{display:flex;justify-content:space-between;padding:.55rem .8rem;border-bottom:1px solid var(--line);color:var(--mu)}
-.statpanel .srow:last-child{border-bottom:0}
-.statpanel .srow b{color:var(--txt)}
-.statpanel .ok{color:var(--signal)}
-.live-dot{width:7px;height:7px;border-radius:50%;background:var(--signal);display:inline-block;box-shadow:0 0 8px var(--signal);animation:pulse 2s ease infinite;margin-left:5px}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+/* ══════════ FLOATING CAPSULE FOOTER (Dribbble Signature) ══════════ */
+.foot-sec{padding:clamp(3rem,6vw,4.5rem) 0 2.5rem}
+.foot-pill{
+  background:var(--pill-bg);
+  border:1px solid var(--border);
+  border-radius:999px;
+  padding:.85rem 1.65rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.2),inset 0 1px 0 var(--inset);
+}
+.foot-left{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.foot-label{font-size:.92rem;font-weight:500;color:var(--text-2)}
+.copy-email{
+  font-family:var(--font-mono);font-size:.8rem;color:var(--accent);
+  background:var(--accent-soft);border:1px solid var(--accent-border);
+  padding:.3rem .8rem;border-radius:999px;cursor:pointer;
+  transition:opacity .18s ease;
+}
+.copy-email:hover{opacity:.88}
+.foot-socials{display:flex;align-items:center;gap:.45rem}
+.copy-line{
+  margin-top:1.15rem;padding:0 .5rem;
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem;
+  font-size:.78rem;color:var(--text-3);
+}
 
-/* SECTION */
-section{padding:5.5rem 0;position:relative}
-.sec-head{margin-bottom:3rem}
-.sec-tag{font-family:var(--font-mono);font-size:.74rem;color:var(--signal);letter-spacing:.12em}
-.sec-title{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:700;line-height:1.15;margin-top:.5rem}
-.sec-sub{color:var(--mu);margin-top:.7rem;font-size:.98rem;max-width:58ch;line-height:1.85}
+/* ══════════ PROJECT DETAIL MODAL & TOAST ══════════ */
+.modal-bg{
+  position:fixed;inset:0;z-index:120;
+  background:rgba(5,7,11,.74);backdrop-filter:blur(8px);
+  display:none;align-items:center;justify-content:center;padding:1.25rem;
+}
+.modal-bg.open{display:flex}
+.modal{
+  width:min(620px,100%);max-height:86vh;overflow-y:auto;
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:24px;padding:1.85rem;
+  box-shadow:0 28px 70px rgba(0,0,0,.45);
+}
+.m-head{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+.m-close{
+  width:34px;height:34px;border-radius:50%;
+  background:var(--bg);border:1px solid var(--border);color:var(--text-2);
+  display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;
+}
+.m-close:hover{color:var(--text);border-color:var(--border-h)}
+.m-points{margin:1rem 0 1.25rem;padding-inline-start:1.25rem;color:var(--text-2);font-size:.9rem;display:flex;flex-direction:column;gap:.45rem}
+.m-actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;margin-top:1.25rem}
 
-/* BUTTONS */
-.btn{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--font-mono);font-size:.85rem;font-weight:700;padding:.8rem 1.4rem;border-radius:10px;transition:all .2s;cursor:pointer;border:1px solid transparent}
-.btn-p{background:var(--grad);color:#fff}
-.btn-p:hover{box-shadow:0 10px 30px var(--glow);transform:translateY(-2px)}
-.btn-g{background:transparent;color:var(--txt);border-color:var(--line-h)}
-.btn-g:hover{border-color:var(--ai);color:var(--ai)}
+.toast{
+  position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%) translateY(20px);
+  background:var(--surface-2);color:var(--text);
+  border:1px solid var(--accent-border);border-radius:999px;
+  padding:.6rem 1.25rem;font-size:.84rem;font-weight:500;
+  box-shadow:0 14px 34px rgba(0,0,0,.35);
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
-/* STATS */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.stat{background:var(--bg2);padding:1.6rem 1rem;text-align:center}
-.stat .num{font-family:var(--font-mono);font-size:2.2rem;font-weight:700;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.stat .lbl{font-size:.82rem;color:var(--mu);margin-top:.5rem}
-
-/* SPECIALTY */
-.spec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;margin-bottom:1.1rem}
-.spec{position:relative;border-radius:16px;padding:1.8rem;background:linear-gradient(var(--surf),var(--surf)) padding-box,var(--grad) border-box;border:1px solid transparent;overflow:hidden}
-.spec .ic{font-size:1.7rem;margin-bottom:.8rem;display:block}
-.spec h3{font-size:1.15rem;margin-bottom:.5rem}
-.spec p{color:var(--mu);font-size:.9rem;line-height:1.85;margin-bottom:1rem}
-.spec .tags{display:flex;flex-wrap:wrap;gap:.4rem}
-.spec .tags span{font-family:var(--font-mono);font-size:.7rem;padding:.28rem .6rem;border-radius:6px;background:var(--surf2);color:var(--mu)}
-.spec .kicker{position:absolute;top:1rem;left:1.2rem;font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--signal)}
-html[lang="en"] .spec .kicker{left:auto;right:1.2rem}
-.spec-note{font-size:.9rem;color:var(--mu);text-align:center;font-family:var(--font-mono)}
-
-/* CARD GRID */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
-.card{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:1.6rem;transition:all .25s;position:relative}
-.card:hover{border-color:var(--line-h);transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.28)}
-.card .ic{font-size:1.5rem;margin-bottom:.9rem;display:block}
-.card h3{font-size:1.02rem;margin-bottom:.6rem}
-.card p{color:var(--mu);font-size:.88rem;line-height:1.8}
-
-/* FEATURED */
-.feature{position:relative;border-radius:20px;overflow:hidden;background:linear-gradient(var(--surf),var(--surf)) padding-box,var(--grad) border-box;border:1px solid transparent;padding:2.4rem;margin-bottom:1.4rem}
-.feature::before{content:'';position:absolute;top:-40%;left:-10%;width:50%;height:120%;background:radial-gradient(circle,var(--glow),transparent 60%);pointer-events:none}
-.feature-in{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;position:relative}
-.feature .flag{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--signal);display:inline-flex;align-items:center;gap:.5rem;margin-bottom:1rem}
-.feature .flag .live-dot{margin:0}
-.feature h3{font-size:clamp(1.3rem,3vw,1.8rem);margin-bottom:.9rem;line-height:1.3}
-.feature p{color:var(--mu);font-size:.95rem;line-height:1.9;margin-bottom:1.2rem}
-.feature .fstack{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.4rem}
-.feature .fstack span{font-family:var(--font-mono);font-size:.7rem;padding:.3rem .65rem;border-radius:6px;background:var(--surf2);color:var(--mu)}
-.pipe{font-family:var(--font-mono);border:1px solid var(--line);border-radius:14px;background:var(--bg2);padding:1.4rem;display:flex;flex-direction:column;gap:.6rem}
-.pipe .ptitle{font-size:.7rem;color:var(--faint);letter-spacing:.08em;margin-bottom:.3rem}
-.pstep{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:var(--txt);padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;background:var(--surf)}
-.pstep .n{width:22px;height:22px;flex:0 0 22px;border-radius:6px;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.7rem}
-.pstep small{color:var(--mu);font-size:.68rem;display:block}
-.parrow{align-self:center;color:var(--ai);font-size:.9rem;line-height:1}
-
-/* BACKEND HIGHLIGHT */
-.backend{border:1px solid var(--line);border-radius:18px;background:var(--surf);padding:2.2rem;position:relative;overflow:hidden}
-.backend::after{content:'{ }';position:absolute;bottom:-1rem;left:1.2rem;font-family:var(--font-mono);font-size:5rem;color:var(--line);opacity:.5;pointer-events:none}
-html[lang="en"] .backend::after{left:auto;right:1.2rem}
-.backend .btop{display:flex;align-items:center;gap:.7rem;margin-bottom:1rem}
-.backend .btop .ic{font-size:1.5rem}
-.backend h3{font-size:1.2rem}
-.backend .brole{font-family:var(--font-mono);font-size:.74rem;color:var(--signal)}
-.backend p{color:var(--mu);font-size:.94rem;line-height:1.9;margin-bottom:1.2rem;max-width:64ch;position:relative;z-index:1}
-.blist{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;position:relative;z-index:1}
-.blist .bi{display:flex;gap:.6rem;align-items:flex-start;font-size:.88rem;color:var(--mu);line-height:1.6}
-.blist .bi::before{content:'▹';color:var(--ai);flex:0 0 auto}
-.blist .bi b{color:var(--txt);font-weight:700}
-
-/* ABOUT */
-.about-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:3rem;align-items:start}
-.about p{color:var(--mu);margin-bottom:1.1rem;line-height:1.95;font-size:.98rem}
-.about-side{font-family:var(--font-mono);font-size:.78rem;border:1px solid var(--line);border-radius:12px;background:var(--surf);overflow:hidden}
-.about-side .h{padding:.6rem .9rem;border-bottom:1px solid var(--line);color:var(--faint);background:var(--bg2)}
-.about-side .r{display:flex;justify-content:space-between;gap:1rem;padding:.6rem .9rem;border-bottom:1px solid var(--line);color:var(--mu)}
-.about-side .r:last-child{border-bottom:0}
-.about-side .r b{color:var(--txt);text-align:left}
-
-/* SKILLS */
-.skill-block{margin-bottom:1.6rem}
-.skill-block .cat{font-family:var(--font-mono);font-size:.78rem;color:var(--signal);margin-bottom:.7rem}
-.skill-block .cat::before{content:'// '}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem}
-.chip{font-family:var(--font-mono);font-size:.78rem;padding:.4rem .8rem;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:var(--mu);transition:all .2s;display:inline-flex;align-items:center;gap:.45rem}
-.chip:hover{border-color:var(--line-h);color:var(--txt);transform:translateY(-2px)}
-.chip .d{width:6px;height:6px;border-radius:50%}
-.chip.star{background:linear-gradient(var(--surf),var(--surf)) padding-box,var(--grad) border-box;border:1px solid transparent;color:var(--txt)}
-
-/* TIMELINE */
-.tl{position:relative;padding-right:1.8rem}
-html[lang="en"] .tl{padding-right:0;padding-left:1.8rem}
-.tl::before{content:'';position:absolute;top:.4rem;bottom:.4rem;right:5px;width:1px;background:var(--line)}
-html[lang="en"] .tl::before{right:auto;left:5px}
-.tl-item{position:relative;padding-bottom:2rem}
-.tl-item:last-child{padding-bottom:0}
-.tl-item::before{content:'';position:absolute;right:-1.8rem;top:.45rem;width:11px;height:11px;border-radius:50%;background:var(--grad);transform:translateX(50%)}
-html[lang="en"] .tl-item::before{right:auto;left:-1.8rem;transform:translateX(-50%)}
-.tl-when{font-family:var(--font-mono);font-size:.74rem;color:var(--signal);margin-bottom:.3rem}
-.tl-item h3{font-size:1.05rem;margin-bottom:.2rem}
-.tl-item .org{color:var(--mu);font-size:.88rem;margin-bottom:.7rem}
-.tl-item p{color:var(--mu);font-size:.9rem;line-height:1.8;margin-bottom:.7rem}
-
-/* PROJECTS */
-.proj-filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
-.fbtn{font-family:var(--font-mono);font-size:.76rem;padding:.4rem .9rem;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--mu);cursor:pointer;transition:all .2s}
-.fbtn:hover{border-color:var(--line-h);color:var(--txt)}
-.fbtn.active{background:linear-gradient(var(--surf),var(--surf)) padding-box,var(--grad) border-box;border:1px solid transparent;color:var(--txt)}
-.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
-.proj{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:1.4rem;display:flex;flex-direction:column;transition:all .25s;position:relative}
-.proj:hover{border-color:var(--line-h);transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.28)}
-.proj-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1rem}
-.proj-ic{font-size:1.5rem}
-.tag{font-family:var(--font-mono);font-size:.66rem;padding:.25rem .55rem;border-radius:6px;letter-spacing:.04em}
-.tag-ai{background:var(--glow);color:var(--ai)}
-.tag-back{background:var(--signal-dim);color:var(--signal)}
-.tag-com{background:var(--amber-dim);color:var(--amber)}
-.tag-set{background:var(--surf2);color:var(--mu);border:1px solid var(--line)}
-.proj h3{font-size:1rem;margin-bottom:.5rem;line-height:1.4}
-.proj p{color:var(--mu);font-size:.85rem;line-height:1.75;flex:1;margin-bottom:1rem}
-.proj-stack{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.9rem}
-.proj-stack span{font-family:var(--font-mono);font-size:.66rem;color:var(--faint)}
-.proj-stack span:not(:last-child)::after{content:' ·';color:var(--line-h)}
-.proj-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
-.proj-gh{font-family:var(--font-mono);font-size:.76rem;color:var(--mu);display:inline-flex;align-items:center;gap:.4rem;transition:color .2s}
-.proj-gh:hover{color:var(--ai)}
-.proj-star{font-family:var(--font-mono);font-size:.7rem;color:var(--amber)}
-.proj-all{text-align:center;margin-top:2rem}
-
-/* CONTACT */
-.contact{text-align:center;border:1px solid var(--line);border-radius:20px;background:var(--surf);padding:4rem 2rem;position:relative;overflow:hidden}
-.contact::before{content:'';position:absolute;top:-50%;right:50%;transform:translateX(50%);width:120%;height:160%;background:radial-gradient(ellipse,var(--glow),transparent 60%);pointer-events:none}
-.contact h2{font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:1rem;position:relative}
-.contact p{color:var(--mu);max-width:46ch;margin:0 auto 2rem;position:relative;line-height:1.85}
-.cform{max-width:520px;margin:0 auto;text-align:right;position:relative;display:grid;gap:.9rem}
-html[lang="en"] .cform{text-align:left}
-.cfield{display:flex;flex-direction:column;gap:.4rem}
-.cfield label{font-family:var(--font-mono);font-size:.74rem;color:var(--mu)}
-.cfield input,.cfield textarea{font-family:inherit;font-size:.9rem;background:var(--bg2);color:var(--txt);border:1px solid var(--line);border-radius:9px;padding:.7rem .9rem;transition:border-color .2s;resize:vertical}
-.cfield input:focus,.cfield textarea:focus{border-color:var(--ai);outline:none}
-.cform .btn{justify-content:center}
-.cnote{font-family:var(--font-mono);font-size:.72rem;color:var(--faint);margin-top:.3rem}
-.contact-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;position:relative;margin-top:1.6rem}
-.contact-mail{font-family:var(--font-mono);font-size:.85rem;color:var(--signal);margin-top:1.6rem;position:relative}
-
-/* FOOTER */
-footer{border-top:1px solid var(--line);padding:2rem 0;margin-top:2rem}
-.foot-in{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
-.foot-in .meta{font-family:var(--font-mono);font-size:.76rem;color:var(--faint)}
-.foot-links{display:flex;gap:.8rem}
-.foot-links a{color:var(--mu);transition:color .2s}
-.foot-links a:hover{color:var(--ai)}
-
-#btt{position:fixed;bottom:1.5rem;left:1.5rem;width:42px;height:42px;background:var(--grad);color:#fff;border:none;border-radius:10px;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none;transition:all .3s;z-index:90;font-size:1.1rem}
-#btt.on{opacity:1;pointer-events:auto}
-#btt:hover{transform:translateY(-3px)}
-
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
-
-/* RESPONSIVE */
+/* ══════════ RESPONSIVE ══════════ */
 @media(max-width:900px){
-  .hero-grid{grid-template-columns:1fr;gap:2.5rem}
-  .avatar-col{max-width:340px}
-  .about-grid{grid-template-columns:1fr;gap:2rem}
-  .cards{grid-template-columns:repeat(2,1fr)}
-  .proj-grid{grid-template-columns:repeat(2,1fr)}
-  .feature-in{grid-template-columns:1fr;gap:1.8rem}
+  .hero{grid-template-columns:1fr;text-align:start;gap:2.5rem}
+  .hero-visual{order:-1}
+  .blob-stage{width:min(260px,80vw)}
+  .spotlight-grid{grid-template-columns:1fr}
+  .skills-grid{grid-template-columns:repeat(2,1fr)}
+  .proj-card{grid-template-columns:1fr;gap:1rem}
 }
 @media(max-width:640px){
   .nav-links{display:none}
-  .burger{display:flex;align-items:center;justify-content:center}
-  .cards,.proj-grid,.spec-grid,.blist{grid-template-columns:1fr}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  section{padding:4rem 0}
-  .feature,.contact,.backend{padding:2rem 1.3rem}
-  .foot-in{flex-direction:column;text-align:center}
-}
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-  .reveal{opacity:1;transform:none}
+  .nav-pill{padding:.55rem .9rem}
+  .skills-grid{grid-template-columns:1fr}
+  .edu-card{flex-direction:column;align-items:flex-start;border-radius:20px;padding:1.2rem 1.25rem}
+  .foot-pill{border-radius:22px;flex-direction:column;align-items:flex-start;padding:1.15rem 1.25rem}
 }
 </style>
 </head>
 <body>
-<a href="#main" class="skip">پرش به محتوا</a>
-<div id="prog"></div>
 
-<!-- NAV -->
-<nav class="nav">
-  <div class="nav-in">
-    <a href="#" class="brand">~/<b>mrhk</b></a>
-    <div class="nav-links">
-      <a href="#featured" class="nlink" data-fa="پروژه‌های شاخص" data-en="featured">پروژه‌های شاخص</a>
-      <a href="#specialty" class="nlink" data-fa="تخصص" data-en="focus">تخصص</a>
-      <a href="#backend" class="nlink" data-fa="بک‌اند" data-en="backend">بک‌اند</a>
-      <a href="#about" class="nlink" data-fa="درباره" data-en="about">درباره</a>
-      <a href="#skills" class="nlink" data-fa="مهارت‌ها" data-en="skills">مهارت‌ها</a>
-      <a href="#projects" class="nlink" data-fa="پروژه‌ها" data-en="projects">پروژه‌ها</a>
-      <a href="#contact" class="nlink" data-fa="تماس" data-en="contact">تماس</a>
-    </div>
-    <div class="nav-tools">
-      <button class="tbtn" id="theme-btn" aria-label="تغییر تم">◐</button>
-      <button class="tbtn" id="lang-btn" aria-label="Switch language">EN</button>
-      <button class="burger" id="burger" aria-label="منو" aria-expanded="false">≡</button>
-    </div>
-  </div>
-</nav>
+<!-- FLOATING CAPSULE NAVBAR -->
+<div class="nav-outer">
+  <header class="nav-pill">
+    <a href="#top" class="brand" id="brand-link">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span data-fa="محمدرضا حسن‌زاده" data-en="Mohammadreza">محمدرضا حسن‌زاده</span>
+    </a>
 
-<div id="mob" aria-hidden="true">
-  <button class="mclose" id="mclose" aria-label="بستن">×</button>
-  <a href="#featured" data-fa="پروژه‌های شاخص" data-en="featured">پروژه‌های شاخص</a>
-  <a href="#specialty" data-fa="تخصص" data-en="focus">تخصص</a>
-  <a href="#backend" data-fa="بک‌اند" data-en="backend">بک‌اند</a>
-  <a href="#about" data-fa="درباره" data-en="about">درباره</a>
-  <a href="#skills" data-fa="مهارت‌ها" data-en="skills">مهارت‌ها</a>
-  <a href="#projects" data-fa="پروژه‌ها" data-en="projects">پروژه‌ها</a>
-  <a href="#contact" data-fa="تماس" data-en="contact">تماس</a>
+    <nav class="nav-links" aria-label="ناوبری اصلی">
+      <a href="#skills" class="nav-link" data-fa="مهارت‌ها" data-en="Skills">مهارت‌ها</a>
+      <a href="#experience" class="nav-link" data-fa="تجربه و تحصیلات" data-en="Experience">تجربه و تحصیلات</a>
+      <a href="#projects" class="nav-link" data-fa="پروژه‌ها" data-en="Projects">پروژه‌ها</a>
+    </nav>
+
+    <div class="nav-right">
+      <a class="sicon" href="https://github.com/MH-2005" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+      </a>
+      <a class="sicon" href="https://www.linkedin.com/in/cemrh" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+      </a>
+      <a class="sicon" href="https://t.me/MRHK_E" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42Z"/></svg>
+      </a>
+      <a class="sicon" href="mailto:m.r.hasanzadeh.k@gmail.com" aria-label="Email" title="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      </a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <button type="button" class="tbtn" id="lang-btn" aria-label="تغییر زبان">EN</button>
+      <button type="button" class="tbtn" id="theme-btn" aria-label="تغییر تم">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+      </button>
+    </div>
+  </header>
 </div>
 
-<main id="main">
-<!-- HERO -->
-<header class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
+<main id="top" class="wrap">
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-copy">
+      <h1 class="hero-title" data-fa="سلام، من <span class='hl'>محمدرضا حسن‌زاده</span> هستم" data-en="Hi there, I'm <span class='hl'>Mohammadreza</span>">سلام، من <span class="hl">محمدرضا حسن‌زاده</span> هستم</h1>
+      <p class="hero-desc" data-fa="مهندس هوش مصنوعی و توسعه‌دهنده بک‌اند، دانشجوی مهندسی کامپیوتر در دانشگاه صنعتی امیرکبیر. روی طراحی سیستم‌های مبتنی بر LLM و معماری RAG، شبکه‌های کامپیوتری و سرویس‌های بک‌اند سازمانی با Java و Spring Boot کار می‌کنم." data-en="AI Engineer and Backend Developer studying Computer Engineering at Amirkabir University of Technology. I design production LLM & RAG systems, networked applications, and enterprise backends with Java, Spring Boot, and Python.">مهندس هوش مصنوعی و توسعه‌دهنده بک‌اند، دانشجوی مهندسی کامپیوتر در دانشگاه صنعتی امیرکبیر. روی طراحی سیستم‌های مبتنی بر LLM و معماری RAG، شبکه‌های کامپیوتری و سرویس‌های بک‌اند سازمانی با Java و Spring Boot کار می‌کنم.</p>
+      <div class="hero-ctas">
+        <a href="CV.pdf" class="btn-pill" id="cv-btn" download data-fa="دانلود رزومه" data-en="Download CV">دانلود رزومه</a>
+        <a href="#projects" class="link-ghost" data-fa="مشاهده پروژه‌ها ←" data-en="See projects →">مشاهده پروژه‌ها ←</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="blob-stage">
+        <div class="blob-bg" aria-hidden="true"></div>
+        <div class="blob-ring" aria-hidden="true"></div>
+        <div class="portrait-frame">
+          <img src="assets/profile.webp" alt="محمدرضا حسن‌زاده" width="640" height="856" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROLE SPOTLIGHT + MATTE CAROUSEL -->
+  <section class="spotlight-sec" aria-label="حوزه‌های تخصصی">
+    <div class="ambient-glow" aria-hidden="true"></div>
+    <div class="spotlight-grid">
       <div>
-        <span class="eyebrow" data-fa="آماده همکاری · هوش مصنوعی و بک‌اند" data-en="Open to work · AI & Backend">آماده همکاری · هوش مصنوعی و بک‌اند</span>
-        <h1 class="name">
-          <span data-fa="محمدرضا حسن‌زاده" data-en="Mohammadreza Hassanzadeh">محمدرضا حسن‌زاده</span>
-          <span class="light" data-fa="مهندس هوش مصنوعی · توسعه‌دهنده بک‌اند" data-en="AI Engineer · Backend Developer">مهندس هوش مصنوعی · توسعه‌دهنده بک‌اند</span>
-        </h1>
-        <div class="role-line"><span class="pre">&gt; </span><span id="typed"></span><span class="cursor"></span></div>
-        <p class="lede" data-fa="تمرکز اصلی‌ام روی هوش مصنوعی است — دستیارهای هوشمند مبتنی بر LLM و معماری RAG. در کنارش، به‌عنوان توسعه‌دهنده بک‌اند در گروه نرم‌افزاری آینو، سرویس‌های سازمانی آماده تولید را با Java، Spring Boot و Python می‌سازم و مستقر می‌کنم. به ساختن چیزهایی که واقعاً کار می‌کنند و در محیط واقعی دوام می‌آورند، علاقه دارم." data-en="My main focus is Artificial Intelligence — intelligent assistants powered by LLMs and RAG. Alongside that, as a backend developer at Aino Software Group, I build and ship production-ready enterprise services with Java, Spring Boot and Python. I care about building things that actually work and survive in the real world.">تمرکز اصلی‌ام روی هوش مصنوعی است — دستیارهای هوشمند مبتنی بر LLM و معماری RAG. در کنارش، به‌عنوان توسعه‌دهنده بک‌اند در گروه نرم‌افزاری آینو، سرویس‌های سازمانی آماده تولید را با Java، Spring Boot و Python می‌سازم و مستقر می‌کنم. به ساختن چیزهایی که واقعاً کار می‌کنند و در محیط واقعی دوام می‌آورند، علاقه دارم.</p>
-        <div class="hero-badges">
-          <span class="hbadge on"><span class="dot"></span>RAG &amp; LLMs</span>
-          <span class="hbadge on"><span class="dot"></span><span data-fa="بک‌اند سازمانی" data-en="Enterprise Backend">بک‌اند سازمانی</span></span>
-          <span class="hbadge"><span class="dot"></span><span data-fa="شبکه" data-en="Networks">شبکه</span></span>
-          <span class="hbadge"><span class="dot"></span>Spring Boot</span>
-        </div>
-        <div class="hero-actions">
-          <a href="#featured" class="btn btn-p" data-fa="پروژه‌های شاخص" data-en="Featured projects">پروژه‌های شاخص</a>
-          <a href="CV.pdf" class="btn btn-g" data-fa="دانلود رزومه" data-en="Download CV" download>دانلود رزومه</a>
-        </div>
-        <div class="hero-social">
-          <a class="sicon" href="https://github.com/MH-2005" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.6.5.5 5.7.5 12.1c0 5.1 3.3 9.4 7.9 11 .6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.4-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.6 7.9-5.9 7.9-11C23.5 5.7 18.4.5 12 .5z"/></svg></a>
-          <a class="sicon" href="https://www.linkedin.com/in/cemrh" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zm1.8 13H3.5V9h3.6v11.4zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7c0-.9-.8-1.7-1.8-1.7z"/></svg></a>
-          <a class="sicon" href="mailto:m.r.hasanzadeh.k@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/></svg></a>
-          <a class="sicon" href="https://t.me/MRHK_E" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.6 19.8c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.2l-4.9-1.5c-1.1-.3-1.1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg></a>
-        </div>
+        <span class="eyebrow" data-fa="تمرکز اصلی" data-en="Core Focus">تمرکز اصلی</span>
+        <h2 class="spot-title" data-fa="هوش مصنوعی و معماری بک‌اند" data-en="AI & Backend Engineer">هوش مصنوعی و معماری بک‌اند</h2>
+        <p class="spot-desc" data-fa="از پیاده‌سازی پایپ‌لاین‌های RAG و مدل‌های زبانی برای داده‌های واقعی تا ساخت سرویس‌های پایدار، امن و مستندسازی‌شده با Docker و PostgreSQL." data-en="Building reliable RAG pipelines and LLM workflows alongside resilient, containerized enterprise services with Java, Spring Boot, Docker, and PostgreSQL.">از پیاده‌سازی پایپ‌لاین‌های RAG و مدل‌های زبانی برای داده‌های واقعی تا ساخت سرویس‌های پایدار، امن و مستندسازی‌شده با Docker و PostgreSQL.</p>
       </div>
 
-      <div class="avatar-col">
-        <div class="avatar">
-          <img src="assets/profile.webp" alt="محمدرضا حسن‌زاده" width="400" height="400">
-          <span class="corner c1"></span><span class="corner c2"></span>
-        </div>
-        <div class="statpanel" aria-hidden="true">
-          <div class="srow"><span>status</span><b class="ok">available<span class="live-dot"></span></b></div>
-          <div class="srow"><span>focus</span><b>ai · llm · rag</b></div>
-          <div class="srow"><span>role</span><b>backend @ aino</b></div>
-          <div class="srow"><span>location</span><b>Tehran, IR</b></div>
-          <div class="srow"><span>github</span><b>@MH-2005</b></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</header>
+      <div class="carousel-wrap">
+        <div class="carousel-track" id="carousel-track">
+          <article class="stack-card c-mint" data-cat="ai">
+            <div class="sc-top">
+              <div class="sc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4v2h2a4 4 0 0 1 0 8h-2v2a4 4 0 0 1-8 0v-2H6a4 4 0 0 1 0-8h2V6a4 4 0 0 1 4-4Z"/></svg></div>
+              <span class="sc-num">01</span>
+            </div>
+            <div class="sc-body">
+              <h3 data-fa="Python و LLM / RAG" data-en="Python & LLM / RAG">Python و LLM / RAG</h3>
+              <p data-fa="جستجوی معنایی، عامل‌های هوشمند و بینایی ماشین" data-en="Semantic retrieval, agents & computer vision">جستجوی معنایی، عامل‌های هوشمند و بینایی ماشین</p>
+            </div>
+          </article>
 
-<!-- STATS (real GitHub numbers) -->
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="stats reveal">
-      <div class="stat"><div class="num" data-count="24">0</div><div class="lbl" data-fa="ریپوزیتوری" data-en="repositories">ریپوزیتوری</div></div>
-      <div class="stat"><div class="num" data-count="27">0</div><div class="lbl" data-fa="دنبال‌کننده گیت‌هاب" data-en="GitHub followers">دنبال‌کننده گیت‌هاب</div></div>
-      <div class="stat"><div class="num" data-count="8">0</div><div class="lbl" data-fa="پروژه تجاری و سازمانی" data-en="commercial projects">پروژه تجاری و سازمانی</div></div>
-      <div class="stat"><div class="num" data-count="2">0</div><div class="lbl" data-fa="ترم دستیار آموزشی" data-en="semesters as TA">ترم دستیار آموزشی</div></div>
-    </div>
-  </div>
-</section>
+          <article class="stack-card c-sand" data-cat="backend">
+            <div class="sc-top">
+              <div class="sc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></div>
+              <span class="sc-num">02</span>
+            </div>
+            <div class="sc-body">
+              <h3 data-fa="Java و Spring Boot" data-en="Java & Spring Boot">Java و Spring Boot</h3>
+              <p data-fa="معماری لایه‌ای DAO، میکروسرویس و OpenAPI 3.0" data-en="Layered DAO, microservices & OpenAPI 3.0">معماری لایه‌ای DAO، میکروسرویس و OpenAPI 3.0</p>
+            </div>
+          </article>
 
-<!-- FEATURED -->
-<section id="featured">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-tag">§01 / <span data-fa="پروژه‌های شاخص" data-en="featured projects">پروژه‌های شاخص</span></span>
-      <h2 class="sec-title" data-fa="دو کار که بیشترین افتخار را به آن‌ها دارم" data-en="Two projects I'm most proud of">دو کار که بیشترین افتخار را به آن‌ها دارم</h2>
-      <p class="sec-sub" data-fa="یکی از دنیای هوش مصنوعی و یکی از دنیای بک‌اند سازمانی — دو رویی که در کارم به هم می‌رسند." data-en="One from the AI world and one from enterprise backend — the two sides that meet in my work.">یکی از دنیای هوش مصنوعی و یکی از دنیای بک‌اند سازمانی — دو رویی که در کارم به هم می‌رسند.</p>
-    </div>
+          <article class="stack-card c-ice" data-cat="backend">
+            <div class="sc-top">
+              <div class="sc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11h16v3a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6v-3Z"/><path d="M7 11V7h3v4m4 0V7h3v4"/></svg></div>
+              <span class="sc-num">03</span>
+            </div>
+            <div class="sc-body">
+              <h3 data-fa="Docker و شبکه" data-en="Docker & Networks">Docker و شبکه</h3>
+              <p data-fa="استقرار ایزوله، Nginx، Redis و امنیت سرویس" data-en="Containerized deploy, Nginx, Redis & security">استقرار ایزوله، Nginx، Redis و امنیت سرویس</p>
+            </div>
+          </article>
 
-    <!-- Featured 1: RAG chatbot -->
-    <div class="feature reveal">
-      <div class="feature-in">
-        <div>
-          <span class="flag"><span class="live-dot"></span><span data-fa="پروژه شاخص هوش مصنوعی" data-en="Flagship AI project">پروژه شاخص هوش مصنوعی</span></span>
-          <h3 data-fa="دستیار امیرکبیر — چت‌بات RAG قوانین دانشگاه" data-en="Amirkabir Assistant — University Rules RAG Chatbot">دستیار امیرکبیر — چت‌بات RAG قوانین دانشگاه</h3>
-          <p data-fa="یک دستیار گفتگومحور که به سؤالات دانشجویان درباره قوانین و آیین‌نامه‌های دانشگاه پاسخ دقیق و مستند می‌دهد. اسناد با Sentence Transformers به بردار تبدیل و در دیتابیس برداری ChromaDB ذخیره می‌شوند؛ سپس مرتبط‌ترین بخش‌ها با جست‌وجوی معنایی بازیابی و به‌عنوان زمینه به LLM (Gemini API) داده می‌شود تا پاسخ بدون توهم و متکی بر منبع تولید شود." data-en="A conversational assistant that answers students' questions about university regulations with accurate, sourced replies. Documents are embedded with Sentence Transformers and stored in a ChromaDB vector store; the most relevant chunks are retrieved via semantic search and passed as context to an LLM (Gemini API), producing grounded, hallucination-resistant answers.">یک دستیار گفتگومحور که به سؤالات دانشجویان درباره قوانین و آیین‌نامه‌های دانشگاه پاسخ دقیق و مستند می‌دهد. اسناد با Sentence Transformers به بردار تبدیل و در دیتابیس برداری ChromaDB ذخیره می‌شوند؛ سپس مرتبط‌ترین بخش‌ها با جست‌وجوی معنایی بازیابی و به‌عنوان زمینه به LLM (Gemini API) داده می‌شود تا پاسخ بدون توهم و متکی بر منبع تولید شود.</p>
-          <div class="fstack"><span>Python</span><span>RAG</span><span>ChromaDB</span><span>Sentence Transformers</span><span>Gemini API</span><span>LLM</span></div>
-          <a href="https://github.com/MH-2005/Amirkabir-Assistant" target="_blank" rel="noopener" class="btn btn-g" data-fa="Amirkabir-Assistant در گیت‌هاب" data-en="Amirkabir-Assistant on GitHub">Amirkabir-Assistant در گیت‌هاب</a>
+          <article class="stack-card c-mist" data-cat="systems">
+            <div class="sc-top">
+              <div class="sc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></svg></div>
+              <span class="sc-num">04</span>
+            </div>
+            <div class="sc-body">
+              <h3 data-fa="سیستم‌عامل و FPGA" data-en="OS & FPGA">سیستم‌عامل و FPGA</h3>
+              <p data-fa="کرنل xv6-riscv، طراحی دیجیتال و شبیه‌سازی" data-en="xv6-riscv kernel, digital design & simulation">کرنل xv6-riscv، طراحی دیجیتال و شبیه‌سازی</p>
+            </div>
+          </article>
+
+          <article class="stack-card c-clay" data-cat="bots">
+            <div class="sc-top">
+              <div class="sc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="6" width="16" height="12" rx="3"/><path d="M9 11h.01M15 11h.01M9 15h6M12 2v4"/></svg></div>
+              <span class="sc-num">05</span>
+            </div>
+            <div class="sc-body">
+              <h3 data-fa="اتوماسیون و بات‌ها" data-en="Automation & Bots">اتوماسیون و بات‌ها</h3>
+              <p data-fa="بات‌های صنعتی و نمایشگاهی و کیوسک Android TV" data-en="Industrial bots, event tools & Android TV kiosks">بات‌های صنعتی و نمایشگاهی و کیوسک Android TV</p>
+            </div>
+          </article>
         </div>
-        <div class="pipe" aria-hidden="true">
-          <div class="ptitle" data-fa="معماری RAG" data-en="RAG PIPELINE">معماری RAG</div>
-          <div class="pstep"><span class="n">1</span><div><span data-fa="دریافت اسناد" data-en="Ingest docs">دریافت اسناد</span><small data-fa="قوانین و آیین‌نامه‌ها" data-en="rules & regulations">قوانین و آیین‌نامه‌ها</small></div></div>
-          <div class="parrow">↓</div>
-          <div class="pstep"><span class="n">2</span><div><span data-fa="تبدیل به بردار" data-en="Embed (vectors)">تبدیل به بردار</span><small>Sentence Transformers → ChromaDB</small></div></div>
-          <div class="parrow">↓</div>
-          <div class="pstep"><span class="n">3</span><div><span data-fa="بازیابی مرتبط‌ترین‌ها" data-en="Retrieve top-k">بازیابی مرتبط‌ترین‌ها</span><small data-fa="جست‌وجوی معنایی" data-en="semantic search">جست‌وجوی معنایی</small></div></div>
-          <div class="parrow">↓</div>
-          <div class="pstep"><span class="n">4</span><div><span data-fa="تولید پاسخ با LLM" data-en="Generate with LLM">تولید پاسخ با LLM</span><small data-fa="Gemini + زمینه بازیابی‌شده" data-en="Gemini + retrieved context">Gemini + زمینه بازیابی‌شده</small></div></div>
+
+        <div class="carousel-ctrl">
+          <div class="dots" id="carousel-dots" role="tablist" aria-label="اسلایدهای تخصص"></div>
+          <div class="c-arrows">
+            <button type="button" class="c-arrow" id="c-prev" aria-label="قبلی">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+            </button>
+            <button type="button" class="c-arrow" id="c-next" aria-label="بعدی">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 6-6 6 6 6"/></svg>
+            </button>
+          </div>
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- Featured 2: Backend flagship -->
-    <div class="feature reveal">
-      <div class="feature-in">
-        <div>
-          <span class="flag"><span class="live-dot"></span><span data-fa="پروژه شاخص بک‌اند" data-en="Flagship backend project">پروژه شاخص بک‌اند</span></span>
-          <h3 data-fa="سامانه مدیریت و ردیابی جامع معدن" data-en="Comprehensive Mine Traceability System">سامانه مدیریت و ردیابی جامع معدن</h3>
-          <p data-fa="پروژه سازمانی تحویل‌داده‌شده در گروه نرم‌افزاری آینو برای مدیریت خطوط تولید، فرآوری و نظارت بر منابع معدنی. بک‌اند را با Java و Spring Boot و معماری تمیز مبتنی بر الگوی DAO ساختم؛ لاگ‌ها با AES رمزنگاری می‌شوند، مستندسازی با OpenAPI 3.0 انجام شده و کل سرویس در محیطی ایزوله با Docker مستقر می‌شود." data-en="An enterprise project delivered at Aino Software Group for managing production lines, processing and monitoring of mineral resources. I built the backend with Java and Spring Boot using a clean DAO-based architecture; logs are AES-encrypted, documentation follows OpenAPI 3.0, and the whole service is deployed in an isolated Docker environment.">پروژه سازمانی تحویل‌داده‌شده در گروه نرم‌افزاری آینو برای مدیریت خطوط تولید، فرآوری و نظارت بر منابع معدنی. بک‌اند را با Java و Spring Boot و معماری تمیز مبتنی بر الگوی DAO ساختم؛ لاگ‌ها با AES رمزنگاری می‌شوند، مستندسازی با OpenAPI 3.0 انجام شده و کل سرویس در محیطی ایزوله با Docker مستقر می‌شود.</p>
-          <div class="fstack"><span>Java</span><span>Spring Boot</span><span>DAO</span><span>AES</span><span>OpenAPI 3.0</span><span>Docker</span></div>
-          <a href="https://github.com/MH-2005" target="_blank" rel="noopener" class="btn btn-g" data-fa="پروفایل گیت‌هاب (ریپو خصوصی)" data-en="GitHub profile (private repo)">پروفایل گیت‌هاب (ریپو خصوصی)</a>
-        </div>
-        <div class="pipe" aria-hidden="true">
-          <div class="ptitle" data-fa="معماری بک‌اند" data-en="BACKEND ARCHITECTURE">معماری بک‌اند</div>
-          <div class="pstep"><span class="n">1</span><div><span data-fa="لایه REST API" data-en="REST API layer">لایه REST API</span><small>Spring Boot Controllers</small></div></div>
-          <div class="parrow">↓</div>
-          <div class="pstep"><span class="n">2</span><div><span data-fa="لایه سرویس و منطق" data-en="Service & logic">لایه سرویس و منطق</span><small data-fa="اعتبارسنجی و قواعد کسب‌وکار" data-en="validation & business rules">اعتبارسنجی و قواعد کسب‌وکار</small></div></div>
-          <div class="parrow">↓</div>
-          <div class="pstep"><span class="n">3</span><div><span data-fa="لایه DAO و داده" data-en="DAO & data layer">لایه DAO و داده</span><small data-fa="PostgreSQL + لاگ رمزنگاری‌شده AES" data-en="PostgreSQL + AES-encrypted logs">PostgreSQL + لاگ رمزنگاری‌شده AES</small></div></div>
-          <div class="parrow">↓</div>
-          <div class="pstep"><span class="n">4</span><div><span data-fa="استقرار با Docker" data-en="Docker deployment">استقرار با Docker</span><small data-fa="محیط ایزوله + OpenAPI 3.0" data-en="isolated env + OpenAPI 3.0">محیط ایزوله + OpenAPI 3.0</small></div></div>
-        </div>
+  <!-- TECHNICAL SKILLS (5 Dark Thin-Border Cards) -->
+  <section class="sec" id="skills">
+    <h2 class="sec-title" data-fa="مهارت‌های فنی<span>که در پروژه‌ها توسعه داده‌ام</span>" data-en="These are the<span>technical skills I've developed</span>">مهارت‌های فنی<span>که در پروژه‌ها توسعه داده‌ام</span></h2>
+    <div class="skills-grid" id="skills-grid"></div>
+  </section>
+
+  <!-- EXPERIENCE & EDUCATION (Full-Width Capsule Rows) -->
+  <section class="sec" id="experience">
+    <h2 class="sec-title" data-fa="تجربه و تحصیلات" data-en="Experience and Education">تجربه و تحصیلات</h2>
+    <div class="edu-stack" id="edu-stack"></div>
+  </section>
+
+  <!-- PROJECTS (Dribbble < ... /> Header + 2-Col Full-Width Dark Cards) -->
+  <section class="sec" id="projects">
+    <div class="ambient-glow" aria-hidden="true"></div>
+    <div class="proj-header">
+      <h2 class="sec-title" data-fa="پروژه‌ها" data-en="Projects">پروژه‌ها</h2>
+      <p class="code-tag" data-fa="<span class='brk'>&lt;</span> مجموعه‌ای از سیستم‌های هوش مصنوعی، بک‌اند سازمانی، سیستم‌عامل و ابزارهای عملیاتی که طراحی و پیاده‌سازی کرده‌ام <span class='brk'>/&gt;</span>" data-en="<span class='brk'>&lt;</span> Selected AI pipelines, enterprise backend systems, OS/hardware labs, and production tools I've built <span class='brk'>/&gt;</span>"><span class="brk">&lt;</span> مجموعه‌ای از سیستم‌های هوش مصنوعی، بک‌اند سازمانی، سیستم‌عامل و ابزارهای عملیاتی که طراحی و پیاده‌سازی کرده‌ام <span class="brk">/&gt;</span></p>
+      <a href="CV.pdf" class="btn-pill" id="cv-btn-2" download data-fa="دانلود رزومه" data-en="Download CV">دانلود رزومه</a>
+    </div>
+
+    <div class="filter-row" id="filter-row" role="tablist"></div>
+    <div class="active-skill-bar" id="skill-bar">
+      <span id="skill-bar-text"></span>
+      <button type="button" class="clear-skill" id="clear-skill" data-fa="حذف فیلتر" data-en="Clear">حذف فیلتر</button>
+    </div>
+
+    <div class="proj-list" id="proj-list"></div>
+    <div class="more-wrap" id="more-wrap">
+      <button type="button" class="btn-more" id="more-btn"></button>
+    </div>
+  </section>
+
+  <!-- FLOATING CAPSULE FOOTER -->
+  <footer class="foot-sec">
+    <div class="foot-pill">
+      <div class="foot-left">
+        <span class="foot-label" data-fa="در ارتباط باشیم" data-en="Follow me">در ارتباط باشیم</span>
+        <button type="button" class="copy-email" id="copy-email" title="Copy email">m.r.hasanzadeh.k@gmail.com</button>
+      </div>
+      <div class="foot-socials">
+        <a class="sicon" href="https://github.com/MH-2005" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        </a>
+        <a class="sicon" href="https://www.linkedin.com/in/cemrh" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+        </a>
+        <a class="sicon" href="https://t.me/MRHK_E" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42Z"/></svg>
+        </a>
+        <a class="sicon" href="mailto:m.r.hasanzadeh.k@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </a>
       </div>
     </div>
-  </div>
-</section>
+    <div class="copy-line">
+      <span data-fa="محمدرضا حسن‌زاده © ۱۴۰۵" data-en="Mohammadreza Hassanzadeh © 2026">محمدرضا حسن‌زاده © ۱۴۰۵</span>
+      <span data-fa="تهران، ایران" data-en="Tehran, Iran">تهران، ایران</span>
+    </div>
+  </footer>
 
-<!-- SPECIALTY -->
-<section id="specialty">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-tag">§02 / <span data-fa="تخصص اصلی" data-en="core focus">تخصص اصلی</span></span>
-      <h2 class="sec-title" data-fa="دو بسته تخصصی من" data-en="My two specialty tracks">دو بسته تخصصی من</h2>
-      <p class="sec-sub" data-fa="بسته‌های تخصصی من هوش مصنوعی و شبکه هستند — اما در بقیه حوزه‌های مهندسی نرم‌افزار، به‌ویژه توسعه بک‌اند، هم تسلط کامل دارم و به‌صورت حرفه‌ای روی آن کار می‌کنم." data-en="My specialty packages are Artificial Intelligence and Networks — but I'm also fully proficient across general software engineering, especially backend development, where I work professionally.">بسته‌های تخصصی من هوش مصنوعی و شبکه هستند — اما در بقیه حوزه‌های مهندسی نرم‌افزار، به‌ویژه توسعه بک‌اند، هم تسلط کامل دارم و به‌صورت حرفه‌ای روی آن کار می‌کنم.</p>
-    </div>
-    <div class="spec-grid">
-      <article class="spec reveal">
-        <span class="kicker" data-fa="بسته ۱" data-en="TRACK 1">بسته ۱</span>
-        <span class="ic">🧠</span>
-        <h3 data-fa="هوش مصنوعی و LLM" data-en="AI & LLMs">هوش مصنوعی و LLM</h3>
-        <p data-fa="تخصص اصلی من: طراحی سیستم‌های RAG، ادغام LLMها در محصولات، جست‌وجوی معنایی روی دیتابیس برداری، و بینایی ماشین. از ایده تا دستیار هوشمندِ آماده تولید." data-en="My core focus: designing RAG systems, integrating LLMs into products, semantic search over vector stores, and computer vision. From idea to a production-ready intelligent assistant.">تخصص اصلی من: طراحی سیستم‌های RAG، ادغام LLMها در محصولات، جست‌وجوی معنایی روی دیتابیس برداری، و بینایی ماشین. از ایده تا دستیار هوشمندِ آماده تولید.</p>
-        <div class="tags"><span>RAG</span><span>LLMs</span><span>ChromaDB</span><span>Gemini</span><span>OpenCV</span><span>ML/DL</span></div>
-      </article>
-      <article class="spec reveal">
-        <span class="kicker" data-fa="بسته ۲" data-en="TRACK 2">بسته ۲</span>
-        <span class="ic">🌐</span>
-        <h3 data-fa="شبکه و سیستم‌های توزیع‌شده" data-en="Networks & Distributed Systems">شبکه و سیستم‌های توزیع‌شده</h3>
-        <p data-fa="طراحی و پیاده‌سازی سرویس‌های شبکه‌محور: پروتکل‌ها، REST API، معماری میکروسرویس، سرویس پروکسی، و استقرار با Nginx و Docker در محیط توزیع‌شده." data-en="Designing and building network-centric services: protocols, REST APIs, microservice architecture, proxy services, and deployment with Nginx and Docker in distributed environments.">طراحی و پیاده‌سازی سرویس‌های شبکه‌محور: پروتکل‌ها، REST API، معماری میکروسرویس، سرویس پروکسی، و استقرار با Nginx و Docker در محیط توزیع‌شده.</p>
-        <div class="tags"><span>Networking</span><span>REST API</span><span>Microservices</span><span>Nginx</span><span>Docker</span></div>
-      </article>
-    </div>
-    <p class="spec-note reveal" data-fa="// و به‌صورت حرفه‌ای توسعه‌دهنده بک‌اند: Java، Spring Boot، معماری تمیز، OOP و الگوهای طراحی" data-en="// and a professional backend developer: Java, Spring Boot, clean architecture, OOP & design patterns">// و به‌صورت حرفه‌ای توسعه‌دهنده بک‌اند: Java، Spring Boot، معماری تمیز، OOP و الگوهای طراحی</p>
-  </div>
-</section>
-
-<!-- WHAT I DO -->
-<section id="expertise">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-tag">§03 / <span data-fa="حوزه‌های کاری" data-en="what i do">حوزه‌های کاری</span></span>
-      <h2 class="sec-title" data-fa="چه کاری انجام می‌دهم" data-en="What I do">چه کاری انجام می‌دهم</h2>
-    </div>
-    <div class="cards">
-      <article class="card reveal"><span class="ic">🧠</span><h3 data-fa="سیستم‌های هوشمند" data-en="Intelligent systems">سیستم‌های هوشمند</h3><p data-fa="پیاده‌سازی RAG با LLMها، جست‌وجوی معنایی با دیتابیس برداری، بینایی ماشین با OpenCV و ادغام مدل‌های زبانی در اپلیکیشن‌های واقعی." data-en="RAG with LLMs, semantic search over vector stores, computer vision with OpenCV, and integrating language models into real applications.">پیاده‌سازی RAG با LLMها، جست‌وجوی معنایی با دیتابیس برداری، بینایی ماشین با OpenCV و ادغام مدل‌های زبانی در اپلیکیشن‌های واقعی.</p></article>
-      <article class="card reveal"><span class="ic">⚙️</span><h3 data-fa="توسعه بک‌اند سازمانی" data-en="Enterprise backend">توسعه بک‌اند سازمانی</h3><p data-fa="سرویس‌های سازمانی با Java و Spring Boot، معماری تمیز با الگوی DAO، طراحی RESTful API، رمزنگاری و مستندسازی OpenAPI — تحویل‌داده‌شده در محیط واقعی." data-en="Enterprise services with Java and Spring Boot, clean DAO-based architecture, RESTful API design, encryption and OpenAPI docs — shipped in production.">سرویس‌های سازمانی با Java و Spring Boot، معماری تمیز با الگوی DAO، طراحی RESTful API، رمزنگاری و مستندسازی OpenAPI — تحویل‌داده‌شده در محیط واقعی.</p></article>
-      <article class="card reveal"><span class="ic">💬</span><h3 data-fa="بات‌ها و اتوماسیون" data-en="Bots & automation">بات‌ها و اتوماسیون</h3><p data-fa="بات‌های تجاری تلگرام و بله — طراحی با aiogram، مدیریت وضعیت با FSM، کش با Redis، سرویس پروکسی فایل و استقرار با Docker." data-en="Commercial bots for Telegram and Bale — aiogram, FSM state management, Redis caching, file-proxy services and Docker deployment.">بات‌های تجاری تلگرام و بله — طراحی با aiogram، مدیریت وضعیت با FSM، کش با Redis، سرویس پروکسی فایل و استقرار با Docker.</p></article>
-      <article class="card reveal"><span class="ic">🔌</span><h3 data-fa="سیستم‌های دیجیتال و پایین‌سطح" data-en="Digital & low-level systems">سیستم‌های دیجیتال و پایین‌سطح</h3><p data-fa="طراحی سخت‌افزار با VHDL و Verilog روی FPGA، کار روی هسته سیستم‌عامل (xv6-riscv)، و برنامه‌نویسی سطح پایین با C." data-en="Hardware design with VHDL & Verilog on FPGA, OS-kernel work (xv6-riscv), and low-level programming in C.">طراحی سخت‌افزار با VHDL و Verilog روی FPGA، کار روی هسته سیستم‌عامل (xv6-riscv)، و برنامه‌نویسی سطح پایین با C.</p></article>
-      <article class="card reveal"><span class="ic">🛸</span><h3 data-fa="رباتیک و شبیه‌سازی" data-en="Robotics & simulation">رباتیک و شبیه‌سازی</h3><p data-fa="شبیه‌سازی پرواز گروهی پهپادها با ROS2، Gazebo و PX4 — الگوریتم‌های هماهنگی و اجتناب از برخورد." data-en="Swarm drone simulation with ROS2, Gazebo and PX4 — coordination and collision-avoidance algorithms.">شبیه‌سازی پرواز گروهی پهپادها با ROS2، Gazebo و PX4 — الگوریتم‌های هماهنگی و اجتناب از برخورد.</p></article>
-      <article class="card reveal"><span class="ic">🎓</span><h3 data-fa="تدریس و منتورینگ" data-en="Teaching & mentoring">تدریس و منتورینگ</h3><p data-fa="دستیار آموزشی برنامه‌نویسی پیشرفته و مبانی برنامه‌نویسی در امیرکبیر — آموزش OOP، الگوهای طراحی و اصول مهندسی نرم‌افزار." data-en="TA for Advanced & Fundamental Programming at AUT — teaching OOP, design patterns and software-engineering principles.">دستیار آموزشی برنامه‌نویسی پیشرفته و مبانی برنامه‌نویسی در امیرکبیر — آموزش OOP، الگوهای طراحی و اصول مهندسی نرم‌افزار.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- BACKEND HIGHLIGHT -->
-<section id="backend">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-tag">§04 / <span data-fa="تجربه بک‌اند" data-en="backend experience">تجربه بک‌اند</span></span>
-      <h2 class="sec-title" data-fa="در کنار هوش مصنوعی، توسعه‌دهنده بک‌اند هستم" data-en="Beyond AI, I'm a backend developer">در کنار هوش مصنوعی، توسعه‌دهنده بک‌اند هستم</h2>
-    </div>
-    <div class="backend reveal">
-      <div class="btop">
-        <span class="ic">⚙️</span>
-        <div>
-          <h3 data-fa="توسعه‌دهنده بک‌اند — گروه نرم‌افزاری آینو" data-en="Backend Developer — Aino Software Group">توسعه‌دهنده بک‌اند — گروه نرم‌افزاری آینو</h3>
-          <span class="brole" data-fa="۱۴۰۴ — اکنون · تحویل پروژه‌های سازمانی" data-en="2025 — now · delivering enterprise projects">۱۴۰۴ — اکنون · تحویل پروژه‌های سازمانی</span>
-        </div>
-      </div>
-      <p data-fa="بخش بزرگی از کار روزمره‌ام توسعه بک‌اند است: طراحی و پیاده‌سازی سرویس‌های سازمانی آماده تولید، از طراحی API و مدل داده تا استقرار. با معماری تمیز، تست‌پذیری و مستندسازی درست کار می‌کنم و به کدی که سال‌ها قابل نگهداری بماند اهمیت می‌دهم." data-en="A big part of my day-to-day is backend development: designing and building production-ready enterprise services, from API and data modeling to deployment. I work with clean architecture, testability and proper documentation, and I care about code that stays maintainable for years.">بخش بزرگی از کار روزمره‌ام توسعه بک‌اند است: طراحی و پیاده‌سازی سرویس‌های سازمانی آماده تولید، از طراحی API و مدل داده تا استقرار. با معماری تمیز، تست‌پذیری و مستندسازی درست کار می‌کنم و به کدی که سال‌ها قابل نگهداری بماند اهمیت می‌دهم.</p>
-      <div class="blist">
-        <div class="bi"><span><b data-fa="فریم‌ورک اصلی: " data-en="Core framework: ">فریم‌ورک اصلی: </b><span data-fa="Java و Spring Boot برای سرویس‌های سازمانی، به‌همراه Python." data-en="Java & Spring Boot for enterprise services, alongside Python.">Java و Spring Boot برای سرویس‌های سازمانی، به‌همراه Python.</span></span></div>
-        <div class="bi"><span><b data-fa="معماری: " data-en="Architecture: ">معماری: </b><span data-fa="لایه‌ای و تمیز با الگوی DAO، OOP و الگوهای طراحی (MVC، Singleton)." data-en="Layered, clean architecture with DAO, OOP and design patterns (MVC, Singleton).">لایه‌ای و تمیز با الگوی DAO، OOP و الگوهای طراحی (MVC، Singleton).</span></span></div>
-        <div class="bi"><span><b data-fa="API و مستندسازی: " data-en="APIs & docs: ">API و مستندسازی: </b><span data-fa="طراحی RESTful API و مستندسازی استاندارد با OpenAPI 3.0." data-en="RESTful API design and standard documentation with OpenAPI 3.0.">طراحی RESTful API و مستندسازی استاندارد با OpenAPI 3.0.</span></span></div>
-        <div class="bi"><span><b data-fa="داده و امنیت: " data-en="Data & security: ">داده و امنیت: </b><span data-fa="PostgreSQL، کش با Redis و رمزنگاری داده‌های حساس با AES." data-en="PostgreSQL, Redis caching and AES encryption for sensitive data.">PostgreSQL، کش با Redis و رمزنگاری داده‌های حساس با AES.</span></span></div>
-        <div class="bi"><span><b data-fa="استقرار: " data-en="Deployment: ">استقرار: </b><span data-fa="کانتینری‌سازی با Docker و Docker Compose، پیکربندی Nginx روی Linux." data-en="Containerization with Docker & Docker Compose, Nginx config on Linux.">کانتینری‌سازی با Docker و Docker Compose، پیکربندی Nginx روی Linux.</span></span></div>
-        <div class="bi"><span><b data-fa="میکروسرویس: " data-en="Microservices: ">میکروسرویس: </b><span data-fa="تجربه کار روی پروژه میکروسرویس درس مهندسی نرم‌افزار با Python." data-en="Experience on the Software Engineering microservice project in Python.">تجربه کار روی پروژه میکروسرویس درس مهندسی نرم‌افزار با Python.</span></span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-tag">§05 / <span data-fa="درباره من" data-en="about">درباره من</span></span>
-      <h2 class="sec-title" data-fa="کمی درباره‌ام" data-en="A little about me">کمی درباره‌ام</h2>
-    </div>
-    <div class="about-grid">
-      <div class="about reveal">
-        <p data-fa="دانشجوی مهندسی کامپیوتر در دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران) هستم، با معدل ۱۸.۴۶ از ۲۰ و ماینور مهندسی صنایع. تمرکز اصلی‌ام روی هوش مصنوعی است — به‌ویژه مدل‌های زبانی بزرگ و معماری RAG — و در کنارش شبکه و توسعه بک‌اند." data-en="I'm a Computer Engineering student at Amirkabir University of Technology (Tehran Polytechnic), with a GPA of 18.46/20 and an Industrial Engineering minor. My main focus is Artificial Intelligence — especially large language models and RAG — alongside networks and backend development.">دانشجوی مهندسی کامپیوتر در دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران) هستم، با معدل ۱۸.۴۶ از ۲۰ و ماینور مهندسی صنایع. تمرکز اصلی‌ام روی هوش مصنوعی است — به‌ویژه مدل‌های زبانی بزرگ و معماری RAG — و در کنارش شبکه و توسعه بک‌اند.</p>
-        <p data-fa="به‌صورت حرفه‌ای در گروه نرم‌افزاری آینو توسعه‌دهنده بک‌اند هستم و روی پروژه‌های سازمانی واقعی کار می‌کنم؛ از سامانه مدیریت جامع معدن با Spring Boot گرفته تا سرویس‌هایی که باید در محیط تولید پایدار بمانند. این تجربه به من یاد داده که فرق بین «کدی که کار می‌کند» و «کدی که در محیط واقعی دوام می‌آورد» چیست." data-en="Professionally, I'm a backend developer at Aino Software Group working on real enterprise projects — from a comprehensive mine management system built with Spring Boot to services that must stay stable in production. This experience taught me the difference between 'code that works' and 'code that survives in the real world'.">به‌صورت حرفه‌ای در گروه نرم‌افزاری آینو توسعه‌دهنده بک‌اند هستم و روی پروژه‌های سازمانی واقعی کار می‌کنم؛ از سامانه مدیریت جامع معدن با Spring Boot گرفته تا سرویس‌هایی که باید در محیط تولید پایدار بمانند. این تجربه به من یاد داده که فرق بین «کدی که کار می‌کند» و «کدی که در محیط واقعی دوام می‌آورد» چیست.</p>
-        <p data-fa="بیشتر از هر چیزی از ساختن چیزهایی لذت می‌برم که واقعاً کار می‌کنند. از چت‌بات هوشمند مبتنی بر RAG و سیستم احراز هویت چهره تا کار روی هسته سیستم‌عامل (xv6) و سیستم‌های embedded روی FPGA — هر پروژه یک لایه تازه از یادگیری بوده." data-en="More than anything, I enjoy building things that genuinely work. From a RAG-based smart chatbot and a face-authentication system to OS-kernel work (xv6) and embedded systems on FPGA — each project has been a fresh layer of learning.">بیشتر از هر چیزی از ساختن چیزهایی لذت می‌برم که واقعاً کار می‌کنند. از چت‌بات هوشمند مبتنی بر RAG و سیستم احراز هویت چهره تا کار روی هسته سیستم‌عامل (xv6) و سیستم‌های embedded روی FPGA — هر پروژه یک لایه تازه از یادگیری بوده.</p>
-        <p data-fa="در کنار درس، دستیار آموزشی درس‌های برنامه‌نویسی پیشرفته و مبانی برنامه‌نویسی در امیرکبیر بوده‌ام. یاد دادن به بقیه را به‌اندازه‌ی ساخت پروژه ارزشمند می‌دانم. بیرون از دنیای کد هم کتاب‌های فلسفه علم و تاریخ می‌خوانم؛ معتقدم دید گسترده‌تر، راه‌حل‌های بهتری می‌سازد." data-en="Alongside studies, I've been a TA for Advanced and Fundamental Programming at AUT. I value teaching as much as building. Outside code, I read philosophy of science and history; I believe a broader view builds better solutions.">در کنار درس، دستیار آموزشی درس‌های برنامه‌نویسی پیشرفته و مبانی برنامه‌نویسی در امیرکبیر بوده‌ام. یاد دادن به بقیه را به‌اندازه‌ی ساخت پروژه ارزشمند می‌دانم. بیرون از دنیای کد هم کتاب‌های فلسفه علم و تاریخ می‌خوانم؛ معتقدم دید گسترده‌تر، راه‌حل‌های بهتری می‌سازد.</p>
-      </div>
-      <aside class="about-side reveal">
-        <div class="h">~/about --info</div>
-        <div class="r"><span data-fa="دانشگاه" data-en="university">دانشگاه</span><b>AUT (Polytechnic)</b></div>
-        <div class="r"><span data-fa="رشته" data-en="major">رشته</span><b>Computer Eng.</b></div>
-        <div class="r"><span data-fa="تخصص" data-en="focus">تخصص</span><b>AI · Networks</b></div>
-        <div class="r"><span data-fa="نقش حرفه‌ای" data-en="pro role">نقش حرفه‌ای</span><b>Backend @ Aino</b></div>
-        <div class="r"><span data-fa="معدل" data-en="GPA">معدل</span><b>18.46 / 20</b></div>
-        <div class="r"><span>GitHub</span><b>@MH-2005</b></div>
-        <div class="r"><span data-fa="موقعیت" data-en="based in">موقعیت</span><b>Tehran, IR</b></div>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-tag">§06 / <span data-fa="مهارت‌ها" data-en="skills">مهارت‌ها</span></span>
-      <h2 class="sec-title" data-fa="ابزارها و فناوری‌ها" data-en="Tools & technologies">ابزارها و فناوری‌ها</h2>
-    </div>
-    <div id="skills-wrap" class="reveal"></div>
-  </div>
-</section>
-
-<!-- RESUME -->
-<section id="resume">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-tag">§07 / <span data-fa="سوابق" data-en="resume">سوابق</span></span>
-      <h2 class="sec-title" data-fa="مسیر تا اینجا" data-en="The path so far">مسیر تا اینجا</h2>
-    </div>
-    <div class="tl">
-      <div class="tl-item reveal">
-        <div class="tl-when">۱۴۰۴ — اکنون</div>
-        <h3 data-fa="توسعه‌دهنده بک‌اند" data-en="Backend Developer">توسعه‌دهنده بک‌اند</h3>
-        <div class="org" data-fa="گروه نرم‌افزاری آینو" data-en="Aino Software Group">گروه نرم‌افزاری آینو</div>
-        <p data-fa="توسعه سامانه‌های سازمانی به‌صورت پروژه‌محور در قالب تیم فنی. پروژه اصلی: سامانه مدیریت و ردیابی جامع معدن با Java، Spring Boot، رمزنگاری AES، OpenAPI 3.0 و Docker. معماری لایه‌ای با DAO pattern." data-en="Delivering enterprise systems within a technical team. Main project: a comprehensive mine traceability system with Java, Spring Boot, AES encryption, OpenAPI 3.0 and Docker. Layered DAO architecture.">توسعه سامانه‌های سازمانی به‌صورت پروژه‌محور در قالب تیم فنی. پروژه اصلی: سامانه مدیریت و ردیابی جامع معدن با Java، Spring Boot، رمزنگاری AES، OpenAPI 3.0 و Docker. معماری لایه‌ای با DAO pattern.</p>
-        <div class="proj-stack"><span>Java</span><span>Spring Boot</span><span>Docker</span><span>PostgreSQL</span><span>OpenAPI</span></div>
-      </div>
-      <div class="tl-item reveal">
-        <div class="tl-when">۱۴۰۴ — ۱۴۰۵</div>
-        <h3 data-fa="دستیار آموزشی (TA)" data-en="Teaching Assistant">دستیار آموزشی (TA)</h3>
-        <div class="org" data-fa="دانشگاه صنعتی امیرکبیر" data-en="Amirkabir University of Technology">دانشگاه صنعتی امیرکبیر</div>
-        <p data-fa="دستیار آموزشی درس برنامه‌نویسی پیشرفته (بهار ۱۴۰۵) و مبانی برنامه‌نویسی (پاییز ۱۴۰۴). طراحی تمرین‌ها، تصحیح پروژه‌ها و راهنمایی دانشجویان در مفاهیم OOP و مهندسی نرم‌افزار." data-en="TA for Advanced Programming (Spring 2026) and Fundamentals of Programming (Fall 2025). Designing assignments, grading projects and mentoring students on OOP and software engineering.">دستیار آموزشی درس برنامه‌نویسی پیشرفته (بهار ۱۴۰۵) و مبانی برنامه‌نویسی (پاییز ۱۴۰۴). طراحی تمرین‌ها، تصحیح پروژه‌ها و راهنمایی دانشجویان در مفاهیم OOP و مهندسی نرم‌افزار.</p>
-        <div class="proj-stack"><span>Java</span><span>OOP</span><span>Teaching</span></div>
-      </div>
-      <div class="tl-item reveal">
-        <div class="tl-when">۱۴۰۲ — اکنون</div>
-        <h3 data-fa="کارشناسی مهندسی کامپیوتر" data-en="BSc Computer Engineering">کارشناسی مهندسی کامپیوتر</h3>
-        <div class="org" data-fa="دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)" data-en="Amirkabir University of Technology">دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)</div>
-        <p data-fa="معدل ۱۸.۴۶ از ۲۰، ماینور مهندسی صنایع. درس‌های کلیدی: هوش مصنوعی، شبکه‌های کامپیوتری، معماری کامپیوتر، سیستم‌عامل، الگوریتم‌ها، ریزپردازنده، سیگنال‌ها و سیستم‌ها." data-en="GPA 18.46/20, Industrial Engineering minor. Key courses: AI, computer networks, computer architecture, operating systems, algorithms, microprocessors, signals & systems.">معدل ۱۸.۴۶ از ۲۰، ماینور مهندسی صنایع. درس‌های کلیدی: هوش مصنوعی، شبکه‌های کامپیوتری، معماری کامپیوتر، سیستم‌عامل، الگوریتم‌ها، ریزپردازنده، سیگنال‌ها و سیستم‌ها.</p>
-        <div class="proj-stack"><span>AI</span><span>Networks</span><span>Industrial Eng. Minor</span></div>
-      </div>
-      <div class="tl-item reveal">
-        <div class="tl-when">۱۴۰۲</div>
-        <h3 data-fa="دیپلم ریاضی و فیزیک" data-en="Diploma in Math & Physics">دیپلم ریاضی و فیزیک</h3>
-        <div class="org" data-fa="دبیرستان — یزد" data-en="High School — Yazd">دبیرستان — یزد</div>
-        <p data-fa="رشته ریاضی و فیزیک با معدل ۱۹.۷ از ۲۰." data-en="Mathematics & Physics track with a GPA of 19.7/20.">رشته ریاضی و فیزیک با معدل ۱۹.۷ از ۲۰.</p>
-        <div class="proj-stack"><span>Math</span><span>Physics</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-tag">§08 / <span data-fa="پروژه‌ها" data-en="projects">پروژه‌ها</span></span>
-      <h2 class="sec-title" data-fa="کارهایی که ساخته‌ام" data-en="Things I've built">کارهایی که ساخته‌ام</h2>
-      <p class="sec-sub" data-fa="ترکیبی از پروژه‌های هوش مصنوعی، بک‌اند، تجاری و دانشگاهی — بخش زیادی روی گیت‌هاب من در دسترس است." data-en="A mix of AI, backend, commercial and academic work — much of it available on my GitHub.">ترکیبی از پروژه‌های هوش مصنوعی، بک‌اند، تجاری و دانشگاهی — بخش زیادی روی گیت‌هاب من در دسترس است.</p>
-    </div>
-    <div class="proj-filters reveal" id="proj-filters"></div>
-    <div class="proj-grid" id="proj-grid"></div>
-    <div class="proj-all"><a href="https://github.com/MH-2005?tab=repositories" target="_blank" rel="noopener" class="btn btn-g" data-fa="همه ۲۴ ریپوزیتوری در گیت‌هاب" data-en="All 24 repositories on GitHub">همه ۲۴ ریپوزیتوری در گیت‌هاب</a></div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="wrap">
-    <div class="contact reveal">
-      <span class="sec-tag">§09 / <span data-fa="تماس" data-en="contact">تماس</span></span>
-      <h2 data-fa="با هم یک چیز هوشمند بسازیم" data-en="Let's build something intelligent">با هم یک چیز هوشمند بسازیم</h2>
-      <p data-fa="برای پروژه‌های هوش مصنوعی، توسعه بک‌اند، ایده‌های جالب یا فرصت‌های همکاری — از فرم زیر یا ایمیل استفاده کنید." data-en="For AI projects, backend development, interesting ideas or collaboration — use the form below or email me.">برای پروژه‌های هوش مصنوعی، توسعه بک‌اند، ایده‌های جالب یا فرصت‌های همکاری — از فرم زیر یا ایمیل استفاده کنید.</p>
-      <form class="cform" id="cform" novalidate>
-        <div class="cfield">
-          <label for="cname" data-fa="نام" data-en="Name">نام</label>
-          <input id="cname" name="name" type="text" autocomplete="name" required>
-        </div>
-        <div class="cfield">
-          <label for="cemail" data-fa="ایمیل" data-en="Email">ایمیل</label>
-          <input id="cemail" name="email" type="email" autocomplete="email" required>
-        </div>
-        <div class="cfield">
-          <label for="cmsg" data-fa="پیام" data-en="Message">پیام</label>
-          <textarea id="cmsg" name="message" rows="4" required></textarea>
-        </div>
-        <button type="submit" class="btn btn-p" data-fa="ارسال پیام" data-en="Send message">ارسال پیام</button>
-        <div class="cnote" id="cnote" data-fa="پیام از طریق برنامه ایمیل شما ارسال می‌شود." data-en="Your message will open in your email app.">پیام از طریق برنامه ایمیل شما ارسال می‌شود.</div>
-      </form>
-      <div class="contact-actions">
-        <a href="mailto:m.r.hasanzadeh.k@gmail.com" class="btn btn-g" data-fa="ایمیل مستقیم" data-en="Direct email">ایمیل مستقیم</a>
-        <a href="https://t.me/MRHK_E" target="_blank" rel="noopener" class="btn btn-g" data-fa="تلگرام" data-en="Telegram">تلگرام</a>
-        <a href="https://github.com/MH-2005" target="_blank" rel="noopener" class="btn btn-g">GitHub</a>
-      </div>
-      <div class="contact-mail">m.r.hasanzadeh.k@gmail.com</div>
-    </div>
-  </div>
-</section>
 </main>
 
-<footer>
-  <div class="wrap foot-in">
-    <span class="meta">MH-2005 · mr-hk.ir · © ۱۴۰۴</span>
-    <div class="foot-links">
-      <a href="https://github.com/MH-2005" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/cemrh" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://t.me/MRHK_E" target="_blank" rel="noopener">Telegram</a>
+<!-- PROJECT DETAIL MODAL -->
+<div class="modal-bg" id="modal-bg" role="dialog" aria-modal="true" aria-labelledby="m-title">
+  <div class="modal">
+    <div class="m-head">
+      <div>
+        <div class="proj-cat" id="m-cat"></div>
+        <h3 class="proj-name" id="m-title" style="margin-top:.2rem"></h3>
+      </div>
+      <button type="button" class="m-close" id="m-close" aria-label="بستن">✕</button>
     </div>
+    <p class="proj-desc" id="m-desc"></p>
+    <ul class="m-points" id="m-points"></ul>
+    <div class="tag-row" id="m-tags"></div>
+    <div class="m-actions" id="m-actions"></div>
   </div>
-</footer>
+</div>
 
-<button id="btt" aria-label="بازگشت به بالا">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-let lang = localStorage.getItem('lang') || 'fa';
+(function(){
+  const state = { lang:'fa', theme:'dark', cat:'all', skill:null, showAll:false };
 
-/* SKILLS */
-const skillGroups = [
-  {cat:{fa:'هوش مصنوعی و LLM',en:'AI & LLMs'}, items:[['RAG','#8B7CFF',true],['LLMs','#a855f7',true],['ChromaDB','#d946ef'],['Sentence Transformers','#c084fc'],['Gemini API','#4CC9F0'],['OpenCV','#ec4899'],['scikit-learn','#3b82f6'],['Machine Learning','#5EEAD4'],['Deep Learning','#818cf8']]},
-  {cat:{fa:'بک‌اند و شبکه',en:'backend & networks'}, items:[['Spring Boot','#22c55e',true],['REST API','#22c55e'],['Networking','#5EEAD4',true],['Microservices','#818cf8'],['OpenAPI','#10b981'],['Docker','#38bdf8'],['Nginx','#22c55e'],['PostgreSQL','#6366f1'],['Redis','#ef4444'],['Linux','#64748b'],['Git','#f97316']]},
-  {cat:{fa:'زبان‌ها و فریم‌ورک‌ها',en:'languages & frameworks'}, items:[['Python','#3b82f6'],['Java','#f59e0b'],['C','#94a3b8'],['Kotlin','#a855f7'],['Django','#0C4B33'],['FastAPI','#10b981'],['aiogram','#06b6d4'],['JavaFX','#f59e0b'],['C#','#a855f7']]},
-  {cat:{fa:'سیستم، رباتیک و سخت‌افزار',en:'systems, robotics & hardware'}, items:[['xv6 / OS','#64748b'],['ROS2','#f97316'],['Gazebo','#84cc16'],['PX4','#0891b2'],['Verilog','#8b5cf6'],['VHDL','#7c3aed'],['FPGA','#a855f7']]}
-];
+  const skillGroups = [
+    {
+      title:{fa:'زبان‌های برنامه‌نویسی', en:'Languages'},
+      items:['Python','Java','C / C++','SQL','Verilog']
+    },
+    {
+      title:{fa:'هوش مصنوعی و داده', en:'AI & LLM'},
+      items:['LLM & RAG','LangChain','Vector DB','Computer Vision','Machine Learning']
+    },
+    {
+      title:{fa:'بک‌اند و معماری', en:'Backend'},
+      items:['Spring Boot','Microservices','Layered DAO','OpenAPI 3.0','AES Security']
+    },
+    {
+      title:{fa:'دیتابیس و زیرساخت', en:'Data & DevOps'},
+      items:['PostgreSQL','Redis','Docker','Nginx','Linux']
+    },
+    {
+      title:{fa:'سیستم‌ها و سخت‌افزار', en:'Systems & Hardware'},
+      items:['Computer Networks','xv6-riscv','FPGA','Android TV','Git']
+    }
+  ];
 
-/* PROJECTS (real repos) */
-const projects = [
-  {ic:'🤖',tag:'ai',title:{fa:'دستیار امیرکبیر — چت‌بات RAG',en:'Amirkabir Assistant — RAG Chatbot'},desc:{fa:'دستیار پرسش‌وپاسخ گفتگومحور با معماری RAG؛ Embedding با Sentence Transformers، ذخیره در ChromaDB و تولید پاسخ مستند با Gemini API. بدون توهم و متکی بر منبع.',en:'Conversational Q&A assistant with a RAG architecture; embeddings via Sentence Transformers, storage in ChromaDB, and grounded answers generated with Gemini API.'},stack:['Python','RAG','ChromaDB','Gemini'],gh:'https://github.com/MH-2005/Amirkabir-Assistant'},
-  {ic:'👁️',tag:'ai',title:{fa:'FaceLock — احراز هویت چهره',en:'FaceLock — Face Auth'},desc:{fa:'سیستم احراز هویت بیومتریک با پردازش تصویر بلادرنگ. تشخیص چهره و کنترل دسترسی با OpenCV و رابط کاربری وب.',en:'Biometric authentication with real-time image processing. Face recognition and access control with OpenCV and a web UI.'},stack:['Python','OpenCV','HTML'],gh:'https://github.com/MH-2005/FaceLock_Project',star:4},
-  {ic:'🔎',tag:'ai',title:{fa:'AUT Change Detector',en:'AUT Change Detector'},desc:{fa:'ابزار پایش هوشمند برای تشخیص خودکار تغییرات (change detection) و اطلاع‌رسانی — نمونه‌ای از اتوماسیون داده‌محور.',en:'A smart monitoring tool for automatic change detection and notification — a data-driven automation example.'},stack:['Python','Automation']},
-  {ic:'📓',tag:'ai',title:{fa:'AI Learning BootCamp',en:'AI Learning BootCamp'},desc:{fa:'مجموعه نوت‌بوک‌های یادگیری هوش مصنوعی و یادگیری ماشین — تمرین‌ها و پیاده‌سازی مفاهیم پایه تا پیشرفته.',en:'A collection of AI/ML learning notebooks — exercises and implementations from fundamentals to advanced concepts.'},stack:['Jupyter','ML','Python'],gh:'https://github.com/MH-2005/AI_Course'},
-  {ic:'⛏️',tag:'back',title:{fa:'سامانه ردیابی و مدیریت معدن',en:'Mine Traceability System'},desc:{fa:'بک‌اند سازمانی برای کنترل کیفیت و ردیابی زنجیره تولید معدن. معماری لایه‌ای با DAO، رمزنگاری AES، OpenAPI 3.0 و Docker. (پروژه آینو)',en:'Enterprise backend for quality control and mine production-chain tracking. Layered DAO architecture, AES encryption, OpenAPI 3.0 and Docker. (Aino project)'},stack:['Java','Spring Boot','Docker','OpenAPI']},
-  {ic:'🧩',tag:'back',title:{fa:'پروژه میکروسرویس مهندسی نرم‌افزار',en:'SE Microservice Project'},desc:{fa:'پروژه گروهی درس مهندسی نرم‌افزار با معماری میکروسرویس — طراحی سرویس‌های مجزا و ارتباط بین آن‌ها با Python.',en:'A group Software Engineering project with microservice architecture — designing independent services and their communication in Python.'},stack:['Python','Microservices','REST'],gh:'https://github.com/MH-2005/Software-Engineering-1404-01_G2',star:1},
-  {ic:'🖨️',tag:'com',title:{fa:'بات ایکستروژن (xtrusion)',en:'Extrusion Bot'},desc:{fa:'بات تجاری برند فیلامنت پرینت سه‌بعدی. کد تخفیف اختصاصی، پنل نمایندگان، مانیتورینگ اشتراک، CSV export و Docker Compose.',en:'Commercial bot for a 3D-print filament brand. Custom discount codes, dealer panel, subscription monitoring, CSV export and Docker Compose.'},stack:['Python','aiogram','PostgreSQL','Redis','Docker']},
-  {ic:'💼',tag:'com',title:{fa:'بات نمایشگاه کاریابی',en:'Job Fair Bot'},desc:{fa:'بات چندسکویی (تلگرام + بله) برای مدیریت نمایشگاه کاریابی — onboarding مرحله‌ای با FSM، سرویس پروکسی فایل، Nginx و Docker.',en:'Multi-platform bot (Telegram + Bale) for a job fair — staged FSM onboarding, file-proxy service, Nginx and Docker.'},stack:['Python','Telegram','Bale','Nginx','Docker']},
-  {ic:'💬',tag:'set',title:{fa:'بات‌های پلتفرم بله',en:'Bale Platform Bots'},desc:{fa:'مجموعه بات‌های بله: بازی Snake به‌صورت inline، خلاصه‌ساز هوشمند متن (summarizer) و GameBot برای بازی‌های گروهی.',en:'A suite of Bale bots: inline Snake game, a smart text summarizer, and a group GameBot.'},stack:['Python','FastAPI','Redis','Bale API'],gh:'https://github.com/MH-2005/bale-snake-bot'},
-  {ic:'🛸',tag:'set',title:{fa:'شبیه‌سازی پهپادهای دسته',en:'Drone Swarm Simulation'},desc:{fa:'الگوریتم‌های هماهنگی برای پرواز گروهی خودکار پهپادها با اجتناب از برخورد در Gazebo Harmonic با ROS2 و PX4.',en:'Coordination algorithms for autonomous swarm flight with collision avoidance in Gazebo Harmonic using ROS2 and PX4.'},stack:['Python','ROS2','Gazebo','PX4'],gh:'https://github.com/MH-2005/drone_swarm'},
-  {ic:'🧠',tag:'set',title:{fa:'xv6-riscv — کار روی هسته سیستم‌عامل',en:'xv6-riscv — OS Kernel Work'},desc:{fa:'کار روی هسته آموزشی xv6 برای معماری RISC-V با زبان C — تمرین عمیق روی مفاهیم سیستم‌عامل و برنامه‌نویسی سطح پایین.',en:'Working on the educational xv6 kernel for RISC-V in C — deep practice on OS concepts and low-level programming.'},stack:['C','RISC-V','OS'],gh:'https://github.com/MH-2005/xv6-riscv'},
-  {ic:'🔧',tag:'set',title:{fa:'آزمایشگاه معماری کامپیوتر',en:'Computer Architecture Lab'},desc:{fa:'مجموعه آزمایش‌های طراحی دیجیتال و پیاده‌سازی معماری کامپیوتر با VHDL/Verilog — جلسات عملی درس معماری کامپیوتر امیرکبیر.',en:'A collection of digital-design experiments and computer-architecture implementations in VHDL/Verilog — AUT Computer Architecture lab sessions.'},stack:['VHDL','Verilog','C'],gh:'https://github.com/MH-2005/computer-architecture-lab_2025_Fall',star:1},
-  {ic:'⏱️',tag:'set',title:{fa:'تایمر تناسب اندام روی FPGA',en:'FPGA Fitness Timer'},desc:{fa:'پروژه نهایی آزمایشگاه مدارهای منطقی امیرکبیر. سیستم تایمر دیجیتال ورزشی پیاده‌سازی‌شده با Verilog روی FPGA.',en:'Final project of AUT Logic Circuits Lab. A digital workout timer implemented in Verilog on FPGA.'},stack:['Verilog','FPGA'],gh:'https://github.com/MH-2005/FPGA-Fitness-Timer',star:1},
-  {ic:'🖥️',tag:'set',title:{fa:'پروژه برنامه‌نویسی پیشرفته',en:'Advanced Programming Project'},desc:{fa:'اپلیکیشن دسکتاپ Java با GUI کامل (JavaFX)، الگوهای طراحی MVC و Singleton و پیاده‌سازی کامل اصول OOP.',en:'A Java desktop app with full JavaFX GUI, MVC and Singleton patterns, and a complete OOP implementation.'},stack:['Java','JavaFX','MVC','OOP'],gh:'https://github.com/MH-2005/AP-Project',star:4},
-  {ic:'📚',tag:'set',title:{fa:'سیستم مدیریت کتابخانه',en:'Library Management System'},desc:{fa:'اپلیکیشن مدیریت کتابخانه با Java و اصول شیءگرایی — بخشی از تمرین‌های عملی درس برنامه‌نویسی پیشرفته.',en:'A library management application in Java with OOP principles — part of the Advanced Programming coursework.'},stack:['Java','OOP'],gh:'https://github.com/MH-2005/Library_Management_AP'},
-  {ic:'📺',tag:'com',title:{fa:'کیوسک Android TV دانشگاهی',en:'University Android TV Kiosk'},desc:{fa:'اپلیکیشن کیوسک هوشمند برای Android TV با مدیریت پخش ویدیو و محتوای چندرسانه‌ای، کاستوم‌سازی لانچر و رابط اختصاصی (Kotlin).',en:'A smart kiosk app for Android TV with video/multimedia playback management, a customized launcher and a dedicated UI (Kotlin).'},stack:['Kotlin','Android SDK']},
-  {ic:'👾',tag:'set',title:{fa:'پروژه‌های بازی',en:'Game Projects'},desc:{fa:'بازسازی Pac-Man در C برای تسلط بر مدیریت حافظه سطح پایین، و ساخت Guardian of the Banner در Unity با AI رفتاری و C#.',en:'A Pac-Man remake in C to master low-level memory management, and Guardian of the Banner in Unity with behavioral AI and C#.'},stack:['C','Unity','C#'],gh:'https://github.com/MH-2005/projectPacmanBP',star:1}
-];
+  const experienceEdu = [
+    {
+      title:{fa:'توسعه‌دهنده بک‌اند', en:'Backend Developer'},
+      org:{fa:'گروه نرم‌افزاری آینو', en:'Aino Software Group'},
+      sub:{fa:'توسعه سامانه‌های سازمانی با Java و Spring Boot، معماری لایه‌ای DAO، دیتابیس PostgreSQL و Redis، رمزنگاری لاگ‌ها با AES، مستندسازی OpenAPI 3.0 و استقرار با Docker و Nginx.', en:'Enterprise backend engineering with Java & Spring Boot, layered DAO architecture, PostgreSQL & Redis, AES log encryption, OpenAPI 3.0 docs, and Docker/Nginx deployment.'},
+      date:{fa:'۱۴۰۴ — اکنون', en:'2025 — Present'}
+    },
+    {
+      title:{fa:'کارشناسی مهندسی کامپیوتر (ماینور مهندسی صنایع)', en:'BSc in Computer Engineering (Industrial Engineering Minor)'},
+      org:{fa:'دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)', en:'Amirkabir University of Technology (Tehran Polytechnic)'},
+      sub:{fa:'تمرکز روی هوش مصنوعی، شبکه‌های کامپیوتری، معماری سیستم‌ها و مهندسی نرم‌افزار.', en:'Focusing on Artificial Intelligence, Computer Networks, Systems Architecture, and Software Engineering.'},
+      date:{fa:'۱۴۰۲ — اکنون', en:'2023 — Present'}
+    },
+    {
+      title:{fa:'دستیار آموزشی (TA) برنامه‌نویسی پیشرفته و مبانی', en:'Teaching Assistant — Advanced & Fundamentals of Programming'},
+      org:{fa:'دانشگاه صنعتی امیرکبیر', en:'Amirkabir University of Technology'},
+      sub:{fa:'برگزاری کلاس‌های حل تمرین، طراحی و بررسی پروژه‌ها و راهنمایی دانشجویان در دو ترم پیاپی.', en:'Led lab sessions, designed programming assignments, and mentored undergraduate students across two consecutive semesters.'},
+      date:{fa:'۱۴۰۴ — ۱۴۰۵', en:'2025 — 2026'}
+    },
+    {
+      title:{fa:'دیپلم ریاضی و فیزیک', en:'High School Diploma — Mathematics & Physics'},
+      org:{fa:'یزد', en:'Yazd'},
+      sub:{fa:'پایه قوی در ریاضیات گسسته، جبر خطی و حل مسئله الگوریتمی.', en:'Strong foundation in discrete mathematics, linear algebra, and algorithmic problem solving.'},
+      date:{fa:'۱۴۰۲', en:'2023'}
+    }
+  ];
 
-const tagLabel = {ai:{fa:'هوش مصنوعی',en:'AI'},back:{fa:'بک‌اند',en:'backend'},com:{fa:'تجاری',en:'commercial'},set:{fa:'متن‌باز/دانشگاهی',en:'open/academic'}};
-const filterDefs = [
-  {key:'all',fa:'همه',en:'all'},
-  {key:'ai',fa:'هوش مصنوعی',en:'AI'},
-  {key:'back',fa:'بک‌اند',en:'backend'},
-  {key:'com',fa:'تجاری',en:'commercial'},
-  {key:'set',fa:'متن‌باز',en:'open'}
-];
-let activeFilter = 'all';
+  const categories = [
+    {id:'all', fa:'همه پروژه‌ها', en:'All Projects'},
+    {id:'ai', fa:'هوش مصنوعی و RAG', en:'AI & RAG'},
+    {id:'backend', fa:'بک‌اند و سازمانی', en:'Backend & Enterprise'},
+    {id:'systems', fa:'سیستم و سخت‌افزار', en:'Systems & Hardware'},
+    {id:'bots', fa:'بات‌ها و ابزارها', en:'Bots & Tools'}
+  ];
 
-function renderSkills(){
-  document.getElementById('skills-wrap').innerHTML = skillGroups.map(g=>`
-    <div class="skill-block">
-      <div class="cat">${g.cat[lang]}</div>
-      <div class="chips">${g.items.map(([n,c,star])=>`<span class="chip${star?' star':''}"><span class="d" style="background:${c}"></span>${n}</span>`).join('')}</div>
-    </div>`).join('');
-}
+  const projects = [
+    {
+      id:'aut-rag', cat:'ai', featured:true, stars:0,
+      name:{fa:'دستیار هوشمند امیرکبیر (RAG)', en:'Amirkabir Assistant (RAG)'},
+      meta:{fa:'هوش مصنوعی • اوپن‌سورس', en:'AI / RAG • Open Source'},
+      type:{fa:'سیستم پرسش‌وپاسخ LLM', en:'LLM Question Answering'},
+      desc:{fa:'سیستم پرسش‌وپاسخ هوشمند مبتنی بر معماری RAG برای آیین‌نامه‌ها و اسناد دانشگاهی با بازیابی معنایی دقیق، رتبه‌بندی اسناد و پاسخ‌دهی مستند به زبان فارسی.', en:'Production RAG assistant over university regulations and handbooks featuring semantic chunk retrieval, citation grounding, and Persian LLM synthesis.'},
+      points:{
+        fa:['ایندکس‌گذاری و قطعه‌بندی ساختاریافته اسناد فارسی با Vector DB','کاهش توهم مدل با الزام به استناد به منبع بازیابی‌شده','معماری ماژولار برای افزودن اسناد جدید بدون بازآموزی'],
+        en:['Structured Persian document chunking and vector indexing','Grounded answers with retrieved source references','Modular pipeline for adding new documents without retraining']
+      },
+      tags:['Python','LLM & RAG','LangChain','Vector DB'],
+      url:'https://github.com/MH-2005/Amirkabir-Assistant'
+    },
+    {
+      id:'mine-trace', cat:'backend', featured:true, stars:0,
+      name:{fa:'سامانه جامع مدیریت و ردیابی معدن', en:'Mine Traceability & Management System'},
+      meta:{fa:'سازمانی • آینو', en:'Enterprise • Aino'},
+      type:{fa:'بک‌اند سازمانی', en:'Enterprise Backend'},
+      desc:{fa:'طراحی و پیاده‌سازی بک‌اند سامانه ردیابی زنجیره معدن با Java و Spring Boot، معماری لایه‌ای DAO، کشینگ Redis، رمزنگاری لاگ‌ها با AES و استقرار ایزوله با Docker و Nginx.', en:'Enterprise backend for mining supply-chain traceability built with Java, Spring Boot, layered DAO, PostgreSQL, Redis, AES encrypted audit logs, and Docker/Nginx.'},
+      points:{
+        fa:['معماری تمیز لایه‌ای DAO با مدیریت تراکنش در PostgreSQL','رمزنگاری AES برای حفاظت از لاگ‌های حساس عملیاتی','مستندسازی کامل API با OpenAPI 3.0 و استقرار کانتینری'],
+        en:['Clean layered DAO architecture with PostgreSQL transactions','AES encryption protecting sensitive operational audit logs','Full OpenAPI 3.0 specification and containerized deployment']
+      },
+      tags:['Java','Spring Boot','Layered DAO','PostgreSQL','Redis','AES Security','OpenAPI 3.0','Docker','Nginx'],
+      url:''
+    },
+    {
+      id:'facelock', cat:'ai', featured:true, stars:4,
+      name:{fa:'FaceLock — احراز هویت با چهره', en:'FaceLock — Facial Authentication'},
+      meta:{fa:'بینایی ماشین • اوپن‌سورس', en:'Computer Vision • Open Source'},
+      type:{fa:'بینایی ماشین و امنیت', en:'Computer Vision & Security'},
+      desc:{fa:'سیستم قفل و احراز هویت هوشمند مبتنی بر تشخیص چهره بلادرنگ با Python و مدل‌های بینایی ماشین برای کنترل دسترسی سریع و دقیق.', en:'Real-time facial recognition and authentication system built with Python and computer vision pipelines for fast, reliable access control.'},
+      points:{
+        fa:['استخراج ویژگی‌های چهره و تطبیق سریع در لحظه','ساختار ماژولار برای ثبت کاربران جدید و مدیریت دسترسی','بهینه‌سازی عملکرد برای اجرا روی سخت‌افزار معمولی'],
+        en:['Real-time facial embedding extraction and matching','Modular user enrollment and access control flow','Optimized inference for standard consumer hardware']
+      },
+      tags:['Python','Computer Vision','Machine Learning'],
+      url:'https://github.com/MH-2005/FaceLock_Project'
+    },
+    {
+      id:'se-micro', cat:'backend', featured:true, stars:1,
+      name:{fa:'سامانه میکروسرویس مهندسی نرم‌افزار', en:'SE Microservice Platform'},
+      meta:{fa:'تیمی • اوپن‌سورس', en:'Team • Open Source'},
+      type:{fa:'معماری میکروسرویس', en:'Microservices Architecture'},
+      desc:{fa:'پلتفرم چندسرویسه با جداسازی کامل دامنه‌ها، ارتباط بین‌سرویسی، تست‌های خودکار و کانتینرسازی با Docker.', en:'Multi-service platform featuring domain isolation, inter-service communication, automated testing, and Dockerized orchestration.'},
+      points:{
+        fa:['طراحی سرویس‌های مستقل با قراردادهای API شفاف','استقرار هماهنگ سرویس‌ها با Docker','تمرکز بر نگهداری‌پذیری و توسعه تیمی'],
+        en:['Independent domain services with clear API contracts','Orchestrated multi-container deployment with Docker','Built with clean collaborative engineering practices']
+      },
+      tags:['Microservices','Docker','PostgreSQL','OpenAPI 3.0'],
+      url:'https://github.com/MH-2005/Software-Engineering-1404-01_G2'
+    },
+    {
+      id:'xv6', cat:'systems', featured:true, stars:0,
+      name:{fa:'توسعه کرنل سیستم‌عامل xv6-riscv', en:'xv6-riscv OS Kernel Extensions'},
+      meta:{fa:'سیستم‌عامل • اوپن‌سورس', en:'OS Kernel • Open Source'},
+      type:{fa:'برنامه‌نویسی سیستمی', en:'Systems Programming'},
+      desc:{fa:'پیاده‌سازی مکانیزم‌های سطح کرنل شامل فراخوانی‌های سیستمی، مدیریت حافظه و زمان‌بندی پردازش‌ها در هسته RISC-V سیستم‌عامل xv6.', en:'Low-level kernel extensions implementing custom system calls, memory management, and process scheduling on the RISC-V xv6 kernel.'},
+      points:{
+        fa:['افزودن System Callها و مکانیزم‌های همگام‌سازی','کار مستقیم با جدول صفحات و مدیریت حافظه مجازی','دیباگ و تست در محیط QEMU / RISC-V'],
+        en:['Added custom system calls and synchronization primitives','Direct page-table and virtual memory manipulation','Tested and debugged on QEMU RISC-V']
+      },
+      tags:['C / C++','xv6-riscv','Linux'],
+      url:'https://github.com/MH-2005/xv6-riscv'
+    },
+    {
+      id:'fpga-timer', cat:'systems', featured:true, stars:1,
+      name:{fa:'تایمر ورزشی سخت‌افزاری روی FPGA', en:'FPGA Hardware Fitness Timer'},
+      meta:{fa:'سخت‌افزار • اوپن‌سورس', en:'Hardware • Open Source'},
+      type:{fa:'طراحی دیجیتال و HDL', en:'Digital Design & HDL'},
+      desc:{fa:'طراحی و پیاده‌سازی تایمر تمرینی چندحالته روی برد FPGA با Verilog شامل ماشین حالت، شمارنده‌های دقیق و نمایشگر سون‌سگمنت.', en:'Multi-mode workout interval timer implemented in Verilog on FPGA with finite state machines, precise clock dividers, and 7-segment display control.'},
+      points:{
+        fa:['طراحی FSM ماژولار برای حالت‌های تمرین و استراحت','تقسیم‌کننده کلاک دقیق و کنترل ورودی کلیدها','شبیه‌سازی و سنتز موفق روی سخت‌افزار FPGA'],
+        en:['Modular FSM for work/rest interval modes','Precision clock divider and debounced hardware controls','Simulated and synthesized cleanly on FPGA hardware']
+      },
+      tags:['Verilog','FPGA'],
+      url:'https://github.com/MH-2005/FPGA-Fitness-Timer'
+    },
+    {
+      id:'ai-bootcamp', cat:'ai', featured:false, stars:0,
+      name:{fa:'محتوا و پروژه‌های بوت‌کمپ هوش مصنوعی', en:'AI Learning BootCamp'},
+      meta:{fa:'آموزشی • اوپن‌سورس', en:'Educational • Open Source'},
+      type:{fa:'یادگیری ماشین', en:'Machine Learning'},
+      desc:{fa:'مجموعه نوت‌بوک‌ها، تمرین‌ها و پیاده‌سازی‌های عملی الگوریتم‌های یادگیری ماشین و یادگیری عمیق با Python.', en:'Curated collection of hands-on machine learning and deep learning notebooks, exercises, and Python implementations.'},
+      points:{fa:['پوشش الگوریتم‌های کلاسیک تا شبکه‌های عصبی','کدهای تمیز و قابل اجرا برای یادگیری عملی'],en:['Covers classical ML through neural networks','Clean, reproducible Python implementations']},
+      tags:['Python','Machine Learning'],
+      url:'https://github.com/MH-2005/AI_Course'
+    },
+    {
+      id:'aut-change', cat:'ai', featured:false, stars:0,
+      name:{fa:'سامانه پایش تغییرات صفحات امیرکبیر', en:'AUT Change Detector'},
+      meta:{fa:'اتوماسیون • کاربردی', en:'Automation • Tool'},
+      type:{fa:'پایش هوشمند وب', en:'Web Monitoring'},
+      desc:{fa:'ابزار خودکار رصد اطلاعیه‌ها و تغییرات صفحات دانشگاه و ارسال هشدار لحظه‌ای برای جلوگیری از از دست رفتن اخبار مهم.', en:'Automated web monitor tracking university announcements and page updates with instant alerting.'},
+      points:{fa:['تشخیص دقیق تغییرات متنی و ساختاری صفحات','ارسال اعلان خودکار در لحظه انتشار خبر جدید'],en:['Detects meaningful content diffs automatically','Instant notifications on new announcements']},
+      tags:['Python','Computer Networks'],
+      url:''
+    },
+    {
+      id:'drone-swarm', cat:'systems', featured:false, stars:0,
+      name:{fa:'شبیه‌سازی دسته پهپادها (Drone Swarm)', en:'Drone Swarm Simulation'},
+      meta:{fa:'شبیه‌سازی • اوپن‌سورس', en:'Simulation • Open Source'},
+      type:{fa:'سیستم‌های چندعاملی', en:'Multi-Agent Systems'},
+      desc:{fa:'شبیه‌سازی حرکت هماهنگ، اجتناب از برخورد و مسیریابی گروهی پهپادها با الگوریتم‌های چندعاملی.', en:'Multi-agent simulation of coordinated drone swarm formations, collision avoidance, and collective navigation.'},
+      points:{fa:['پیاده‌سازی قوانین هماهنگی گروهی و دوری از موانع','نمایش بصری مسیر حرکت عامل‌ها'],en:['Collective flocking and obstacle-avoidance rules','Visual trajectory simulation']},
+      tags:['Python','Machine Learning'],
+      url:'https://github.com/MH-2005/drone_swarm'
+    },
+    {
+      id:'comp-arch', cat:'systems', featured:false, stars:1,
+      name:{fa:'آزمایشگاه معماری کامپیوتر', en:'Computer Architecture Lab'},
+      meta:{fa:'سخت‌افزار • اوپن‌سورس', en:'Hardware • Open Source'},
+      type:{fa:'معماری پردازنده', en:'Processor Architecture'},
+      desc:{fa:'پیاده‌سازی واحدهای پردازنده، ALU، حافظه کش و پایپ‌لاین در قالب آزمایش‌های معماری کامپیوتر.', en:'Implementation of processor datapaths, ALU units, caching, and pipelining labs.'},
+      points:{fa:['طراحی ماژول‌های پردازنده و تست‌بنچ کامل','بررسی عملکرد پایپ‌لاین و مخاطرات'],en:['Datapath modules with full testbenches','Pipeline hazard analysis and verification']},
+      tags:['Verilog','FPGA'],
+      url:'https://github.com/MH-2005/computer-architecture-lab_2025_Fall'
+    },
+    {
+      id:'extrusion-bot', cat:'bots', featured:false, stars:0,
+      name:{fa:'بات مدیریت خط تولید اکستروژن', en:'Extrusion Production Bot'},
+      meta:{fa:'صنعتی • اختصاصی', en:'Industrial • Private'},
+      type:{fa:'اتوماسیون صنعتی', en:'Industrial Automation'},
+      desc:{fa:'بات عملیاتی برای ثبت گزارش‌های شیفت، پیگیری وضعیت تولید و ارائه آمار سریع به مدیران خط.', en:'Operational bot streamlining shift logging, production tracking, and instant reporting for floor managers.'},
+      points:{fa:['ثبت سریع داده‌های تولید در موبایل','گزارش‌گیری منظم و کاهش خطای انسانی'],en:['Fast mobile shift data capture','Automated summaries reducing manual errors']},
+      tags:['Python','SQL'],
+      url:''
+    },
+    {
+      id:'jobfair-bot', cat:'bots', featured:false, stars:0,
+      name:{fa:'بات نمایشگاه کار دانشگاه', en:'University Job Fair Bot'},
+      meta:{fa:'رویداد • اختصاصی', en:'Event • Private'},
+      type:{fa:'ابزار رویداد', en:'Event Tooling'},
+      desc:{fa:'بات راهنمای شرکت‌کنندگان، معرفی غرفه‌ها و مدیریت اطلاع‌رسانی در رویداد نمایشگاه کار.', en:'Interactive attendee guide, booth directory, and broadcast manager for university career fairs.'},
+      points:{fa:['جستجوی سریع شرکت‌ها و موقعیت‌ها','پاسخ‌دهی هم‌زمان به صدها کاربر'],en:['Fast company and role lookup','Handled concurrent event traffic smoothly']},
+      tags:['Python','SQL'],
+      url:''
+    },
+    {
+      id:'tv-kiosk', cat:'bots', featured:false, stars:0,
+      name:{fa:'کیوسک اطلاع‌رسانی Android TV دانشگاه', en:'University Android TV Kiosk'},
+      meta:{fa:'سازمانی • دانشگاهی', en:'Campus • Production'},
+      type:{fa:'اپلیکیشن نمایشگر هوشمند', en:'Smart Display App'},
+      desc:{fa:'سیستم نمایشگر اطلاع‌رسانی و مدیریت محتوای زنده روی تلویزیون‌های اندرویدی در محیط دانشگاه.', en:'Digital signage and live announcement kiosk running on Android TV displays across campus.'},
+      points:{fa:['رابط خوانا و بهینه برای نمایشگرهای بزرگ','به‌روزرسانی خودکار اطلاعیه‌ها'],en:['High-legibility UI tailored for large displays','Automated live announcement refresh']},
+      tags:['Android TV','Java'],
+      url:''
+    },
+    {
+      id:'bale-bots', cat:'bots', featured:false, stars:0,
+      name:{fa:'مجموعه بات‌های پلتفرم بله', en:'Bale Platform Bots'},
+      meta:{fa:'پیام‌رسان • اوپن‌سورس', en:'Messaging • Open Source'},
+      type:{fa:'بات تعاملی', en:'Interactive Bots'},
+      desc:{fa:'توسعه بات‌های تعاملی و سرگرمی روی API پیام‌رسان بله از جمله بازی مار و ابزارهای کاربردی.', en:'Interactive bots and mini-games built on the Bale messenger API including Snake and utility workflows.'},
+      points:{fa:['مدیریت وضعیت بازی و کاربران با پاسخ‌دهی سریع','ساختار تمیز هندلرهای API بله'],en:['Stateful user sessions with fast responses','Clean Bale Bot API handler architecture']},
+      tags:['Python','Computer Networks'],
+      url:'https://github.com/MH-2005/bale-snake-bot'
+    },
+    {
+      id:'ap-proj', cat:'backend', featured:false, stars:4,
+      name:{fa:'پروژه جامع برنامه‌نویسی پیشرفته', en:'Advanced Programming Project'},
+      meta:{fa:'جاوا • اوپن‌سورس', en:'Java • Open Source'},
+      type:{fa:'نرم‌افزار شیءگرا', en:'Object-Oriented Software'},
+      desc:{fa:'اپلیکیشن چندماژوله با معماری شیءگرا، مدیریت شبکه و رابط کاربری ساختاریافته در جاوا.', en:'Multi-module object-oriented Java application featuring clean architecture, networking, and structured UI.'},
+      points:{fa:['رعایت اصول طراحی شیءگرا و الگوهای طراحی','ارتباط کلاینت-سرور و مدیریت هم‌زمانی'],en:['Applied OOP principles and design patterns','Client-server networking and concurrency']},
+      tags:['Java','Computer Networks'],
+      url:'https://github.com/MH-2005/AP-Project'
+    },
+    {
+      id:'lib-sys', cat:'backend', featured:false, stars:0,
+      name:{fa:'سامانه مدیریت کتابخانه', en:'Library Management System'},
+      meta:{fa:'نرم‌افزار • اوپن‌سورس', en:'Software • Open Source'},
+      type:{fa:'سیستم اطلاعاتی', en:'Information System'},
+      desc:{fa:'سیستم مدیریت اعضا، امانت کتاب، جستجو و گزارش‌گیری با معماری منظم در جاوا.', en:'Member, lending, search, and reporting management system built with clean Java architecture.'},
+      points:{fa:['مدیریت کامل چرخه امانت و بازگشت کتاب','ساختار کد خوانا و توسعه‌پذیر'],en:['Full lending and inventory lifecycle','Clean, maintainable codebase']},
+      tags:['Java','SQL'],
+      url:'https://github.com/MH-2005/Library_Management_AP'
+    },
+    {
+      id:'pacman', cat:'systems', featured:false, stars:1,
+      name:{fa:'پروژه بازی Pac-Man', en:'Pac-Man Game Project'},
+      meta:{fa:'گیم • اوپن‌سورس', en:'Game • Open Source'},
+      type:{fa:'بازی و الگوریتم', en:'Game & Algorithms'},
+      desc:{fa:'پیاده‌سازی بازی کلاسیک Pac-Man با هوش مصنوعی تعقیب اشباح، نقشه و سیستم امتیازدهی.', en:'Classic Pac-Man implementation featuring ghost pathfinding AI, maps, and scoring engine.'},
+      points:{fa:['پیاده‌سازی الگوریتم حرکت هوشمند اشباح','حلقه بازی روان و مدیریت برخوردها'],en:['Ghost pathfinding behavior','Smooth game loop and collision handling']},
+      tags:['C / C++'],
+      url:'https://github.com/MH-2005/projectPacmanBP'
+    }
+  ];
 
-function renderFilters(){
-  document.getElementById('proj-filters').innerHTML = filterDefs.map(f=>
-    `<button class="fbtn${f.key===activeFilter?' active':''}" data-key="${f.key}">${f[lang]}</button>`
-  ).join('');
-  document.querySelectorAll('#proj-filters .fbtn').forEach(b=>{
-    b.onclick=()=>{activeFilter=b.dataset.key;renderFilters();renderProjects();};
-  });
-}
+  const $ = s => document.querySelector(s);
+  const $$ = s => Array.from(document.querySelectorAll(s));
 
-function renderProjects(){
-  const more = lang==='fa'?'گیت‌هاب':'GitHub';
-  const list = activeFilter==='all'?projects:projects.filter(p=>p.tag===activeFilter);
-  document.getElementById('proj-grid').innerHTML = list.map(p=>`
-    <article class="proj reveal in">
-      <div class="proj-top">
-        <span class="proj-ic">${p.ic}</span>
-        <span class="tag tag-${p.tag}">${tagLabel[p.tag][lang]}</span>
-      </div>
-      <h3>${p.title[lang]}</h3>
-      <p>${p.desc[lang]}</p>
-      <div class="proj-stack">${p.stack.map(s=>`<span>${s}</span>`).join('')}</div>
-      <div class="proj-meta">
-        ${p.gh?`<a class="proj-gh" href="${p.gh}" target="_blank" rel="noopener">↗ ${more}</a>`:'<span></span>'}
-        ${p.star?`<span class="proj-star">★ ${p.star}</span>`:''}
-      </div>
-    </article>`).join('');
-}
-
-/* TYPING */
-const roles = {
-  fa:['مهندس هوش مصنوعی','متخصص LLM و RAG','توسعه‌دهنده بک‌اند','سازنده چت‌بات‌های هوشمند','مهندس شبکه و بک‌اند','دستیار آموزشی در امیرکبیر'],
-  en:['AI Engineer','LLM & RAG Specialist','Backend Developer','Intelligent Chatbot Builder','Network & Backend Engineer','Teaching Assistant @ AUT']
-};
-let ri=0,ci=0,del=false;
-const typedEl=document.getElementById('typed');
-const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-function type(){
-  const arr=roles[lang], cur=arr[ri];
-  ci += del?-1:1;
-  typedEl.textContent = cur.substring(0,ci);
-  let d = del?40:80;
-  if(!del && ci===cur.length){d=2200;del=true;}
-  else if(del && ci===0){del=false;ri=(ri+1)%arr.length;d=400;}
-  setTimeout(type,d);
-}
-
-function applyLang(){
-  const html=document.documentElement;
-  html.lang=lang; html.dir = lang==='fa'?'rtl':'ltr';
-  document.getElementById('lang-btn').textContent = lang==='fa'?'EN':'FA';
-  document.querySelectorAll('[data-fa]').forEach(el=>{
-    const v=el.getAttribute('data-'+lang);
-    if(v!==null) el.textContent=v;
-  });
-  renderSkills(); renderFilters(); renderProjects();
-  ri=0;ci=0;del=false;
-  localStorage.setItem('lang',lang);
-}
-document.getElementById('lang-btn').onclick=()=>{lang=lang==='fa'?'en':'fa';applyLang();};
-
-const savedTheme=localStorage.getItem('theme');
-if(savedTheme) document.documentElement.setAttribute('data-theme',savedTheme);
-document.getElementById('theme-btn').onclick=()=>{
-  const cur=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';
-  document.documentElement.setAttribute('data-theme',cur);
-  localStorage.setItem('theme',cur);
-  document.querySelector('meta[name="theme-color"]').setAttribute('content',cur==='light'?'#F5F6FB':'#080B12');
-};
-
-const mob=document.getElementById('mob'), burger=document.getElementById('burger');
-function toggleMob(open){
-  mob.classList.toggle('open',open);
-  mob.setAttribute('aria-hidden',!open);
-  burger.setAttribute('aria-expanded',open);
-}
-burger.onclick=()=>toggleMob(true);
-document.getElementById('mclose').onclick=()=>toggleMob(false);
-mob.querySelectorAll('a').forEach(a=>a.onclick=()=>toggleMob(false));
-addEventListener('keydown',e=>{if(e.key==='Escape')toggleMob(false);});
-
-const cform=document.getElementById('cform');
-cform.addEventListener('submit',e=>{
-  e.preventDefault();
-  const nameV=document.getElementById('cname').value.trim();
-  const email=document.getElementById('cemail').value.trim();
-  const msgV=document.getElementById('cmsg').value.trim();
-  const note=document.getElementById('cnote');
-  if(!nameV||!email||!msgV){
-    note.textContent = lang==='fa'?'لطفاً همه فیلدها را پر کنید.':'Please fill in all fields.';
-    return;
+  function showToast(msg){
+    const t = $('#toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._tid);
+    t._tid = setTimeout(()=>t.classList.remove('show'), 2600);
   }
-  const subject = lang==='fa'?`پیام از ${nameV}`:`Message from ${nameV}`;
-  const body = `${msgV}\r\n\r\n(${email})`;
-  window.location.href=`mailto:m.r.hasanzadeh.k@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  note.textContent = lang==='fa'?'در حال باز کردن برنامه ایمیل…':'Opening your email app…';
-});
 
-const prog=document.getElementById('prog'), btt=document.getElementById('btt');
-addEventListener('scroll',()=>{
-  const h=document.documentElement.scrollHeight-innerHeight;
-  prog.style.width=(scrollY/h*100)+'%';
-  btt.classList.toggle('on',scrollY>500);
-},{passive:true});
-btt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+  function renderSkills(){
+    const grid = $('#skills-grid');
+    grid.innerHTML = skillGroups.map(g => `
+      <div class="skill-card">
+        <h3>${g.title[state.lang]} <small>${g.items.length}</small></h3>
+        <ul class="skill-list">
+          ${g.items.map(it => `
+            <li class="skill-item${state.skill===it?' active':''}" data-skill="${it}">
+              <span class="sdot" aria-hidden="true"></span>
+              <span>${it}</span>
+            </li>
+          `).join('')}
+        </ul>
+      </div>
+    `).join('');
+  }
 
-const navLinks=[...document.querySelectorAll('.nlink')];
-const navObs=new IntersectionObserver(es=>{
-  es.forEach(e=>{
-    if(e.isIntersecting){
-      navLinks.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id));
+  function renderEdu(){
+    const el = $('#edu-stack');
+    el.innerHTML = experienceEdu.map(e => `
+      <article class="edu-card">
+        <div class="edu-main">
+          <h3 class="edu-title">${e.title[state.lang]}</h3>
+          <div class="edu-org">${e.org[state.lang]}</div>
+          <p class="edu-sub">${e.sub[state.lang]}</p>
+        </div>
+        <span class="edu-date">${e.date[state.lang]}</span>
+      </article>
+    `).join('');
+  }
+
+  function renderFilters(){
+    const row = $('#filter-row');
+    row.innerHTML = categories.map(c => `
+      <button type="button" class="fbtn${state.cat===c.id?' active':''}" data-cat="${c.id}">
+        ${c[state.lang]}
+      </button>
+    `).join('');
+  }
+
+  function getFilteredProjects(){
+    return projects.filter(p => {
+      const catOk = state.cat === 'all' || p.cat === state.cat;
+      const skillOk = !state.skill || p.tags.includes(state.skill);
+      return catOk && skillOk;
+    });
+  }
+
+  function renderProjects(){
+    const list = $('#proj-list');
+    const filtered = getFilteredProjects();
+    const limit = (state.showAll || state.cat !== 'all' || state.skill) ? filtered.length : 6;
+    const shown = filtered.slice(0, limit);
+
+    const bar = $('#skill-bar');
+    if(state.skill){
+      bar.classList.add('show');
+      $('#skill-bar-text').textContent = state.lang==='fa'
+        ? `فیلتر بر اساس مهارت: ${state.skill} (${filtered.length} پروژه)`
+        : `Filtered by skill: ${state.skill} (${filtered.length} projects)`;
+    } else {
+      bar.classList.remove('show');
     }
-  });
-},{rootMargin:'-45% 0px -50% 0px'});
-['featured','specialty','backend','about','skills','projects','contact'].forEach(id=>{
-  const el=document.getElementById(id); if(el) navObs.observe(el);
-});
 
-function count(el){
-  const t=+el.dataset.count, dur=1400, start=performance.now();
-  if(reduceMotion){el.textContent=t+'+';return;}
-  (function tick(now){
-    const p=Math.min((now-start)/dur,1), e=1-Math.pow(1-p,3);
-    el.textContent=Math.floor(e*t)+(p>=1?'+':'');
-    if(p<1)requestAnimationFrame(tick);
-  })(start);
-}
-const revObs=new IntersectionObserver(es=>{
-  es.forEach(e=>{
-    if(e.isIntersecting){
-      e.target.classList.add('in');
-      e.target.querySelectorAll('[data-count]').forEach(count);
-      revObs.unobserve(e.target);
+    list.innerHTML = shown.map(p => `
+      <article class="proj-card" data-pid="${p.id}">
+        <div class="proj-left">
+          <h3 class="proj-name">${p.name[state.lang]}</h3>
+          <div class="proj-meta">
+            <span>${p.meta[state.lang]}</span>
+            ${p.stars ? `<span class="star-pill">★ ${p.stars}</span>` : ''}
+          </div>
+          <div class="proj-icons">
+            ${p.url ? `<a class="p-link" href="${p.url}" target="_blank" rel="noopener noreferrer" aria-label="GitHub" onclick="event.stopPropagation()">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </a>` : `<span class="p-link" title="${state.lang==='fa'?'پروژه اختصاصی':'Private project'}">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            </span>`}
+          </div>
+        </div>
+        <div class="proj-right">
+          <div class="proj-cat">${p.type[state.lang]}</div>
+          <p class="proj-desc">${p.desc[state.lang]}</p>
+          <div class="tag-row">${p.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
+        </div>
+      </article>
+    `).join('');
+
+    const moreWrap = $('#more-wrap');
+    const moreBtn = $('#more-btn');
+    if(state.cat === 'all' && !state.skill && filtered.length > 6){
+      moreWrap.style.display = 'flex';
+      moreBtn.textContent = state.showAll
+        ? (state.lang==='fa' ? 'نمایش کمتر' : 'Show fewer')
+        : (state.lang==='fa' ? `نمایش همه ${filtered.length} پروژه` : `Show all ${filtered.length} projects`);
+    } else {
+      moreWrap.style.display = 'none';
     }
-  });
-},{threshold:.15});
-document.querySelectorAll('.reveal').forEach(el=>revObs.observe(el));
+  }
 
-applyLang();
-if(!reduceMotion) type(); else typedEl.textContent=roles[lang][0];
+  function openModal(pid){
+    const p = projects.find(x => x.id === pid);
+    if(!p) return;
+    $('#m-cat').textContent = p.type[state.lang];
+    $('#m-title').textContent = p.name[state.lang];
+    $('#m-desc').textContent = p.desc[state.lang];
+    $('#m-points').innerHTML = (p.points[state.lang]||[]).map(pt=>`<li>${pt}</li>`).join('');
+    $('#m-tags').innerHTML = p.tags.map(t=>`<span class="tag">${t}</span>`).join('');
+    $('#m-actions').innerHTML = p.url
+      ? `<a class="btn-pill" href="${p.url}" target="_blank" rel="noopener noreferrer">${state.lang==='fa'?'مشاهده در گیت‌هاب':'View on GitHub'}</a>`
+      : `<span class="proj-meta">${state.lang==='fa'?'مخزن این پروژه به دلیل محرمانگی سازمانی خصوصی است.':'Private enterprise repository.'}</span>`;
+    $('#modal-bg').classList.add('open');
+  }
+
+  function applyLang(){
+    const html = document.documentElement;
+    html.lang = state.lang;
+    html.dir = state.lang === 'fa' ? 'rtl' : 'ltr';
+    $('#lang-btn').textContent = state.lang === 'fa' ? 'EN' : 'فا';
+    $$('[data-fa]').forEach(el => {
+      el.innerHTML = el.getAttribute('data-' + state.lang);
+    });
+    renderSkills();
+    renderEdu();
+    renderFilters();
+    renderProjects();
+    try{ localStorage.setItem('mrhk_lang', state.lang); }catch(e){}
+  }
+
+  function applyTheme(){
+    document.documentElement.setAttribute('data-theme', state.theme);
+    try{ localStorage.setItem('mrhk_theme', state.theme); }catch(e){}
+  }
+
+  /* Carousel dots & arrows */
+  const track = $('#carousel-track');
+  const cards = $$('.stack-card');
+  const dotsEl = $('#carousel-dots');
+  let activeIdx = 0;
+
+  function renderDots(){
+    dotsEl.innerHTML = cards.map((_,i)=>`<button type="button" class="dot${i===activeIdx?' active':''}" data-idx="${i}" aria-label="Slide ${i+1}"></button>`).join('');
+  }
+  function goSlide(i){
+    activeIdx = (i + cards.length) % cards.length;
+    cards[activeIdx].scrollIntoView({behavior:'smooth', block:'nearest', inline:'start'});
+    renderDots();
+  }
+  renderDots();
+
+  dotsEl.addEventListener('click', e => {
+    const d = e.target.closest('.dot');
+    if(d) goSlide(+d.dataset.idx);
+  });
+  $('#c-prev').addEventListener('click', () => goSlide(activeIdx - 1));
+  $('#c-next').addEventListener('click', () => goSlide(activeIdx + 1));
+
+  cards.forEach((card, i) => {
+    card.addEventListener('click', () => {
+      activeIdx = i; renderDots();
+      state.cat = card.dataset.cat || 'all';
+      state.skill = null;
+      renderFilters(); renderProjects();
+      $('#projects').scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  /* Events */
+  $('#skills-grid').addEventListener('click', e => {
+    const it = e.target.closest('.skill-item');
+    if(!it) return;
+    const sk = it.dataset.skill;
+    state.skill = state.skill === sk ? null : sk;
+    state.cat = 'all';
+    renderSkills(); renderFilters(); renderProjects();
+    if(state.skill) $('#projects').scrollIntoView({behavior:'smooth'});
+  });
+
+  $('#filter-row').addEventListener('click', e => {
+    const b = e.target.closest('.fbtn');
+    if(!b) return;
+    state.cat = b.dataset.cat;
+    state.skill = null;
+    renderSkills(); renderFilters(); renderProjects();
+  });
+
+  $('#clear-skill').addEventListener('click', () => {
+    state.skill = null;
+    renderSkills(); renderProjects();
+  });
+
+  $('#more-btn').addEventListener('click', () => {
+    state.showAll = !state.showAll;
+    renderProjects();
+  });
+
+  $('#proj-list').addEventListener('click', e => {
+    const c = e.target.closest('.proj-card');
+    if(c) openModal(c.dataset.pid);
+  });
+
+  $('#m-close').addEventListener('click', () => $('#modal-bg').classList.remove('open'));
+  $('#modal-bg').addEventListener('click', e => {
+    if(e.target === $('#modal-bg')) $('#modal-bg').classList.remove('open');
+  });
+  document.addEventListener('keydown', e => {
+    if(e.key === 'Escape') $('#modal-bg').classList.remove('open');
+  });
+
+  $('#lang-btn').addEventListener('click', () => {
+    state.lang = state.lang === 'fa' ? 'en' : 'fa';
+    applyLang();
+  });
+  $('#theme-btn').addEventListener('click', () => {
+    state.theme = state.theme === 'dark' ? 'light' : 'dark';
+    applyTheme();
+  });
+
+  $('#copy-email').addEventListener('click', () => {
+    const email = 'm.r.hasanzadeh.k@gmail.com';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(email).catch(()=>{});
+    } else {
+      const ta = document.createElement('textarea');
+      ta.value = email; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+    }
+    showToast(state.lang==='fa' ? 'ایمیل کپی شد' : 'Email copied');
+  });
+
+  ['#cv-btn','#cv-btn-2'].forEach(sel => {
+    const btn = $(sel);
+    if(btn) btn.addEventListener('click', e => {
+      if(btn.dataset.preview === '1'){
+        e.preventDefault();
+        showToast(state.lang==='fa'
+          ? 'فایل CV.pdf اصلی بدون تغییر داخل آرشیو زیپ آماده دانلود است.'
+          : 'Original CV.pdf is included untouched in the downloadable ZIP.');
+      }
+    });
+  });
+
+  /* Restore prefs & init */
+  try{
+    const sl = localStorage.getItem('mrhk_lang');
+    const st = localStorage.getItem('mrhk_theme');
+    if(sl === 'fa' || sl === 'en') state.lang = sl;
+    if(st === 'dark' || st === 'light') state.theme = st;
+  }catch(e){}
+
+  applyTheme();
+  applyLang();
+})();
 </script>
 </body>
 </html>
